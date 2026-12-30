@@ -1,0 +1,14 @@
+# Sewn Abroad
+- Blake is building a company called Sewn Abroad: builds factory relationships, makes tech packs, and helps facilitate apparel production at overseas factories (stated 2026-12-30).
+- Naming background, pasted by Blake 2026-12-30 from an earlier Claude chat (its claims are unverified here): finalists there were Sewn Beyond and Global Stitch Collective, both said to have .com and .us open; "Beyond" flagged as trademark-risky in clothing. It mentions Blake's "Apes Brain" background (technical outdoor/military gear). Blake said 2026-12-30 the name is still to be determined; Sewn Abroad is the working name.
+- Partners, 50-50: Blake (builds the website, US side) and Kryss Chung (she/her, Denver, fluent in Vietnamese, translates between US clients and factories, including three-way calls).
+- Roles (Blake, 2026-12-30): Kryss handles operations, finance, translation, billing clients, receiving money and factory coordination. Blake handles web development and marketing.
+- Presentation page for Kryss is live since 2026-12-30 on Blake's Wix site Snowden Design: https://www.snowden-design.com/sewn-abroad-plan. Unlisted, no password (Claude can't enter passwords; Blake was told how to add one). Factory research sits behind a "Factories" link, because Blake doesn't want one long scrolling page.
+- Blake previously founded Ape's Brain (technical fishing apparel) and found factories the hard way, including a Las Vegas trade show.
+- Existing good factory relationship: Wiser / Wiser Max, Hung Yen, Vietnam (wisermaxhn.com), contact Helen. Contact details are in Blake's 2026-12-30 business plan message.
+- Blake's model so far: no margin on factory quotes; charge the client service fees; charge the factory an introduction fee, maybe on the first order; then hand the client over to the factory directly. Leans towards the client wiring the factory directly. Pricing is undecided.
+- Business plan thread started 2026-12-30: "Create Sewn Abroad business plan".
+- First focus: factories and companies in Vietnam that produce apparel for the United States. Research thread started 2026-12-30: "Research Vietnam apparel factories for US".
+- Vietnam factory report and status: /vietnam-factory-research.md
+- Business plan link, proposed prices and status: /business-plan.md
+- Saved project record (Mac, GitHub) and its status: /project-record.md

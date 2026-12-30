@@ -1,6 +1,6 @@
 # Vietnam apparel factories for the US market
 
-December 30, 2026. Desk research: no factory has been contacted, and minimums and certificates are mostly the factories' own claims. Tariff figures can change.
+Dec 30, 2026 · @BLAKE
 
 ## Recommendation
 
@@ -79,6 +79,8 @@ The names below come from company sites, trade directories and shipment records.
 
 The [Better Work participant list](https://betterwork.org/vietnam/participating-factories-and-manufacturers-in-viet-nam/) includes Thygesen, Saitex, Maxport, Son Ha, Song Hong and TNG. It does not include Dony, Thai Son, H.A Fashion or Dugarco.
 
+⚠️ Avoid for now: An Loi Apparel, Tessellation Binh Duong and Tessellation Hoa Binh. [Press reports](https://thefoxdaily.com/business/esquel-linked-vietnam-firms-continue-u-s-apparel-sales/21529/) link them to Esquel, which is on the US forced-labor entity list.
+
 ## Competitors and positioning
 
 The companies below mostly sell either factory introductions or tech packs. Sewn Abroad can sell both as one apparel-only service that runs through delivery.
@@ -92,6 +94,14 @@ The companies below mostly sell either factory introductions or tech packs. Sewn
 | [Vietnam Sourcing Team](https://lepetitjournal.com/ho-chi-minh/best-sourcing-agencies-vietnam-449119)  | Costing, merchandising, inspections, including garments | Not published                                                       |
 
 **Positioning line to test:** “From sketch to shipment, with a factory you can name.” Being open about the factory, the fees and the duty answers a common worry about sourcing agents: hidden markups.
+
+**Offer to test**, with prices suggested from the table above:
+
+1.  **Tech pack:** \$500 to \$1,200 per style, credited in part if the client goes on to production.
+
+2.  **Factory match and sampling:** \$2,000 to \$3,000 per project, with two or three quotes.
+
+3.  **Production management:** a disclosed monthly fee or percentage covering order tracking, inspection and shipping handoff.
 
 **Name check:** a basic web search found no apparel company or trademark called “Sewn Abroad”. It did find similar marks such as [Source Abroad](https://trademarks.justia.com/owners/source-abroad-inc-1553138). This is not a legal clearance, so have a trademark search done before spending on branding.
 
