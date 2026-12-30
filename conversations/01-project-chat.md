@@ -206,6 +206,22 @@ I'm saving the conversations, memory, skills, reports and page files to the sewn
 
 Before I upload your project record to GitHub, there's one privacy choice that only you can make, because anyone can see that repository today.
 
+**Blake, 11:34 AM**
+
+Send me the link to GitHub.
+
+**Claude, 11:34 AM**
+
+Here it is: https://github.com/BlakeSnowdenDesign/sewnabroad
+
+Your record isn't confirmed there yet. The repository gets switched to private first, then the files go up, and I'll tell you when that's done. Once it's private, you'll need to be signed in to GitHub to open it.
+
+**Claude, 11:35 AM**
+
+Nothing is on GitHub yet, because I'm blocked from making the repository private and need you to do it. Open the [repository settings](https://github.com/BlakeSnowdenDesign/sewnabroad/settings), scroll to "Danger Zone", choose Change visibility, then Make private. Let me know once it's private and I'll upload everything.
+
+The record is already saved on your Mac in the `WIX Claude/sewnabroad` folder: conversations, memory, your skills, both reports and the web page file. The business plan is still changing, so both copies will be refreshed when the PDF pages and competitive analysis are finished.
+
 **Blake, 11:36 AM**
 
 Keep it public and post it to GitHub.
@@ -220,4 +236,18 @@ If you want those public too, tell me and I'll add them.
 
 Make everything public.
 
-_The record stops here, at about 11:37 AM on December 30, 2026._
+**Claude, 11:37 AM**
+
+Will do. The full record is going to the public repository, including pricing, the Wiser notes, Helen's contact details and our conversations. I'll tell you when it's up.
+
+**Blake, 11:37 AM**
+
+Let me know when the competitive analysis is listed and you've corrected the format of the written business plan. Once that's complete, auto publish. Do not wait for my permission. Publish the Wix page immediately.
+
+**Claude, 11:37 AM**
+
+The format is fixed and already live: the business plan now sits below the animated plan exactly as it looks in the PDF, all 16 pages, at https://www.snowden-design.com/sewn-abroad-plan.
+
+The competitive analysis is still being researched. It will be published to the Wix page as soon as it's done, without waiting for your OK, and I'll let you know when it's up.
+
+_The record stops here, at about 11:45 AM on December 30, 2026._

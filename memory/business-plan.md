@@ -10,14 +10,18 @@ description: Sewn Abroad plan link, partners, Blake's business-model choices, op
 - Model: no markup on factory quotes; client charged for services; factory charged for the introduction / first order; then hand off client to factory directly.
 - Leans to client wiring the factory directly, Sewn Abroad only facilitating.
 - Name still to be determined.
-
 - Roles: Kryss = operations, finance, translation, client billing, receiving money, factory coordination. Blake = web development and marketing.
-- Once the plan is fully fleshed out, Blake wants it as a web page on Snowden Design (his studio, https://www.snowden-design.com, a Wix site; not in the connected Wix account as of 2026-12-30) to send Kryss a URL. Posted 2026-12-30 with Blake's go-ahead: https://www.snowden-design.com/sewn-abroad-plan (unlisted, noindex, open to anyone with the link).
-- Blake's edits 2026-12-30: removed the question on what each partner puts in (17 questions now); full written plan added on the same page below the animated one. The Claude Doc is a separate copy and still has that question.
-- The live page is one full-screen HTML embed on the Wix page "Sewn Abroad Plan", with the shared header and footer removed from that page only.
-- Web presentation file: /mnt/project-files/business-plan/sewn-abroad-plan.html (Wix embed, Snowden Design house style, 18 open questions).
+- Removed the question on what each partner puts in (17 open questions, on the page and in the Doc).
+
+## Web page for Kryss
+- Live: https://www.snowden-design.com/sewn-abroad-plan (unlisted, noindex, open to anyone with the link). One full-screen HTML embed on the Wix page "Sewn Abroad Plan"; shared header and footer removed on that page only.
+- Blake wants the animated plan first, then the exact PDF of the written plan directly below it. He rejected a restyled text version.
+- So a change to the Doc needs: export PDF, rebuild the PDF pages, republish. Files and scripts: /mnt/project-files/business-plan/ (page sewn-abroad-plan.html, the PDF, build/).
+- Section "Competitive analysis and viability" added to the Doc, PDF and animated plan 2026-12-30 at Blake's request; he pre-approved publishing that update only.
 
 ## Proposed by Claude, NOT confirmed
+- Viability view: start part-time; three tests (3 factories taking 300-500 pieces by week 6, 2 paid pilots by week 13, 3 full-price clients and 1 reorder by month 6).
+- Closest competitor: Cosmo Sourcing (Vietnam office, factory search from $2,999).
 - Tech packs and first sales calls have no owner yet; suggested Blake plus a freelance technical designer.
 - Colorado LLC, 50/50.
 - Flat stage fees off $95/h: tech pack $500/$900/$1,800; match $1,500; sampling $600-1,200; first order $1,500-4,000.

@@ -1,0 +1,11 @@
+const fs=require('fs'),cr=require('crypto'),P='/mnt/project-files/business-plan/sewn-abroad-plan.html';
+const h=t=>t.length+' '+cr.createHash('sha256').update(t).digest('hex').slice(0,12);
+if(!fs.existsSync('live.html'))fs.copyFileSync(P,'live.html');
+const live=fs.readFileSync('live.html','utf8'),src=fs.readFileSync('src.txt','utf8').replace(/\n$/,''),dec=fs.readFileSync('dec.js','utf8').replace(/^\/\/.*\n/,'').trim();
+const[len,ch,b]=JSON.parse(fs.readFileSync('fonts.json','utf8'));const fc=JSON.stringify([len,ch]);
+const view=fs.readFileSync('view.js','utf8').trim();
+globalThis.S={live,src,dec,fc,b,view};
+const as=fs.readFileSync('asm.js','utf8').trim();eval(as+';globalThis.A=asm');
+const o=A(live,src,dec,fc,b,view);fs.writeFileSync('page.html',o);
+for(const k of['live','src','dec','fc','b','view'])console.log(k,h(S[k]));console.log('asm',h(as),'out',h(o));
+fs.writeFileSync('b.txt',b.match(/.{1,3000}/g).map(x=>h(x)+'\n'+x).join('\n'));

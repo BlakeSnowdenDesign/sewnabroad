@@ -194,13 +194,13 @@ The first-order fee is flat within each band, so Sewn Abroad earns nothing extra
 
 | Service                   | Published market price                                                                                          |
 |---------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Tech pack                 | [\$100 to \$1,200 or more](https://www.onbrandplm.com/blog/how-much-does-a-tech-pack-cost) per style            |
+| Tech pack                 | [\$100 to \$2,800](https://www.onbrandplm.com/blog/how-much-does-a-tech-pack-cost) per style                    |
 | Factory search            | [From \$2,999](https://www.cosmosourcing.com/service) at Cosmo Sourcing                                         |
 | Sourcing agent commission | [3% to 10%](https://www.epicsourcing.co/post/sourcing-agent-fees-usa-2026) of the order, higher on small orders |
 | Ongoing support           | [\$60 an hour](https://www.cosmosourcing.com/service) at Cosmo Sourcing                                         |
 | Factory visit             | [\$299 a day plus expenses](https://www.cosmosourcing.com/service) at Cosmo Sourcing                            |
 
-The technical tech pack sits above most published prices. It needs to visibly include material sourcing and the Vietnamese version to justify that. The visit price is higher because the partners travel from Denver.
+The technical tech pack sits above most published prices, but below the \$2,800 at Techpacks.co. It needs to visibly include material sourcing and the Vietnamese version to justify that. The visit price is higher because the partners travel from Denver.
 
 ### What it adds to each piece
 
@@ -435,6 +435,93 @@ These are planning assumptions, not forecasts. An average full project is one st
 - **What it means:** year one is unlikely to pay two full-time salaries. Repeat clients and reorder support make year two stronger.
 
 - **If there is no factory fee,** the base case still leaves \$45,500.
+
+## Competitive analysis and viability
+
+Sewn Abroad looks viable as a part-time service with low startup costs. It is not yet proven as two full-time incomes. This view comes from public web pages read on December 30, 2026. No competitor was contacted.
+
+### Who else does this
+
+Many companies already do part of this work. Cosmo Sourcing is the closest: it charges a fixed fee, takes no commission and introduces the client to the factory.
+
+| Company                                                                                | What it offers                                    | Published price or minimum                                               |
+|----------------------------------------------------------------------------------------|---------------------------------------------------|--------------------------------------------------------------------------|
+| [Cosmo Sourcing](https://www.cosmosourcing.com/vietnam-sourcing-company)               | Factory search with a Vietnam office since 2014   | [From \$2,999](https://www.cosmosourcing.com/service), then \$60 an hour |
+| [Saigon Sourcing](https://www.saigonsourcing.com/vietnam-sourcing-agent-cost)          | Search, audits, samples, production follow-up     | Search from \$1,499, full project from \$2,999                           |
+| [Importivity](https://importivity.com/connections/vietnam/)                            | Sourcing and quality control, Texas and Vietnam   | One flat fee, amount not published                                       |
+| [Cut and Sew Vietnam](https://cutandsew-vietnam.com/)                                  | Samples, agreements, order oversight, inspections | Fee paid up front, 150 units or more                                     |
+| [Agile Apparel Source](https://www.agileapparelsource.com/)                            | Full production, Montana and Vietnam              | From 150 pieces per style, by quote                                      |
+| [MakeMine](https://www.makemine.com/apparel-manufacturers)                             | Managed production and import                     | Fee inside the piece price, about 1,000 per color in Vietnam             |
+| [Vimade](https://www.vimade.co/)                                                       | Development and small runs in Ho Chi Minh City    | From 30 pieces per color, by quote                                       |
+| [Techpacks.co](https://www.techpacks.co/tech-pack-services)                            | Tech packs, then supplier referrals               | \$1,600, or \$2,800 for technical wear                                   |
+| [Pietra](https://www.pietrastudio.com/sourcing/products/tech-pack-development-apparel) | Tech pack only                                    | \$1,500                                                                  |
+
+Freelance designers and commission agents compete too. Agents typically take [3% to 10%](https://www.saigonsourcing.com/vietnam-sourcing-agent-cost) of the order.
+
+### How the price compares
+
+The starting prices are well below buying a tech pack from Techpacks.co and a factory search from Cosmo Sourcing.
+
+| One style | Bought separately | Sewn Abroad, own network | Sewn Abroad, new search |
+|-----------|-------------------|--------------------------|-------------------------|
+| Standard  | \$4,599           | \$2,400                  | \$3,800                 |
+| Technical | \$5,799           | \$3,300                  | \$4,700                 |
+
+The gap is not all advantage. Cosmo Sourcing typically returns 2 to 6 quotes and has worked in Vietnam since 2014. Sewn Abroad starts with one factory relationship, so its lower price buys less choice today.
+
+### Where Sewn Abroad can win
+
+- **One team from sketch to first order.** None of the nine lists fixed prices for the tech pack, factory match and first order together.
+
+- **Translation on the call.** Kryss works in the client’s time zone and speaks for the client in Vietnamese.
+
+- **First-hand technical experience.** Blake has built a technical fishing line and can explain why a seam or zipper matters.
+
+- **Open fees.** The client sees every fee, including the one the factory pays.
+
+### Where rivals are stronger
+
+- **Track record.** Cosmo Sourcing already has an outdoor client: [a hunting and fishing retailer](https://www.cosmosourcing.com/case-studies/hunting-fishing-nz) toured seven factories and is placing a first order of about 15,000 pieces.
+
+- **People in Vietnam.** Several rivals have staff there who can visit factories without a flight from Denver.
+
+- **Hidden fees feel free.** Managed producers put their fee inside the piece price, so a client may see \$4,700 in service fees as extra.
+
+- **Neutrality.** Cosmo Sourcing says it takes no commission. Sewn Abroad’s 5% factory fee is harder to defend beside that.
+
+### The money test
+
+- **Break-even is low.** At \$6,950 per full project, three projects cover the \$20,500 of yearly costs. Without the factory fee it takes four.
+
+- **Two salaries are far off.** Paying each partner \$60,000 takes about 21 full projects a year. The strong case has 18, plus 16 tech packs.
+
+- **Order size decides demand.** Cosmo Sourcing says outdoor factories in Vietnam [typically want 500 to 1,000 pieces](https://www.cosmosourcing.com/blog/how-to-find-hunting-clothes-manufacturers-in-vietnam) per style and color. Many new brands cannot order that much.
+
+- **Most new firms face long odds.** About [49% of new US employer businesses](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf) last five years.
+
+### What would make this not work
+
+- Wiser will not take first orders of 300 to 500 pieces, and no second factory will either.
+
+- Clients buy the tech pack, then take it to a factory themselves.
+
+- Projects take much more than 60 hours, which pushes pay below the \$95 rate.
+
+- A duty increase in 2027 makes small Vietnam orders too expensive to sell.
+
+- Kryss or Blake cannot give steady weekly hours.
+
+### Recommendation
+
+Start, but keep it part-time until these three tests are met. If two of them fail by month six, sell tech packs and factory calls only.
+
+1.  **By week six:** three factories confirm in writing that they accept 300 to 500 pieces per style.
+
+2.  **By week 13:** two pilot clients have paid, and each took 60 hours or less.
+
+3.  **By month six:** three more clients have paid full price, and one has reordered.
+
+Sell technical and outdoor wear first. It is where a generalist has the least to say and where the \$1,800 technical tech pack is still \$1,000 below Techpacks.co.
 
 ## Risks and open decisions
 

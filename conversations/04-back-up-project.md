@@ -19,3 +19,5 @@ Make the sewnabroad GitHub repository private before I upload the record?
 Chose "Make it private, then upload".
 
 _Claude saved the record to the Mac folder and asked Blake to switch the repository to private, because Claude couldn't change that setting. Blake then chose in the project chat to keep it public and make everything public._
+
+_At 11:37 AM the full record went to the public GitHub repository. At about 11:46 AM both copies were refreshed with the finished business plan._

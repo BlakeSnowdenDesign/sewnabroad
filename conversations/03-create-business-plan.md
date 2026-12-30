@@ -1,6 +1,6 @@
 # Thread: Create Sewn Abroad business plan
 
-December 30, 2026, Denver time (MST). Status when saved: still in progress. Progress checklists and internal notes are left out.
+December 30, 2026, Denver time (MST). Status when saved: plan finished and published. Progress checklists and internal notes are left out.
 
 **Blake, 10:14 AM**
 
@@ -112,4 +112,23 @@ The written part has candid notes meant for you and Kryss, such as what to negot
 
 Understood. I'm swapping the styled version for the exact PDF pages. First step is exporting the PDF.
 
-_The record stops here. Still being worked on: the PDF pages on the live page, and the "Competitive analysis and viability" section._
+**Claude, 11:37 AM**
+
+The styled version is gone. The business plan PDF now sits directly below the animated plan, all 16 pages, same layout and wording: https://www.snowden-design.com/sewn-abroad-plan ("Full plan" in the menu jumps to it).
+
+I also took the question about what each partner puts in out of the written plan itself, so the PDF and the page agree. Links to the factory report open the research on the same page.
+
+I'm now researching competitors for the "Competitive analysis and viability" section. It will go into the PDF and the animated plan, and then I'll republish.
+
+**Claude, 11:45 AM**
+
+The competitive analysis and viability section is published, and the written plan sits below the animated one as the exact PDF, now 19 pages: https://www.snowden-design.com/sewn-abroad-plan
+
+**My view:** Sewn Abroad is worth starting part-time, but it isn't yet proven as two full-time incomes.
+
+- **Closest competitor:** Cosmo Sourcing. It has had a Vietnam office since 2014, starts at $2,999 and already has an outdoor client.
+- **Your edge:** one team from tech pack to first order, Kryss translating live, and your technical apparel experience. None of the nine companies I compared lists fixed prices for all of that together.
+- **Biggest risk:** small orders. If no factory will take 300 to 500 pieces, the plan doesn't work for new brands.
+- **The math:** about three full projects a year cover the assumed $20,500 in costs. Paying you each $60,000 takes about 21.
+
+The section ends with three tests to pass before going full-time. It's based on public web pages, and I didn't contact any of the companies. I also corrected the plan's tech pack price comparison, because Techpacks.co charges $2,800 for technical wear.

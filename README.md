@@ -1,6 +1,6 @@
 # Sewn Abroad project record
 
-Snapshot taken December 30, 2026, about 11:37 AM Denver time.
+Snapshot taken December 30, 2026, about 11:46 AM Denver time.
 
 | Folder | What is in it |
 |---|---|
@@ -10,13 +10,7 @@ Snapshot taken December 30, 2026, about 11:37 AM Denver time.
 | `data/factory-research/` | Vietnam factory report (Word, PDF, Markdown) |
 | `data/business-plan/` | Written plan (Word, PDF, Markdown) and the web presentation page (HTML) |
 
-## Needs a refresh
-
-The business plan was still changing when this was saved. These will be out of date once that work is finished:
-
-- `sewn-abroad-plan.html` is the version published at 10:48 AM. It does not have the exact PDF pages below the animated plan.
-- The written plan does not have the "Competitive analysis and viability" section.
-- `conversations/` and `memory/` stop at the time of this snapshot.
+The business plan includes the "Competitive analysis and viability" section. `data/business-plan/build/` holds the scripts that put the PDF pages on the web page. Changes made after this snapshot are not included.
 
 ## Not included
 
