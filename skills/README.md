@@ -19,3 +19,17 @@ Not copied, because they are built into Claude or come with plugins:
 - [clo3d-designer](clo3d-designer/SKILL.md): original garment drafting, CLO/Browzwear workflows, vetted-by-reading integration candidates (not installed), technical pack exports.
 - [SEWNABROAD master development prompt](../prompts/SEWNABROAD-MASTER-APPAREL-TECH-PACK.md): unified English/Vietnamese brief and references.
 - [Atelier film handoff](../assets/website-animation/atelier-film/README.md): rendered video prototype, animation source and bilingual requirements.
+
+## Third-party skills installed for this project
+Installed 2027-01-01 with Blake's approval, in `.claude/skills/` (this project only). All MIT; each folder keeps its license. Copied unmodified from these exact versions:
+
+| Skills | Source | Commit |
+|---|---|---|
+| `threejs-materials`, `-textures`, `-lighting`, `-shaders`, `-loaders`, `-asset-pipeline`, `-interaction`, `-performance` | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | `9dd1234d3a3bbc23be6d0d46bce63c2962b940c6` |
+| `pattern-making` | [adriendelmas/pattern-making-skill](https://github.com/adriendelmas/pattern-making-skill) | `3d40085b8aabec6c981aae05cca5f68edc2a7ab2` |
+| `vietnamese-landing-copy` | [trussary/vietnamese-language-skill](https://github.com/trussary/vietnamese-language-skill) | `7002e83ae29f3bece98e3e68f410969852d4b2e9` |
+
+- The Three.js skills target r188; the Mongrain Woodtek explorer uses 0.160. Check APIs before reusing its code.
+- Most `pattern-making` outerwear knowledge is marked unverified by its author. Have a pattern maker check drafts.
+- Kryss approves all Vietnamese wording. HOUSE-RULES.md overrides these skills.
+- CLO bridges are not installed.

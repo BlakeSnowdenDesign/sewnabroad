@@ -1,6 +1,6 @@
 # Project chat
 
-December 30, 2026. Times are Denver time (MST). Messages only: progress checklists and internal routing notes are left out. "Claude" is the project's assistant.
+December 30, 2026 to January 1, 2027. Times are Denver time (MST). Messages only: progress checklists and internal routing notes are left out. "Claude" is the project's assistant.
 
 **Claude, 9:57 AM**
 
@@ -250,4 +250,177 @@ The format is fixed and already live: the business plan now sits below the anima
 
 The competitive analysis is still being researched. It will be published to the Wix page as soon as it's done, without waiting for your OK, and I'll let you know when it's up.
 
-_The record stops here, at about 11:45 AM on December 30, 2026._
+**Claude, 11:45 AM**
+
+The competitive analysis is live on the Wix page, and nothing needs you right now.
+
+**Done**
+- Create Sewn Abroad business plan: The business is worth starting part-time, but it isn't yet proven as two full-time incomes. About three full projects a year cover the assumed $20,500 in costs, while paying you each $60,000 takes about 21.
+  - **Closest competitor:** Cosmo Sourcing, with a Vietnam office since 2014 and prices from $2,999.
+  - **Your edge:** one team from tech pack to first order, with Kryss translating live and your technical apparel experience.
+  - **Biggest risk:** if no factory will take 300 to 500 pieces, the plan doesn't work for new brands.
+
+**Still working**
+- Back up project to GitHub and Mac: The full record is [public on GitHub](https://github.com/BlakeSnowdenDesign/sewnabroad) and saved on your Mac. I'm updating both copies with the finished plan. Anyone can now find the link to your unlisted plan page there.
+
+**Claude, 11:46 AM**
+
+GitHub and the folder on your Mac now both have the finished business plan, including the 19-page PDF and the competitive analysis. Later changes won't save there automatically, so ask me whenever you want them updated.
+
+**Blake, 11:58 AM**
+
+Add the full competitive analysis to both the animated section as well as the PDF section of the live website.
+
+**Claude, 11:58 AM**
+
+I'll put the full competitive analysis in both the animated plan and the PDF pages, then republish. It was reported as live earlier, so I'm also checking what the page actually shows. If you have it open, refresh it in case you're seeing an older copy.
+
+**Blake, 11:59 AM**
+
+Yeah, I didn't actually hit refresh. My apologies.
+
+**Claude, 11:59 AM**
+
+No problem at all! I'll leave the page as it is unless my check finds something missing.
+
+**Claude, 12:00 PM**
+
+Your request was right after all. The PDF has the full competitive analysis, but the animated plan has a shorter version that leaves out four of the nine companies. I'm publishing the full version there now, and I can switch back to the short one if you prefer it.
+
+**Claude, 12:04 PM**
+
+The full competitive analysis is now live in both parts of the page, with all nine companies and the viability text. Refresh, then click "Competition" in the menu for the animated version. In the PDF, it's on pages 15 to 17.
+
+The copies on GitHub and your Mac still have the shorter animated version. Do you want me to update them?
+
+**Blake, 12:19 PM**
+
+I want to add a section at the end of the animated business plan for notes from KRYSS when she adds the notes. It will notify me with an email. Or when she hits submit, submit notes, it will add a section. Just let me know the best protocol, whether it just adds a section with her notes to this page that I can review. Let me know the best protocol for her to add her notes and thoughts.
+
+**Claude, 12:19 PM**
+
+The best way is a "Notes from Kryss" form at the end of the animated plan. When Kryss presses "Submit notes", you get an email, and every note is saved in your Wix dashboard for you to review.
+
+I wouldn't show her notes on the page automatically, because it has no password and anyone with the link could read them or post their own. I'm building it this way now. If you'd rather see the notes on the page itself, tell me, and I'd suggest adding a password first.
+
+**Blake, 12:19 PM**
+
+I would rather see the notes on the page. I'm not concerned about security for this yet. YET yet.
+
+**Claude, 12:19 PM**
+
+Got it. Kryss's notes will show up on the page as soon as she submits them, you'll get an email each time, and there's no password for now. I'll let you know when it's live.
+
+**Blake, 12:19 PM**
+
+automatically publish it.
+
+**Claude, 12:19 PM**
+
+Will do. The notes section will be published as soon as it works, without waiting for your OK.
+
+**Claude, 12:25 PM**
+
+The email alert for Kryss's notes needs your OK on one Wix setting, because part of it can't be undone.
+
+_Decision card: Approve using your own email as the sender for Kryss's note alerts? Blake answered at 2:44 PM: Yes, use my email._
+
+**Claude, 12:36 PM**
+
+The notes section is live on the plan page, and a test note showed up right away. The email alert is still off until you approve the sender setting I asked about.
+
+**What to tell Kryss:** open the link, press "Leave a note" at the top, write the note and press "Submit notes". It appears with her name and the date.
+
+You can edit or delete notes in [Plan Notes in your Wix dashboard](https://manage.wix.com/dashboard/e4c55a55-56f6-4e10-bc67-b41b830e07d8/wix-cms/data/PlanNotes). The one marked "TEST from Claude" is mine, and it's still showing on the page for now.
+
+**Claude, 2:52 PM**
+
+The email alert is on, so the page is ready to send to Kryss. Each note she submits will appear on the page and be emailed to you. I'm clearing out my two test notes now.
+
+**Did the test email reach you?** It went out at 2:50 PM with the subject "Sewn Abroad: new note on the plan", to the email on your Wix owner account. Check spam if you don't see it, because Wix may take up to 24 hours to finish verifying your domain for sending.
+
+**Blake, 3:36 PM**
+
+i got it
+
+**Claude, 3:36 PM**
+
+Great, then the notes and email alerts both work. My test notes are hidden from the page, so you can send Kryss the link: https://www.snowden-design.com/sewn-abroad-plan
+
+The public GitHub copy still has this morning's version of the page. Do you want me to update it? That would also add our newest conversations and project notes.
+
+**Blake, 3:39 PM**
+
+draft an email to KRYSS. Do this in Apple Mail. You should have the address. And state to, very simplistically in my tone, to review the Sonnet business plan, SEWNABROAD, business plan, and make an emphasis on the notes field, ideas field, changes, etc. Put anything in there and it automatically sends it to me.
+
+**Claude, 3:39 PM**
+
+I'm drafting the email to Kryss in Apple Mail on your Mac, and it will stay a draft for you to read and send.
+
+**Claude, 3:40 PM**
+
+The email to Kryss is in your Apple Mail Drafts, ready for you to read and send. It's addressed to [address left out], the only address for her in your Mail, with the subject "Sewn Abroad business plan".
+
+> Hey Kryss,
+>
+> Here's the Sewn Abroad business plan. Can you take a look when you get a chance?
+>
+> https://www.snowden-design.com/sewn-abroad-plan
+>
+> The big thing is the notes field. Click "Leave a note" at the top of the page, type whatever you want, then hit "Submit notes". Ideas, changes, questions, anything at all. Put anything in there and it automatically sends it to me.
+>
+> Thanks,
+> Blake
+
+The notes section on the page has a number "11" beside its heading. Do you want it removed?
+
+**Blake, January 1, 2027, 3:47 PM**
+
+do a deep dive on the competitors and find me which offer tech pack services in their sourcing . and the full pricing breakdown
+
+**Claude, 3:47 PM**
+
+I'm starting a deep dive into which competitors include tech packs with their sourcing, and what each one charges.
+
+**Blake, 3:49 PM**
+
+also check the web and linked in for Sourcing in Vietnam
+
+**Claude, 3:49 PM**
+
+I'm adding the web and LinkedIn to the competitor research, covering companies that do apparel sourcing in Vietnam and any company that goes by the name "Sourcing in Vietnam".
+
+**Claude, 3:53 PM**
+
+The competitor pricing breakdown is ready. Three of the nine companies in your plan offer tech packs with sourcing, and I found three more that the plan missed.
+
+| Company | Tech pack, per style | Sourcing |
+|---|---|---|
+| Techpacks.co | $1,600, or $2,800 technical | $1,800 a month, 3-month minimum |
+| MakeMine | $400 to $1,250 | Fee inside the piece price |
+| Cosmo Sourcing | Quoted, through partners | From $2,999 |
+| Intrepid Sourcing (new) | $197, plus $497 for a sample | "At Cost", quoted |
+| Sourcing in Vietnam (new) | $350, on an undated page | Price only on a call |
+| Stateless (new) | Included | From $1,400 a month for 12 months, two styles |
+
+Sourcing in Vietnam, in Ho Chi Minh City, is the closest to your idea. I'd have you or Kryss call them and ask what their 30-day package costs, since the first call is free.
+
+Many companies publish no prices. LinkedIn blocks automated reading, so I only saw search excerpts, and they showed none.
+
+**Blake, 4:27 PM**
+
+add this to the competitive analysis on the business plan.
+
+**Claude, 4:27 PM**
+
+I'm adding the competitor tech pack and pricing research to the competitive analysis in your business plan, including the three new companies.
+
+**Blake, 4:29 PM**
+
+push this entire project up to git HEB, and I'll have another session pick it up.
+
+**Claude, 4:29 PM**
+
+I'm pushing the whole project to GitHub so another session can pick it up. The competitor update to your business plan is still being written, so I'll tell you whether the pushed copy includes it.
+
+_The record stops here, at about 4:30 PM on January 1, 2027._

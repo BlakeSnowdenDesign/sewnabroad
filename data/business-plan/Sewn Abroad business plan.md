@@ -264,7 +264,7 @@ Ask each factory to answer the same list, so quotes can be compared line by line
 
 Connecting the client and factory directly for the wire is the cleanest setup, and this plan uses it. Sewn Abroad coordinates the payment but never receives the order money.
 
-![Money flow: 4 payments](money-flow.png)
+<img src="money-flow.png" style="width:6.5in;height:3.18229in" alt="money flow · 4 payments" />
 
 Three benefits follow from this:
 
@@ -438,25 +438,57 @@ These are planning assumptions, not forecasts. An average full project is one st
 
 ## Competitive analysis and viability
 
-Sewn Abroad looks viable as a part-time service with low startup costs. It is not yet proven as two full-time incomes. This view comes from public web pages read on December 30, 2026. No competitor was contacted.
+Sewn Abroad looks viable as a part-time service with low startup costs. It is not yet proven as two full-time incomes. This view comes from public web pages read on December 30, 2026 and January 1, 2027. No competitor was contacted.
 
 ### Who else does this
 
-Many companies already do part of this work. Cosmo Sourcing is the closest: it charges a fixed fee, takes no commission and introduces the client to the factory.
+Many companies already do part of this work. Sourcing in Vietnam is the closest match: its 30-day package for one style covers a tech pack, pattern, estimated factory price, sample and factory introductions. Cosmo Sourcing is the closest with a published price: it charges a fixed fee, takes no commission and introduces the client to the factory.
 
-| Company                                                                                | What it offers                                    | Published price or minimum                                               |
-|----------------------------------------------------------------------------------------|---------------------------------------------------|--------------------------------------------------------------------------|
-| [Cosmo Sourcing](https://www.cosmosourcing.com/vietnam-sourcing-company)               | Factory search with a Vietnam office since 2014   | [From \$2,999](https://www.cosmosourcing.com/service), then \$60 an hour |
-| [Saigon Sourcing](https://www.saigonsourcing.com/vietnam-sourcing-agent-cost)          | Search, audits, samples, production follow-up     | Search from \$1,499, full project from \$2,999                           |
-| [Importivity](https://importivity.com/connections/vietnam/)                            | Sourcing and quality control, Texas and Vietnam   | One flat fee, amount not published                                       |
-| [Cut and Sew Vietnam](https://cutandsew-vietnam.com/)                                  | Samples, agreements, order oversight, inspections | Fee paid up front, 150 units or more                                     |
-| [Agile Apparel Source](https://www.agileapparelsource.com/)                            | Full production, Montana and Vietnam              | From 150 pieces per style, by quote                                      |
-| [MakeMine](https://www.makemine.com/apparel-manufacturers)                             | Managed production and import                     | Fee inside the piece price, about 1,000 per color in Vietnam             |
-| [Vimade](https://www.vimade.co/)                                                       | Development and small runs in Ho Chi Minh City    | From 30 pieces per color, by quote                                       |
-| [Techpacks.co](https://www.techpacks.co/tech-pack-services)                            | Tech packs, then supplier referrals               | \$1,600, or \$2,800 for technical wear                                   |
-| [Pietra](https://www.pietrastudio.com/sourcing/products/tech-pack-development-apparel) | Tech pack only                                    | \$1,500                                                                  |
+| Company                                                                                               | What it offers                                                | Published price or minimum                                               |
+|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|--------------------------------------------------------------------------|
+| [Cosmo Sourcing](https://www.cosmosourcing.com/vietnam-sourcing-company)                              | Factory search with a Vietnam office since 2014               | [From \$2,999](https://www.cosmosourcing.com/service), then \$60 an hour |
+| [Sourcing in Vietnam](https://services.sourcing-in-vietnam.com/b/introductions)                       | Tech pack, sample and factory introductions, Ho Chi Minh City | Package price given only on a call                                       |
+| [Intrepid Sourcing](https://intrepidsourcing.com/solutions/clothing-manufacturer/tech-pack-designer/) | Tech packs, samples and production, Hong Kong and New Jersey  | Tech pack \$197, sample \$497                                            |
+| [Saigon Sourcing](https://www.saigonsourcing.com/vietnam-sourcing-agent-cost)                         | Search, audits, samples, production follow-up                 | Search from \$1,499, full project from \$2,999                           |
+| [Importivity](https://importivity.com/connections/vietnam/)                                           | Sourcing and quality control, Texas and Vietnam               | [Sourcing from \$1,995](https://importivity.com/pricing/)                |
+| [Cut and Sew Vietnam](https://cutandsew-vietnam.com/)                                                 | Samples, agreements, order oversight, inspections             | Fee paid up front, 150 units or more                                     |
+| [Agile Apparel Source](https://www.agileapparelsource.com/)                                           | Full production, Montana and Vietnam                          | From 150 pieces per style, by quote                                      |
+| [MakeMine](https://www.makemine.com/apparel-manufacturers)                                            | Tech packs, managed production and import                     | Fee inside the piece price, about 1,000 per color in Vietnam             |
+| [Vimade](https://www.vimade.co/)                                                                      | Development and small runs in Ho Chi Minh City                | From 30 pieces per color, by quote                                       |
+| [Techpacks.co](https://www.techpacks.co/tech-pack-services)                                           | Tech packs, then supplier referrals                           | \$1,600, or \$2,800 for technical wear                                   |
+| [Stateless](https://stateless-nyc.squarespace.com/capsule)                                            | Design through production management, New York                | Two styles for \$1,400 a month over 12 months                            |
+| [Pietra](https://www.pietrastudio.com/sourcing/products/tech-pack-development-apparel)                | Tech packs from independent suppliers                         | \$100 to \$1,500                                                         |
 
 Freelance designers and commission agents compete too. Agents typically take [3% to 10%](https://www.saigonsourcing.com/vietnam-sourcing-agent-cost) of the order.
+
+### Who sells tech packs with sourcing
+
+Six of these companies sell both. Where the tech pack has its own price, it runs from \$197 to \$2,800 per style. Sewn Abroad’s \$500 to \$1,800 sits inside that range. Intrepid Sourcing is cheaper at every level, and MakeMine is cheaper for technical garments.
+
+| Company                                                                                               | Tech pack, per style                                 | Sourcing and production                                                   |
+|-------------------------------------------------------------------------------------------------------|------------------------------------------------------|---------------------------------------------------------------------------|
+| [Intrepid Sourcing](https://intrepidsourcing.com/solutions/clothing-manufacturer/tech-pack-designer/) | \$197                                                | Production listed “At Cost”, quoted per order                             |
+| [Sourcing in Vietnam](https://services.sourcing-in-vietnam.com/b/introductions)                       | \$350, on an undated page                            | Three factory introductions, price not published                          |
+| [MakeMine](https://www.makemine.com/freelance-apparel-designers)                                      | \$400–700 simple, \$500–900 mid, \$700–1,250 complex | Fee inside the piece price, amount not published                          |
+| [Techpacks.co](https://www.techpacks.co/product-development-services)                                 | \$1,600, or \$2,800 technical                        | Retainer: \$1,800 a month for at least three months, or \$4,400 a quarter |
+| [Stateless](https://stateless-nyc.squarespace.com/capsule)                                            | Included, not sold alone                             | 12-month plan: \$16,800 for two styles, \$27,600 for four                 |
+| [Cosmo Sourcing](https://www.cosmosourcing.com/services)                                              | Quoted, through specialist partners                  | From \$2,999 for one country and one product category                     |
+
+Seven more offer both but publish no tech pack price.
+
+| Company                                                                                | Published price or minimum                                     |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------|
+| [VietnamManufacturing.com](https://vietnammanufacturing.com/)                          | Fee itemized in the quote, paid only when an order is placed   |
+| [Vietnam Sourcing Co](https://vietnamsourcing.co/vietnam-sourcing-guide-2027), Da Nang | 5–8% commission or \$1,500–3,500 a month, orders from \$15,000 |
+| [Seditex](https://seditexvn.com/sourcing), Ho Chi Minh City                            | Fixed fee or commission, no amounts                            |
+| [Savvy Apparel Studio](https://www.savvyapparelstudio.com/)                            | Not published                                                  |
+| [Apparel Consulting](https://apparelconsulting.us/)                                    | Single session, monthly or project, no amounts                 |
+| [BTE Design Sourcing](https://www.btedesignsourcing.com/about-us)                      | Not published                                                  |
+| [Mimicry Saigon](https://mimicrysaigon.com/services/tech-pack-service/)                | Bags only, quoted per style                                    |
+
+Low-cost sellers set the price clients will quote back. [OneAim Apparel](https://www.oneaimapparel.com/techpack-service/) charges \$89, [Portugal Clothing Factory](https://www.portugalclothingfactory.com/tech-pack-service/) €79, [GarmentSpec](https://www.garmentspec.com/techpack-service/) \$199 to \$499 and [Human B](https://www.humanb.com/apparel-tech-pack-development-services) from \$750. None offers Vietnam factory sourcing on the pages read.
+
+LinkedIn also lists [AMIGEN Fashion](https://www.linkedin.com/company/amigen-fashion), [Pravia](https://www.linkedin.com/company/pravia-international), [Pham Fashion House](https://www.linkedin.com/company/pham-fashion), [VinMake](https://www.linkedin.com/company/vinmake), [Primo](https://www.linkedin.com/company/primo-sourcing-agent-vietnam) and [FT&C Vietnam](https://www.linkedin.com/company/fashion-trading-consultancy-vietnam). The search excerpts read showed no prices.
 
 ### How the price compares
 
@@ -469,9 +501,18 @@ The starting prices are well below buying a tech pack from Techpacks.co and a fa
 
 The gap is not all advantage. Cosmo Sourcing typically returns 2 to 6 quotes and has worked in Vietnam since 2014. Sewn Abroad starts with one factory relationship, so its lower price buys less choice today.
 
+Against companies that do both, Sewn Abroad sits in the middle. These totals are for one standard style.
+
+| Company                          | Total    | What it covers                                           |
+|----------------------------------|----------|----------------------------------------------------------|
+| Intrepid Sourcing                | \$694    | Tech pack and sample, production quoted separately       |
+| Sewn Abroad, own network         | \$3,200  | Tech pack \$900, factory match \$1,500, sampling \$800   |
+| Techpacks.co, quarterly retainer | \$6,000  | Tech pack \$1,600 and retainer \$4,400, samples extra    |
+| Stateless, two-style minimum     | \$16,800 | Two styles over 12 months, through production management |
+
 ### Where Sewn Abroad can win
 
-- **One team from sketch to first order.** None of the nine lists fixed prices for the tech pack, factory match and first order together.
+- **One team from sketch to first order.** None of these companies publishes fixed prices for the tech pack, factory match, sampling and first order on a single style.
 
 - **Translation on the call.** Kryss works in the client’s time zone and speaks for the client in Vietnamese.
 
@@ -485,9 +526,11 @@ The gap is not all advantage. Cosmo Sourcing typically returns 2 to 6 quotes and
 
 - **People in Vietnam.** Several rivals have staff there who can visit factories without a flight from Denver.
 
+- **Cheaper tech packs.** Intrepid Sourcing sells one for \$197. MakeMine’s most complex tech pack tops out at \$1,250, against \$1,800 here.
+
 - **Hidden fees feel free.** Managed producers put their fee inside the piece price, so a client may see \$4,700 in service fees as extra.
 
-- **Neutrality.** Cosmo Sourcing says it takes no commission. Sewn Abroad’s 5% factory fee is harder to defend beside that.
+- **Neutrality.** Cosmo Sourcing says it takes no commission, and so does Sourcing in Vietnam’s tour page. Sewn Abroad’s 5% factory fee is harder to defend beside that.
 
 ### The money test
 
@@ -521,7 +564,9 @@ Start, but keep it part-time until these three tests are met. If two of them fai
 
 3.  **By month six:** three more clients have paid full price, and one has reordered.
 
-Sell technical and outdoor wear first. It is where a generalist has the least to say and where the \$1,800 technical tech pack is still \$1,000 below Techpacks.co.
+Sell technical and outdoor wear first. It is where a generalist has the least to say and where the \$1,800 technical tech pack is still \$1,000 below Techpacks.co. It is \$550 above MakeMine’s top price, so it needs visible extras such as material sourcing and a Vietnamese version.
+
+Do not sell Sewn Abroad as the cheap option. Offer the tech pack, factory match and sampling as one \$3,200 package for a standard garment. First, ask Sourcing in Vietnam what its 30-day package costs, and ask Intrepid Sourcing what “At Cost” includes.
 
 ## Risks and open decisions
 

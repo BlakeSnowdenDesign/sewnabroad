@@ -1,6 +1,6 @@
 # Thread: Create Sewn Abroad business plan
 
-December 30, 2026, Denver time (MST). Status when saved: plan finished and published. Progress checklists and internal notes are left out.
+December 30, 2026 to January 1, 2027, Denver time (MST). Status when saved: adding the competitor tech pack and pricing research. Progress checklists and internal notes are left out.
 
 **Blake, 10:14 AM**
 
@@ -132,3 +132,48 @@ The competitive analysis and viability section is published, and the written pla
 - **The math:** about three full projects a year cover the assumed $20,500 in costs. Paying you each $60,000 takes about 21.
 
 The section ends with three tests to pass before going full-time. It's based on public web pages, and I didn't contact any of the companies. I also corrected the plan's tech pack price comparison, because Techpacks.co charges $2,800 for technical wear.
+
+**Claude, 12:00 PM**
+
+_Decision card, later withdrawn: Publish the full-length competitive analysis in the animated plan too?_
+
+No problem. The section is live in both places on the [plan page](https://www.snowden-design.com/sewn-abroad-plan): click "Competition" in the menu for the animated version, or go to pages 15 to 17 of the PDF below it.
+
+The PDF has the full analysis. The animated version is shorter. It leaves out Importivity, Cut and Sew Vietnam, Vimade and Pietra, plus some of the detail behind each point. I haven't changed the live page since you wrote.
+
+**Claude, 12:04 PM**
+
+The full competitive analysis is now live in both parts of the [plan page](https://www.snowden-design.com/sewn-abroad-plan). Refresh to see it. I withdrew the question about which version to use, because your request already asked for the full one in both places.
+
+- **Animated plan:** click "Competition" in the menu. On a phone, swipe the menu sideways to reach it. It now has all nine companies and the full viability text.
+- **PDF:** pages 15 to 17. A new button in the animated section jumps straight there.
+
+I checked the live page at desktop and phone sizes. If you preferred the shorter animated version, I saved it and can put it back.
+
+**Claude, 12:25 PM**
+
+_Decision card: Approve using your own email as the sender for Kryss's note alerts? Options: "Yes, use my email" (recommended) or "No, skip the email alert". Blake chose "Yes, use my email" at 2:44 PM._
+
+**Claude, 12:35 PM**
+
+The notes section is live on [the plan page](https://www.snowden-design.com/sewn-abroad-plan), but **the email alert is not on yet**. It needs your answer on the card above, because it uses your email address as the sender.
+
+**What to tell Kryss:** open the link, press "Leave a note" at the top, write her note and press "Submit notes". It appears on the page right away with her name and the date. I checked this with a test note on the live page.
+
+**To edit or delete a note:** open [Plan Notes in your Wix dashboard](https://manage.wix.com/dashboard/e4c55a55-56f6-4e10-bc67-b41b830e07d8/wix-cms/data/PlanNotes). The one marked "TEST from Claude" is mine, and I'll ask before deleting it once the email works.
+
+With no password, anyone who has the link can read and post notes.
+
+**Claude, 2:44 PM**
+
+Thanks. I'm setting your email as the sender now, then I'll turn the alert on and send one labelled test note, so expect an email about a test.
+
+**Claude, 2:52 PM**
+
+The email alert is on, so [the page](https://www.snowden-design.com/sewn-abroad-plan) is ready to send to Kryss. Each note she submits appears on the page and is emailed to you.
+
+I sent a test note at 2:50 PM, and Wix shows its email as delivered. Look for "Sewn Abroad: new note on the plan" in the inbox for your Wix owner account, and check spam if you don't see it. Wix is still verifying your domain for sending, which it says can take up to 24 hours.
+
+**Did the email arrive?** My two test notes are now hidden, so Kryss won't see them. They're still in [Plan Notes](https://manage.wix.com/dashboard/e4c55a55-56f6-4e10-bc67-b41b830e07d8/wix-cms/data/PlanNotes) as drafts, and I'll delete them for good if you say so.
+
+_On January 1, 2027, at 4:27 PM, Blake asked in the project chat to add the competitor pricing research to this plan._

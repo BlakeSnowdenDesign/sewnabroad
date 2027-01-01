@@ -17,7 +17,10 @@ description: Sewn Abroad plan link, partners, Blake's business-model choices, op
 - Live: https://www.snowden-design.com/sewn-abroad-plan (unlisted, noindex, open to anyone with the link). One full-screen HTML embed on the Wix page "Sewn Abroad Plan"; shared header and footer removed on that page only.
 - Blake wants the animated plan first, then the exact PDF of the written plan directly below it. He rejected a restyled text version.
 - So a change to the Doc needs: export PDF, rebuild the PDF pages, republish. Files and scripts: /mnt/project-files/business-plan/ (page sewn-abroad-plan.html, the PDF, build/).
-- Section "Competitive analysis and viability" added to the Doc, PDF and animated plan 2026-12-30 at Blake's request; he pre-approved publishing that update only.
+- Section "Competitive analysis and viability" added to the Doc, PDF and animated plan 2026-12-30 at Blake's request; he pre-approved publishing that update only. The animated plan now carries the full analysis (all nine companies); the shorter version is saved as build/sewn-abroad-plan-short-competition.html.
+
+- "Notes from Kryss" section live since 2026-12-30: submitted notes show on the page at once. Stored in Wix CMS collection "Plan Notes" (`PlanNotes`; title = name, description = note), where Blake can edit or delete them. Page code on the plan page links the embed (`#html37`) to it; copy in build/wix-page-code.js. Blake wants no password yet.
+- Email alert for new notes is on since 2026-12-30: Wix automation "Email Blake when a plan note is added", sent to the site Owner; Blake approved his own email as the Wix sender. Free plan allows 200 emails (Wix shows 1/200 used). Two notes marked TEST from Claude are hidden (status Draft) and await Blake's OK to delete.
 
 ## Proposed by Claude, NOT confirmed
 - Viability view: start part-time; three tests (3 factories taking 300-500 pieces by week 6, 2 paid pilots by week 13, 3 full-price clients and 1 reorder by month 6).

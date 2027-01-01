@@ -11,4 +11,9 @@
 - First focus: factories and companies in Vietnam that produce apparel for the United States. Research thread started 2026-12-30: "Research Vietnam apparel factories for US".
 - Vietnam factory report and status: /vietnam-factory-research.md
 - Business plan link, proposed prices and status: /business-plan.md
-- Saved project record (Mac, GitHub) and its status: /project-record.md
+- Saved project record (Mac, GitHub) and its status: /project-record.md. Blake chose 2026-12-30 to publish everything in the public repository. Pushed again 2027-01-01 at Blake's request as a handoff for another session (HANDOFF.md); refresh only when Blake asks.
+- The written plan on the live page must look exactly like the PDF, below the animated plan; Blake rejected a restyled version. For the competitive analysis and PDF update, Blake asked for the Wix page to be published at once without asking for permission.
+- Notes from Kryss (live 2026-12-30): her submitted notes show on the plan page and email Blake; Blake confirmed the test email arrived. Blake chose notes visible on the page with no password "yet". Notes live in the Wix "Plan Notes" collection; two hidden TEST drafts there are Claude's. Asked Blake 2026-12-30 15:36 whether to refresh the public GitHub copy; no answer yet.
+- Competitor tech pack services and pricing: /competitor-tech-pack-pricing.md
+- Goal behind the tech pack research (Blake, 2027-01-01): build a digital, three-dimensional tech pack with all options selectable. Handled in the thread "Compare competitors' tech pack services and pricing".
+- 3D tech pack work is PAUSED in this project (Blake, 2027-01-01 16:18 Denver: don't overwrite another thread). Likely the other thread: Claude Code session on Blake's Mac, "Wix site development planning" (session_01JPoKcZwf71V9meubqY1miX), with a detailed brief for an interactive 3D jacket and digital tech pack for the Sewn Abroad site, English and Vietnamese. Not confirmed by Blake.

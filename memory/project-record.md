@@ -3,6 +3,8 @@ name: Project record backup
 description: Where the saved copy of chats, memory, skills and data lives, and GitHub status
 ---
 - Blake asked 2026-12-30 for the whole project to be saved to GitHub (BlakeSnowdenDesign/sewnabroad) and the Mac folder /Users/blakesnowden/WIX Claude/sewnabroad.
-- Blake first chose a private repository, then changed it the same day: "Keep it public" and "Make everything public", after being told that pricing, Wiser notes, Helen's contact details and conversations were being held back. So the full record may be pushed while the repository is public. Passwords, tokens and keys still stay out.
-- GitHub branch: claude/project-thread-nthk3c. Layout: README.md, conversations/, memory/, skills/, data/. Same files in /mnt/project-files/project-record/.
-- Refreshed 2026-12-30 about 11:46 AM Denver with the finished plan (19-page PDF, competitive analysis section). Later changes are not in it.
+- Blake chose 2026-12-30 to keep the repository public and "Make everything public", after being told that included pricing, Wiser notes, Helen's contact details and conversations. Passwords, tokens and keys stay out.
+- 2027-01-01: Blake asked to push the entire project so another session can pick it up. HANDOFF.md at the top of the repository is the starting point.
+- GitHub branch: claude/project-thread-nthk3c. Other sessions push there too: fetch and merge first, never force-push.
+- Left out of the public copy by Claude: Kryss's personal email address and one note about another page on Blake's Wix site. Kryss's submitted notes live only in Wix.
+- The Mac folder is a git clone in use by another session (branch launch-site, uncommitted work). Don't write or run git changes there without checking.
