@@ -1,0 +1,20 @@
+function ed3(s){const r=(a,b)=>{if(s.split(a).length!==2)throw Error(a);s=s.replace(a,()=>b)};
+r('<a href="#questions">Questions</a>','<a href="#questions">Questions</a><a href="#notes">Notes</a>');
+r('<section id="written">',`<section id="notes"><header class="sa-h"><span class="sa-pill">11</span><div><p class="sa-mono">Your thoughts</p><h2>Notes from Kryss</h2></div><p class="sa-note">Write anything: a change, a question or an idea. It appears here for both of you as soon as it is sent.</p></header>
+<form class="nf" onsubmit="return false"><label for="nn">Your name</label><input id="nn" type="text" maxlength="60" value="Kryss" autocomplete="off"><label for="nt">Your note</label><textarea id="nt" rows="6" maxlength="4000" placeholder="What would you change, add or ask?"></textarea><input id="nw" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" hidden><button class="sa-btn" type="button" id="nb">Submit notes</button><p id="ns" role="status"></p></form>
+<h3 class="nh">Notes so far</h3><p id="ne" class="fine">Loading notes.</p><ol id="nl" class="nl"></ol></section>
+<section id="written">`);
+r('.wr{display:grid',`.nf{background:var(--navy);color:#fff;border-radius:28px;padding:28px;display:grid;gap:10px;justify-items:start}.nf label{font-weight:600}.nf input,.nf textarea{width:100%;font:16px/1.45 Archivo,Arial,sans-serif;color:var(--ink);background:#eef7f6;border:1px solid #0a1d2688;border-radius:14px;padding:12px;margin:0 0 8px}.nf input{max-width:380px}.nf button:disabled{opacity:.6;cursor:default}.nf p:empty{display:none}.nh{margin:32px 0 0}.nl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px}.nl li{background:#fff;border-radius:22px;padding:22px 24px;overflow-wrap:anywhere}.nl b{font-size:18px}.nl time{display:block;font-size:15px;color:var(--soft)}.nl p{white-space:pre-wrap;margin:10px 0 0;line-height:1.55}\n.wr{display:grid`);
+r("if('IntersectionObserver'in window)",`let ok=0,tm;const up=m=>parent.postMessage(m,'*'),say=t=>$('ns').textContent=t,free=()=>{clearTimeout(tm);$('nb').disabled=false};
+addEventListener('message',e=>{const m=e.data;if(e.source!==parent||!m||typeof m!=='object')return;
+if(m.type==='notes'&&Array.isArray(m.items)){ok=1;$('ne').textContent=m.items.length?'':'No notes yet. The first one will show here.';$('ne').hidden=!!m.items.length;
+$('nl').replaceChildren(...m.items.map(n=>{const l=document.createElement('li'),b=document.createElement('b'),t=document.createElement('time'),p=document.createElement('p'),d=new Date(n.date);b.textContent=n.name;t.dateTime=d.toISOString();t.textContent=d.toLocaleString('en-US',{dateStyle:'long',timeStyle:'short'});p.textContent=n.note;l.append(b,t,p);return l}))}
+if(m.type==='saved'){free();$('nt').value='';say('Sent. Your note is now on this page.')}
+if(m.type==='failed'){free();say('Your note was not saved. It is still in the box, so press Submit notes to try again.')}});
+$('nb').addEventListener('click',()=>{const name=$('nn').value.trim(),note=$('nt').value.trim();if($('nw').value)return;if(!name||!note){say('Add your name and a note first.');return}
+$('nb').disabled=true;say('Sending.');tm=setTimeout(()=>{free();say('No reply yet. Refresh the page to check whether your note was saved before sending it again.')},20000);up({type:'note',name,note})});
+let tr=0;const ask=()=>{if(ok)return;if(tr++>20){$('ne').textContent='Notes could not load. Refresh the page to try again.';return}up({type:'ready'});setTimeout(ask,1000)};ask();
+if('IntersectionObserver'in window)`);return s}
+function ed4(s){const r=(a,b)=>{if(s.split(a).length!==2)throw Error(a);s=s.replace(a,()=>b)};
+r('<a class="sa-btn" href="#questions">Go to the open questions</a>','<div class="hb"><a class="sa-btn" href="#questions">Go to the open questions</a><a class="sa-btn b2" href="#notes">Leave a note</a></div>');
+r('.nf{background','.hb{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.hb a{margin:0!important}.sa .b2{background:transparent;color:#fff;border:1.5px solid var(--aqua)}.sa .b2:hover{background:#fff;color:var(--ink)}\n.nf{background');return s}

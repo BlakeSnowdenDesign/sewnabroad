@@ -1,0 +1,5 @@
+function ed(s,sec){const r=(a,b)=>{if(s.split(a).length!==2)throw Error(a);s=s.replace(a,()=>b)};
+r('<a href="#questions">Questions</a>','<a href="#competition">Competition</a><a href="#questions">Questions</a>');
+r('<section id="questions"><header class="sa-h"><span class="sa-pill">09','<section id="questions"><header class="sa-h"><span class="sa-pill">10');
+r('<section id="questions">',sec.replace(/<a href="https/g,'<a target="_blank" rel="noopener" href="https')+'\n<section id="questions">');
+r('.wr{display:grid','.cq td{vertical-align:top;line-height:1.4}#competition .sa-card:not(.dark) a{color:#0b6b63;font-weight:600}#competition>*+.sa-card,#competition>.sa-two{margin-top:18px}#competition>.sa-h+.sa-card{margin-top:0;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}.lead{flex:1 1 380px;font-size:clamp(19px,2vw,23px);line-height:1.4;font-weight:600}#competition ul,.cq{margin-top:12px}@media(max-width:760px){.cq thead{display:none}.cq tr{display:block;padding:12px 0;border-top:1px solid #0a1d261c}.cq td{display:block;border:0;padding:2px 0}}\n.wr{display:grid');return s}

@@ -1,5 +1,5 @@
-ka-20:-o	-10:oaparvpetsbesapo	-9:ryjeoe	-5:oj	5:pr	6:ewbromoronoipieveybi	10:roadneplndtomePahoitchhecktcrdcltelyncmokeno	11:acreol	15:ysutebiv	16:auab	20:y:owyembwo	21:ve	25:Wiva	26:at	30:AbntAdmuAcDDnuRe	31:DP	35:hy	36:ny	40:t-	41:Fa	42:Fo	46:ay	67:Te	70:y,	96:We	140:P,
-ke5:49	10:tctote“Std	11:78	13:rsg.awAsg,	15:afws	16:ksswFOnf	18:atnthtxa	20:frowofLefuzekaLo	21:ewwoefwes’ReRoxtzo	22:ttyo	23:raetotftevveffyeovysStsyptvoRS	25:aynynvavoy	26:kue’byeypyRuhy	28:kestp.e.e,wakg.co.p,	30:Af	31:vak-	35:FrFeFoKeFu	38:AdAtCTAg	40:xe	41:ex67xc	45:fefo	55:faFa	58:Pa	63:w.	64:w,	65:LC	76:Tu	77:y,’s	80:y.	81:WeTr	88:Wa	91:TwTyT-	93:Ve	94:r.	95:r,	100:“A	101:AT	109:PA	112:Ye	117:To	118:Te	121:Taf,	127:f.	152:P.	158:P,
+ka-20:-o	-10:oaparvpetsbesapo	-9:ryjeoe	-5:oj	5:pr	6:ewbromoronoipieveybi	10:roadneplndtomePahoitchhecktcrdcltelyncmokeno	11:acreolrc	15:ysutebiv	16:auab	20:y:owyembwo	21:ve	25:Wiva	26:at	30:AbntAdmuAcDDnuRe	31:DP	35:hy	36:ny	40:t-	41:Fa	42:Fo	46:ay	67:Te	70:y,	96:We	140:P,
+ke5:49	10:tctote“Std	11:78	13:rsg.awAsg,	15:afws94	16:ksswFOnfDa	18:atnthtxa	20:frowofLefuzeLo	21:ewwoefwes’ReRokaxtzo	22:ttyo	23:raetotftevveffyeovysStsyptvoRS	25:aynynvavoy	26:kue’byeypyRuhy	28:kestp.e.e,wakg.co.p,o,	30:AfBT	31:vak-Po	35:FrFeFoKeFu	36:Ko7569	38:AdAtCTAg	40:xe	41:ex67xc	45:fefo	55:faFa	58:Pa	63:w.	64:w,	65:LC	76:Tu	77:y,’s	80:y.	81:WeTr	88:Wa	91:TwTyT-	93:Ve	94:r.	95:r,	101:AT	105:“A	109:PA	112:Ye	117:ToYo	118:Te	121:Taf,	127:f.	152:P.	158:P,
 kg10:totcte	13:rs	14:g.	15:ksBy	18:ntat	20:ofLeefowfr	21:ewwoRewezeRo	22:ffov	23:evveraStetttotptye	25:eynv	26:byavnye’ay	28:stkee.e,	30:k-	31:Pe	40:ex	45:fofe	55:Fafa	63:w.	75:’s	78:y.	80:WoWe	81:Tr	91:Tw	92:r.	111:Te	119:f.
 %*245 297 349 377 429
 T760 887;147.75 257.67;795 851
@@ -492,17 +492,16 @@ e12 444 Find the pilots through Ape’s Brain contacts, Denver outdoor brands, a
 C12 517 First-year scenarios
 e12 551 These are planning assumptions, not forecasts. An average full project is one standard style
 >with a $25,000 first order: $5,700 in client fees plus $1,250 from the factory.
-%U23 519 105.86;133.08 519 2.65;433.19 519 89.09;23 576 20.71;50.65 576 74.4;132 576 1.31;23 633 16.19;43.49 633 46.32;94.29 633 2.87;23 689 86.83;23 711 56.89;23 746 10.64;41.06 746 30.41;75.78 746 4.71;84.79 746 30.58;23 768 48.03;23 802 70.94;23 859 52.16
+%U23 567 105.86;133.08 567 2.65;437.16 567 89.09;23 624 52.16;82.11 624 17;23 646 56.89;23 681 31.42;58.73 681 73.02;139.9 681 0.7;23 759 20.84;50.52 759 74.67;131.87 759 1.44;23 816 16.19;43.49 816 46.3;94.26 816 2.9;437.16 816 51.65;496.79 816 55.73;556.54 816 28.02;23 872 86.83;23 894 56.89
 *18 70 122 174
-T459 892;169.36 433.19;494 551 608 664 721 777 834
+T507 905;168.59 437.16;542 599 656 734 791 847
 |Company|What it offers|Published price or minimum
-|^Cosmo Sourcing|Factory search with a Vietnam¬office since 2014|^From $2,999{522.28}, then $60 an hour
-|^Saigon Sourcing|Search, audits, samples,¬production follow-up|Search from $1,499, full project¬from $2,999
-|^Importivity|Sourcing and quality control, Texas\and Vietnam|One flat fee, amount not published
+|^Cosmo Sourcing|Factory search with a Vietnam¬office since 2014|^From $2,999{526.25}, then $60 an hour
+|^Sourcing in¬^Vietnam|Tech pack, sample and factory¬introductions, Ho Chi Minh City|Package price given only on a call
+|^Intrepid Sourcing|Tech packs, samples and\production, Hong Kong and New¬Jersey|Tech pack $197, sample $497
+|^Saigon Sourcing|Search, audits, samples, production¬follow-up|Search from $1,499, full project¬from $2,999
+|^Importivity|Sourcing and quality control, Texas\and Vietnam|^Sourcing from $1,995
 |^Cut and Sew¬^Vietnam|Samples, agreements, order¬oversight, inspections|Fee paid up front, 150 units or¬more
-|^Agile Apparel¬^Source|Full production, Montana and¬Vietnam|From 150 pieces per style, by¬quote
-|^MakeMine|Managed production and import|Fee inside the piece price, about¬1,000 per color in Vietnam
-|^Vimade|Development and small runs in Ho¬Chi Minh City|From 30 pieces per color, by quote
 g41.67 18 Costs assumed:
 e161.59 18  legal and trademark $6,000, Vietnam trip $5,000, bookkeeping and
 e41.67 42 tax $3,000, marketing $3,000, software and hosting $2,000, insurance $1,500.
@@ -517,98 +516,152 @@ e228.56 174  the base case still leaves $45,500.
 B12 237 Competitive analysis and viability
 e12 273 Sewn Abroad looks viable as a part-time service with low startup costs. It is not yet proven
 >as two full-time incomes. This view comes from public web pages read on December 30,
->2026. No competitor was contacted.
+>2026 and January 1, 2027. No competitor was contacted.
 C12 370 Who else does this
-e12 404 Many companies already do part of this work. Cosmo Sourcing is the closest: it charges a
+e12 404 Many companies already do part of this work. Sourcing in Vietnam is the closest match: its
+>30-day package for one style covers a tech pack, pattern, estimated factory price, sample
+>and factory introductions. Cosmo Sourcing is the closest with a published price: it charges a
 >fixed fee, takes no commission and introduces the client to the factory.
-%U595.62 167 81.91;489.23 843 57.91;555.67 843 75.29;639.48 843 0.81;41.67 867 51.38;23 60 31.63;58.94 60 56.81;23 116 39.41
-*602 654 706 758 841
-T0 127;169.36 433.19;35 91
+%U595.62 415 81.91;23 60 10.72;40.98 60 30.5;75.78 60 4.71;84.79 60 30.58;23 82 48.03;23 116 70.94;23 173 52.16;23 230 31.63;58.94 230 56.81;23 286 62.23;23 343 39.41;23 660 31.42;58.73 660 73.18;139.73 660 0.87;23 716 53.54;80.77 716 18.34;23 738 56.89;23 773 70.94;23 830 31.63;58.94 830 56.81
+T0 376;168.59 437.16;35 91 148 205 261 318
 |Company|What it offers|Published price or minimum
+|^Agile Apparel¬^Source|Full production, Montana and¬Vietnam|From 150 pieces per style, by¬quote
+|^MakeMine|Tech packs, managed production¬and import|Fee inside the piece price, about¬1,000 per color in Vietnam
+|^Vimade|Development and small runs in Ho¬Chi Minh City|From 30 pieces per color, by¬quote
 |^Techpacks.co|Tech packs, then supplier referrals|$1,600, or $2,800 for technical¬wear
-|^Pietra|Tech pack only|$1,500
-T328 433;113.39 265.91 485.36;362 397
+|^Stateless|Design through production¬management, New York|Two styles for $1,400 a month¬over 12 months
+|^Pietra|Tech packs from independent¬suppliers|$100 to $1,500
+T600 862;162.91 422.17;635 691 748 805
+|Company|Tech pack, per style|Sourcing and production
+|^Intrepid Sourcing|$197|Production listed “At Cost”, quoted\per order
+|^Sourcing in¬^Vietnam|$350, on an undated page|Three factory introductions, price¬not published
+|^MakeMine|$400–700 simple, $500–900 mid,¬$700–1,250 complex|Fee inside the piece price, amount¬not published
+|^Techpacks.co|$1,600, or $2,800 technical|Retainer: $1,800 a month for at least\three months, or $4,400 a quarter
+e12 413 Freelance designers and commission agents compete too. Agents typically take
+e^595.62 413 3% to 10%
+e12 437 of the order.
+C12 486 Who sells tech packs with sourcing
+e12 520 Six of these companies sell both. Where the tech pack has its own price, it runs from $197
+>to $2,800 per style. Sewn Abroad’s $500 to $1,800 sits inside that range. Intrepid Sourcing
+>is cheaper at every level, and MakeMine is cheaper for technical garments.
+%U400.73 581 74.13;479.44 581 5.02;489.03 581 32.54;12 605 39.97;59.65 605 69.84;137.18 605 52.68;194.55 605 3.17;238.77 605 72.68;316.02 605 23.28;477.44 605 65.91;143.14 663 122.83;274.28 663 43.62;326.22 663 150.36;484.89 663 63.2;556.41 663 42.02;633.55 663 41.28;12 687 60.55;23 60 62.23;23 116 112.73;23 278 148.42;177.54 278 34.65;23 335 112.53;143.2 335 24.08;23 391 50.97;23 426 32.72;59.99 426 15.21;79.51 426 4.71;88.52 426 77.85;23 461 10.19;37.5 461 4.71;46.51 461 100.08;153.34 461 1.41;23 496 61.42;91.89 496 65.22;164.58 496 1.04;23 531 47.5;74.97 531 26.89;109.9 531 17.85
+T0 149;162.91 422.17;35 91
+|Company|Tech pack, per style|Sourcing and production
+|^Stateless|Included, not sold alone|12-month plan: $16,800 for two¬styles, $27,600 for four
+|^Cosmo Sourcing|Quoted, through specialist¬partners|From $2,999 for one country and¬one product category
+T218 541;277.61;253 310 366 401 436 471 506
+|Company|Published price or minimum
+|^VietnamManufacturing.com|Fee itemized in the quote, paid only when an order is¬placed
+|^Vietnam Sourcing Co{167.28}, Da Nang|5–8% commission or $1,500–3,500 a month, orders from¬$15,000
+|^Seditex{73.97}, Ho Chi Minh City|Fixed fee or commission, no amounts
+|^Savvy` Apparel Studio|Not published
+|^Apparel Consulting|Single session, monthly or project, no amounts
+|^BTE Design Sourcing|Not published
+|^Mimicry Saigon|Bags only, quoted per style
+e12 187 Seven more offer both but publish no tech pack price.
+e12 579 Low-cost sellers set the price clients will quote back.
+e^400.73 579 OneAim Apparel
+e521.58 579  charges $89,
+e^12 603 Portugal Clothing Factory
+e197.72 603  €79,
+e^238.77 603 GarmentSpec
+e339.3 603  $199 to $499 and
+e^477.44 603 Human B
+e543.34 603  from $750. None
+e12 627 offers Vietnam factory sourcing on the pages read.
+e12 661 LinkedIn also lists
+e^143.14 661 AMIGEN Fashion
+e265.97 661 ,
+e^274.28 661 Pravia
+e317.91 661 ,
+e^326.22 661 Pham Fashion House
+e476.58 661 ,
+e^484.89 661 VinMake
+e548.09 661 ,
+e^556.41 661 Primo
+e598.42 661  and
+e^633.55 661 FT&C
+e^12 685 Vietnam
+e72.55 685 . The search excerpts read showed no prices.
+C12 734 How the price compares
+e12 768 The starting prices are well below buying a tech pack from Techpacks.co and a factory
+>search from Cosmo Sourcing.
+%*646 698 750 802
+T16 121;113.39 265.91 485.36;51 86
 |One style|Bought separately|Sewn Abroad, own network|Sewn Abroad, new search
 |Standard|$4,599|$2,400|$3,800
 |Technical|$5,799|$3,300|$4,700
-e12 165 Freelance designers and commission agents compete too. Agents typically take
-e^595.62 165 3% to 10%
-e12 189 of the order.
-C12 238 How the price compares
-e12 272 The starting prices are well below buying a tech pack from Techpacks.co and a factory
->search from Cosmo Sourcing.
-e12 471 The gap is not all advantage. Cosmo Sourcing typically returns 2 to 6 quotes and has worked
+T296 559;255.17 332.91;331 388 444 501
+|Company|Total|What it covers
+|Intrepid Sourcing|$694|Tech pack and sample, production quoted¬separately
+|Sewn Abroad, own network|$3,200|Tech pack $900, factory match $1,500, sampling\$800
+|Techpacks.co, quarterly¬retainer|$6,000|Tech pack $1,600 and retainer $4,400, samples¬extra
+|Stateless, two-style minimum|$16,800|Two styles over 12 months, through production¬management
+e12 159 The gap is not all advantage. Cosmo Sourcing typically returns 2 to 6 quotes and has worked
 >in Vietnam since 2014. Sewn Abroad starts with one factory relationship, so its lower price
 >buys less choice today.
-C12 568 Where Sewn Abroad can win
-g41.67 602 One team from sketch to first order.
-e314.55 602  None of the nine lists fixed prices for the tech
-e41.67 626 pack, factory match and first order together.
-g41.67 654 Translation on the call.
-e210.69 654  Kryss works in the client’s time zone and speaks for the client in
-e41.67 678 Vietnamese.
-g41.67 706 First-hand technical experience.
-e286.61 706  Blake has built a technical fishing line and can explain
-e41.67 730 why a seam or zipper matters.
-g41.67 758 Open fees.
-e124.28 758  The client sees every fee, including the one the factory pays.
-C12 807 Where rivals are stronger
-g41.67 841 Track record.
-e142.48 841  Cosmo Sourcing already has an outdoor client:
-e^489.23 841 a hunting and fishing
-e^41.67 865 retailer
-e93.05 865  toured seven factories and is placing a first order of about 15,000 pieces.
-%U41.67 359 6.81;53.12 359 2.71;60.41 359 34.27;99.33 359 144.94;248.84 359 43.8;331.69 411 140.81;477.07 411 18.75;500.47 411 102.61
-*18 70 122 229 281 333 409 516 544 572 600 628
-g41.67 18 People in Vietnam.
-e182.53 18  Several rivals have staff there who can visit factories without a flight
-e41.67 42 from Denver.
-g41.67 70 Hidden fees feel free.
-e204.91 70  Managed producers put their fee inside the piece price, so a
-e41.67 94 client may see $4,700 in service fees as extra.
-g41.67 122 Neutrality.
-e120.73 122  Cosmo Sourcing says it takes no commission. Sewn Abroad’s 5% factory fee
-e41.67 146 is harder to defend beside that.
-C12 195 The money test
-g41.67 229 Break-even is low.
-e179.22 229  At $6,950 per full project, three projects cover the $20,500 of
-e41.67 253 yearly costs. Without the factory fee it takes four.
-g41.67 281 Two salaries are far off.
-e216.3 281  Paying each partner $60,000 takes about 21 full projects a
-e41.67 305 year. The strong case has 18, plus 16 tech packs.
-g41.67 333 Order size decides demand.
-e253.52 333  Cosmo Sourcing says outdoor factories in Vietnam
-e^41.67 357 typically want 500 to 1,000 pieces
-e292.64 357  per style and color. Many new brands cannot order
-e41.67 381 that much.
-g41.67 409 Most new firms face long odds.
-e278.42 409  About
-e^331.69 409 49% of new US employer businesses
-e603.08 409  last five
-e41.67 433 years.
-C12 482 What would make this not work
-e41.67 516 Wiser will not take first orders of 300 to 500 pieces, and no second factory will either.
-e41.67 544 Clients buy the tech pack, then take it to a factory themselves.
-e41.67 572 Projects take much more than 60 hours, which pushes pay below the $95 rate.
-e41.67 600 A duty increase in 2027 makes small Vietnam orders too expensive to sell.
-e41.67 628 Kryss or Blake cannot give steady weekly hours.
-C12 677 Recommendation
-e12 711 Start, but keep it part-time until these three tests are met. If two of them fail by month six,
+e12 241 Against companies that do both, Sewn Abroad sits in the middle. These totals are for one
+>standard style.
+C12 612 Where Sewn Abroad can win
+g41.67 646 One team from sketch to first order.
+e314.55 646  None of these companies publishes fixed prices
+e41.67 670 for the tech pack, factory match, sampling and first order on a single style.
+g41.67 698 Translation on the call.
+e210.69 698  Kryss works in the client’s time zone and speaks for the client in
+e41.67 722 Vietnamese.
+g41.67 750 First-hand technical experience.
+e286.61 750  Blake has built a technical fishing line and can explain
+e41.67 774 why a seam or zipper matters.
+g41.67 802 Open fees.
+e124.28 802  The client sees every fee, including the one the factory pays.
+%U489.23 54 58.2;555.39 54 75.86;639.2 54 1.09;41.67 78 51.38;41.67 497 6.81;53.17 497 2.67;60.41 497 34.27;99.38 497 106.24;209.77 497 34.49;248.84 497 43.8;331.69 549 140.81;477.07 549 18.75;500.51 549 102.57
+*52 104 156 208 260 367 419 471 547 654 682 710 738 766
+C12 18 Where rivals are stronger
+g41.67 52 Track record.
+e142.48 52  Cosmo Sourcing already has an outdoor client:
+e^489.23 52 a hunting and fishing
+e^41.67 76 retailer
+e93.05 76  toured seven factories and is placing a first order of about 15,000 pieces.
+g41.67 104 People in Vietnam.
+e182.53 104  Several rivals have staff there who can visit factories without a flight
+e41.67 128 from Denver.
+g41.67 156 Cheaper tech packs.
+e198.44 156  Intrepid Sourcing sells one for $197. MakeMine’s most complex
+e41.67 180 tech pack tops out at $1,250, against $1,800 here.
+g41.67 208 Hidden fees feel free.
+e204.91 208  Managed producers put their fee inside the piece price, so a
+e41.67 232 client may see $4,700 in service fees as extra.
+g41.67 260 Neutrality.
+e120.73 260  Cosmo Sourcing says it takes no commission, and so does Sourcing in
+e41.67 284 Vietnam’s tour page. Sewn Abroad’s 5% factory fee is harder to defend beside that.
+C12 333 The money test
+g41.67 367 Break-even is low.
+e179.22 367  At $6,950 per full project, three projects cover the $20,500 of
+e41.67 391 yearly costs. Without the factory fee it takes four.
+g41.67 419 Two salaries are far off.
+e216.3 419  Paying each partner $60,000 takes about 21 full projects a
+e41.67 443 year. The strong case has 18, plus 16 tech packs.
+g41.67 471 Order size decides demand.
+e253.52 471  Cosmo Sourcing says outdoor factories in Vietnam
+e^41.67 495 typically want 500 to 1,000 pieces
+e292.64 495  per style and color. Many new brands cannot order
+e41.67 519 that much.
+g41.67 547 Most new firms face long odds.
+e278.42 547  About
+e^331.69 547 49% of new US employer businesses
+e603.08 547  last five
+e41.67 571 years.
+C12 620 What would make this not work
+e41.67 654 Wiser will not take first orders of 300 to 500 pieces, and no second factory will either.
+e41.67 682 Clients buy the tech pack, then take it to a factory themselves.
+e41.67 710 Projects take much more than 60 hours, which pushes pay below the $95 rate.
+e41.67 738 A duty increase in 2027 makes small Vietnam orders too expensive to sell.
+e41.67 766 Kryss or Blake cannot give steady weekly hours.
+C12 815 Recommendation
+e12 849 Start, but keep it part-time until these three tests are met. If two of them fail by month six,
 >sell tech packs and factory calls only.
-e23.77 769 `1.
-g41.67 769 By week six:
-e136.19 769  three factories confirm in writing that they accept 300 to 500 pieces per
-e41.67 793 style.
-e23.77 821 `2.
-g41.67 821 By week 13:
-e131.67 821  two pilot clients have paid, and each took 60 hours or less.
-e23.77 849 `3.
-g41.67 849 By month six:
-e143.72 849  three more clients have paid full price, and one has reordered.
-e12 882 Sell technical and outdoor wear first. It is where a generalist has the least to say and where
->the $1,800 technical tech pack is still $1,000 below Techpacks.co.
-%K529 557 624 652 680 708 775 803 831 859 887
-T56 422;300.03;90 147 182 238 295 352 387
+%K855 883
+T382 749;300.03;417 473 508 565 621 678 713
 |Risk|What to do
 |Fees seen as double-dipping|Publish the factory fee and put it in every client¬contract
 |Reliance on one factory|Add two or three more before advertising widely
@@ -617,28 +670,45 @@ T56 422;300.03;90 147 182 238 295 352 387
 |Kryss is the only translator|Line up a backup interpreter and build a bilingual¬garment glossary
 |Technical projects overrun|Two revision rounds, then hourly
 |Client goes direct after introduction|Paid stages up front, plus the 12-month window
-B12 22 Risks and open decisions
-C12 476 For Blake and Kryss to decide
-g12 509 Name and brand
-e41.67 543 What is the final business name, and does it pass a trademark and domain check?
-e41.67 571 Will the LLC use that same name, or a neutral one with a trade name on top?
-g12 605 Company setup
-e41.67 638 Is a 50/50 Colorado LLC the right structure for both of you?
-e41.67 666 Whose address and which registered agent go on the public record?
-e41.67 694 Will it be run by both members, or by a named manager?
-e41.67 722 Who breaks a tie, and what happens if one partner wants to leave?
-g12 756 Roles and pay
-e41.67 789 Who owns tech packs and garment development?
-e41.67 817 Who takes the first sales call?
-e41.67 845 How many hours a week can each of you commit?
-e41.67 873 Are operations hours paid before profits are split 50/50?
-e41.67 901 Who covers translation when Kryss is away?
-%K38 66 94 161 189 217
-g12 18 Money
-e41.67 52 Which bank, and what payment size needs both approvals?
-e41.67 80 Are the starting prices right for the clients you want?
-e41.67 108 Will you ask Wiser for 5% of the first order?
-g12 141 Factories and launch
-e41.67 175 Who actually sews at Wiser, and what are its minimums?
-e41.67 203 Which two or three factories come next?
-e41.67 231 Who are the two pilot clients?
+e23.77 18 `1.
+g41.67 18 By week six:
+e136.19 18  three factories confirm in writing that they accept 300 to 500 pieces per
+e41.67 42 style.
+e23.77 70 `2.
+g41.67 70 By week 13:
+e131.67 70  two pilot clients have paid, and each took 60 hours or less.
+e23.77 98 `3.
+g41.67 98 By month six:
+e143.72 98  three more clients have paid full price, and one has reordered.
+e12 132 Sell technical and outdoor wear first. It is where a generalist has the least to say and where
+>the $1,800 technical tech pack is still $1,000 below Techpacks.co. It is $550 above
+>MakeMine’s top price, so it needs visible extras such as material sourcing and a Vietnamese
+>version.
+e12 237 Do not sell Sewn Abroad as the cheap option. Offer the tech pack, factory match and
+>sampling as one $3,200 package for a standard garment. First, ask Sourcing in Vietnam
+>what its 30-day package costs, and ask Intrepid Sourcing what “At Cost” includes.
+B12 348 Risks and open decisions
+C12 802 For Blake and Kryss to decide
+g12 836 Name and brand
+e41.67 869 What is the final business name, and does it pass a trademark and domain check?
+e41.67 897 Will the LLC use that same name, or a neutral one with a trade name on top?
+%K38 66 94 122 189 217 245 273 301 368 396 424 491 519 547
+g12 18 Company setup
+e41.67 52 Is a 50/50 Colorado LLC the right structure for both of you?
+e41.67 80 Whose address and which registered agent go on the public record?
+e41.67 108 Will it be run by both members, or by a named manager?
+e41.67 136 Who breaks a tie, and what happens if one partner wants to leave?
+g12 169 Roles and pay
+e41.67 203 Who owns tech packs and garment development?
+e41.67 231 Who takes the first sales call?
+e41.67 259 How many hours a week can each of you commit?
+e41.67 287 Are operations hours paid before profits are split 50/50?
+e41.67 315 Who covers translation when Kryss is away?
+g12 348 Money
+e41.67 382 Which bank, and what payment size needs both approvals?
+e41.67 410 Are the starting prices right for the clients you want?
+e41.67 438 Will you ask Wiser for 5% of the first order?
+g12 472 Factories and launch
+e41.67 505 Who actually sews at Wiser, and what are its minimums?
+e41.67 533 Which two or three factories come next?
+e41.67 561 Who are the two pilot clients?
