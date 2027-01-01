@@ -17,7 +17,7 @@ Sewn Abroad (working name, not final) takes American brands from a sketch to a f
 | Vietnam factory research | Delivered, awaiting Blake's review. Desk research only | `data/factory-research/` |
 | Business plan | Finished with the competitor pricing added, 21-page PDF | `data/business-plan/` |
 | Competitor tech pack pricing | Delivered, awaiting Blake's review | `data/competitor-research/` |
-| Plan page for Kryss | Live. The update with the competitor pricing was still being published when this was written, so check the page | https://www.snowden-design.com/sewn-abroad-plan |
+| Plan page for Kryss | Live with the competitor pricing since January 1, 2027. Same file as `data/business-plan/sewn-abroad-plan.html` | https://www.snowden-design.com/sewn-abroad-plan |
 | Email to Kryss | Drafted in Apple Mail. Not known whether Blake sent it | `conversations/07-draft-email-to-kryss.md` |
 | Launch website | Draft brief. Typeface approved, visual direction on hold | `SITE-BRIEF.md` |
 | Atelier film | Prototype videos made by a session on Blake's Mac | `assets/website-animation/atelier-film/` |
