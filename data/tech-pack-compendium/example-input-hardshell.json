@@ -1,0 +1,22 @@
+{
+  "style_id": "CONCEPT-SHELL-001",
+  "garment_profile_id": "hardshell",
+  "base_size": null,
+  "size_range": null,
+  "fit_intent": "Layering shell; proposed concept only",
+  "feature_choices": {
+    "sleeve": "raglan",
+    "hood": "present; construction not yet specified",
+    "closure": "front zipper",
+    "layering": "technical shell; laminate construction unconfirmed",
+    "vent": "pit vent proposed",
+    "seams": "sealing method and test targets pending",
+    "pockets": "configuration pending"
+  },
+  "body_chart": null,
+  "pattern_source": null,
+  "materials": [],
+  "measurements": [],
+  "status": "CONCEPT_ONLY",
+  "notes": "No numeric dimensions, physical fabric parameters, grade or performance claims approved. This is a fictional input example, not a production spec."
+}

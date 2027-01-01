@@ -1,0 +1,61 @@
+id	category	title	access	url	coverage
+SY01	knit tops	Oversized tee	public educational example	https://sylai.co/examples/oversized-t-shirt-tech-pack	Flat, measurements, sewing, PDF
+SY02	sweats	Pullover hoodie	public educational example	https://sylai.co/examples/hoodie-tech-pack	Flat, measurements, sewing, PDF
+SY03	knit tops	Classic tee	public educational example	https://sylai.co/examples/t-shirt-tech-pack	Flat, measurements, sewing, PDF
+SY04	bottoms	Cargo pants	public educational example	https://sylai.co/examples/cargo-pants-tech-pack	Flat, measurements, sewing, PDF
+SY05	sweats	Crewneck sweatshirt	public educational example	https://sylai.co/examples/sweatshirt-tech-pack	Flat, measurements, sewing, PDF
+SY06	outerwear	Denim jacket	public educational example	https://sylai.co/examples/denim-jacket-tech-pack	Flat, measurements, sewing, PDF
+SY07	knit tops	Polo shirt	public educational example	https://sylai.co/examples/polo-shirt-tech-pack	Flat, measurements, sewing, PDF
+SY08	dresses	Summer dress	public educational example	https://sylai.co/examples/summer-dress-tech-pack	Flat, measurements, sewing, PDF
+SY09	activewear	Athletic leggings	public educational example	https://sylai.co/examples/leggings-tech-pack	Flat, measurements, sewing, PDF
+SY10	sweats	Zip hoodie	public educational example	https://sylai.co/examples/zip-up-hoodie-tech-pack	Flat, measurements, sewing, PDF
+TP01	sweats	Panelled pullover hoodie	public sample PDF via index	https://www.techpackit.com/resources/example-tech-packs	Construction and professional presentation
+TP02	activewear	2-in-1 running shorts	public sample PDF via index	https://www.techpackit.com/resources/example-tech-packs	Layered shorts and liner
+TP03	knit tops	Relaxed tee	public sample PDF via index	https://www.techpackit.com/resources/example-tech-packs	Fit, construction and flat drawings
+GS01	knit tops	T-shirt	public page-by-page example	https://www.garmentspec.com/tech-pack-examples/	Grading, BOM, tolerances
+GS02	sweats	Hoodie	public page-by-page example	https://www.garmentspec.com/tech-pack-examples/	Grading, BOM, tolerances
+GS03	bottoms	Jeans	public page-by-page example	https://www.garmentspec.com/tech-pack-examples/	Grading, BOM, tolerances
+AD01	knit tops	Classic crewneck tee	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	18 published POM rows
+AD02	knit tops	Boxy tee	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	19 published POM rows
+AD03	knit tops	Graphic tee	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	17 published POM rows
+AD04	woven tops	Oxford shirt	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	36 published POM rows
+AD05	bottoms	Cuffed joggers	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	21 published POM rows
+AD06	sweats	Drop-shoulder hoodie	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	26 published POM rows
+AD07	bottoms	Utility cargo pants	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	26 published POM rows
+AD08	skirts	A-line mini skirt	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	20 published POM rows
+AD09	bottoms	High-rise jeans	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	24 published POM rows
+AD10	dresses	Maxi slip dress	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	20 published POM rows
+AD11	knitwear	Intarsia crewneck sweater	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	24 published POM rows
+AD12	accessories	Ribbed beanie	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	13 published POM rows
+AD13	tailoring	Two-button blazer	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	37 published POM rows
+AD14	footwear	Canvas sneaker	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	30 published POM rows; adjacent category only
+AD15	bags	Suede backpack	generated sample PDF via index	https://www.adstronaut.net/blog/tech-pack-examples	28 published POM rows; adjacent category only
+AD16	woven tops	Utility overshirt	AI-assisted product export via index	https://www.adstronaut.net/blog/tech-pack-examples	14 pages, 30 published POM rows; not verified production
+FU01	outerwear	Hunting jacket	inspected public sample PDF	https://www.fush.rs/documents/Sample_Tech_Pack_Advanced.pdf	16 pages; front/back/interior, BOM, seams, measurements
+SK01	technical outerwear	Ski jacket	inspected public portfolio PDF	https://static1.squarespace.com/static/6417b975e77cf06d37e3f442/t/646fda3411dfb258c3154a85/1685051957186/Ski%2BJacket%2BTechPack.pdf	11 pages; CAD pattern and multi-component construction
+TG01	bottoms	Pants fit pack	public portfolio PDF	https://www.tatianagrande.com/assets/tech-packs/Tech_Pack_Pants_Fit.pdf	Fit and measurement documentation
+PT01	bottoms	Mens pants	public portfolio PDF	https://static1.squarespace.com/static/6034828e43a6ee3fd8fba623/t/61dce3e5cd63f51e8527c40c/1641866229642/TechPack.xlsx-2.pdf	Flat drawings and details
+BR01	activewear	Sports bras and tops	public portfolio PDF	https://static1.squarespace.com/static/57218bc42fe131dadf79a5b7/t/65592dfecff7ea40fca5c56a/1700343294779/TECHPACKS_TOPSwatermark.pdf	Cups, mesh, straps, bonded hems
+SW01	swimwear	Swimwear construction checklist	public checklist PDF	https://shunwangapparel.com/wp-content/themes/shunwang-theme/assets/downloads/Shunwang_Tech_Pack_Checklist.pdf	Lining, elastic, apertures, hardware, decoration
+BB01	children	Baby bodysuit	product specification PDF	https://www.th4.com/pdf/8449.pdf	Not full tech pack; dimensions and product specification
+SI01	general	Manufacturer tech-pack template	blank form PDF	https://siatexgarments.com/wp/wp-content/themes/siatex/assets/downloads/siatex-tech-pack-template.pdf	Sections for styles and POM
+BO01	general	BOMME Studio template	free template landing page	https://www.bommestudio.com/free-tech-pack-template	Template reference, not actual populated pack
+EN01	general	Entreupia garment forms	template catalog	https://entreupia.com/pages/tech-pack-templates	Individual tops, bottoms, outerwear and hats
+TH01	general	Threadpack measurement templates	template catalog	https://threadpack.com/templates	Style-specific POM templates
+FF01	general	The Fashion File	paid catalog preview	https://www.the-fashion-file.com/fashion-tech-packs	Not accessed behind paywall
+SD01	general	Seam Department toolkit	email-gated download	https://seamdepartment.com/resources/tech-pack-toolkit	Tee, workwear jacket and trucker hat; not acquired
+FD01	activewear	FittDesign garment tech packs	paid catalog preview	https://www.fittdesign.com/products/tech-packs/t-shirts?style=ladies-set-in-sleeve-split-hem-relaxed-tee-tech-pack	Activewear, tops, outerwear, bottoms, intimates and kids
+FD02	swimwear	FittDesign swimwear packs	paid catalog preview	https://www.fittdesign.com/products/tech-packs/swimwear?style=ladies-underwire-2-set-bikini-tech-pack	Swim, bikini and wetsuit reference categories
+VJ01	lingerie	Van Jonsson lingerie specification sheets	paid catalog preview	https://vanjonssondesign.com/blog/2017/1/12/specification-sheets-and-tech-sheets-digital-downloads	Bra and brief specialization
+UF01	skirts	University of Fashion skirt tech pack	training preview	https://www.universityoffashion.com/lessons/how-to-create-a-basic-skirt-tech-pack/	Skirt methodology
+UF02	outerwear	University of Fashion leather jacket	training preview	https://www.universityoffashion.com/lessons/tech-pack-leather-jacket/	Leather jacket methodology
+TC01	general	Techpacker guide	public guide PDF	https://techpacker.com/blog/content/files/2023/05/Ebook-for-The-Ultimate-guide-to-Tech-packs-.pdf	Tech pack documents and workflow
+CL01	3D	CLO-SET 3D tech pack	official documentation	https://support.clo-set.com/hc/en-us/articles/45303161788057-3D-Tech-pack	3D tech pack capabilities
+CL02	3D	CLO DXF import/export	official documentation	https://support.clo3d.com/hc/en-us/articles/115000493067-2D-Pattern-DXF-Import-Export	DXF AAMA/ASTM and unit handling
+CL03	3D	CLO schematic render	official documentation	https://support.clo3d.com/hc/en-us/articles/115000411227-Schematic-Render	Technical rendering
+BW01	3D	Browzwear tech pack	official documentation	https://help.browzwear.com/en/articles/13065818-creating-a-tech-pack	Tech pack workflow
+BW02	3D	Browzwear glTF	official documentation	https://help.browzwear.com/en/articles/13065798-gltf-support	Web-friendly glTF v2
+BW03	3D	Browzwear material import	official documentation	https://help.browzwear.com/en/articles/13065600-adding-material	Material and trim assignment; default physics caution
+BW04	3D	Browzwear true-to-life materials	official documentation	https://help.browzwear.com/en/articles/13065661-creating-true-to-life-materials	3D trims and multilayer fabrics
+ISO01	standards	ISO 8559-1 body measurement definitions	official standard abstract	https://www.iso.org/standard/61686.html	Body measurement definitions, not garment spec values
+ED01	general	Apparel skills education handbook	public educational PDF	https://www.sscamh.com/public/backend-assets/js/ckfinder/files/Fashion%20Designer_V4_0_ENG_PHB-compressed.pdf	Tech pack sections and factory communication

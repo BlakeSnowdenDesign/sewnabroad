@@ -1,0 +1,3611 @@
+{
+  "version": "1.0",
+  "profiles": {
+    "tee": {
+      "id": "tee",
+      "family": "knit tops",
+      "english": "T-shirt",
+      "vietnamese": "Áo thun",
+      "base_modules": "top_body sleeve_setin neck_rib hem_finish",
+      "optional_modules": "sleeve_drop sleeve_raglan neck_bind pockets artwork asymmetric",
+      "design_options": "crew/V/scoop neck; standard/boxy/oversized/slim; short/long sleeve; straight/dropped hem",
+      "technical_focus": "Single jersey shrinkage, neckline recovery, shoulder stability",
+      "references": "SY01 SY03 GS01 TP03 AD01 AD02 AD03"
+    },
+    "tank": {
+      "id": "tank",
+      "family": "knit tops",
+      "english": "Tank / sleeveless top",
+      "vietnamese": "Áo ba lỗ",
+      "base_modules": "top_body sleeveless neck_bind hem_finish",
+      "optional_modules": "neck_rib pockets artwork",
+      "design_options": "racerback; muscle; fitted; cropped; deep/standard armhole",
+      "technical_focus": "Armhole shape and binding ratio",
+      "references": "FD01 EN01"
+    },
+    "long_sleeve_tee": {
+      "id": "long_sleeve_tee",
+      "family": "knit tops",
+      "english": "Long-sleeve tee",
+      "vietnamese": "Áo thun dài tay",
+      "base_modules": "top_body sleeve_setin neck_rib hem_finish",
+      "optional_modules": "sleeve_raglan sleeve_drop rib_cuff artwork",
+      "design_options": "crew/mock; slim/relaxed; thumbhole cuff if specified",
+      "technical_focus": "Sleeve length, elbow, cuff recovery",
+      "references": "SY03 FD01"
+    },
+    "polo": {
+      "id": "polo",
+      "family": "knit tops",
+      "english": "Polo shirt",
+      "vietnamese": "Áo polo",
+      "base_modules": "top_body sleeve_setin collar_polo hem_finish",
+      "optional_modules": "pockets rib_cuff artwork",
+      "design_options": "short/long sleeve; rib/cut collar; side vents",
+      "technical_focus": "Piqué structure, placket and collar roll",
+      "references": "SY07"
+    },
+    "compression_top": {
+      "id": "compression_top",
+      "family": "activewear",
+      "english": "Compression / performance top",
+      "vietnamese": "Áo thể thao ôm sát",
+      "base_modules": "top_body sleeve_setin neck_bind hem_finish",
+      "optional_modules": "sleeve_raglan sleeveless gusset artwork",
+      "design_options": "crew/mock; zoned mesh; raglan; short/long sleeve",
+      "technical_focus": "4-way stretch and negative ease, seam placement, recovery",
+      "references": "FD01"
+    },
+    "button_shirt": {
+      "id": "button_shirt",
+      "family": "woven tops",
+      "english": "Button-up shirt",
+      "vietnamese": "Áo sơ mi",
+      "base_modules": "top_body sleeve_setin collar_stand button_front yoke hem_finish sleeve_placket",
+      "optional_modules": "pockets artwork",
+      "design_options": "short/long; regular/slim; button-down/spread/point; curved hem",
+      "technical_focus": "Stand, collar roll, sleeve placket, cuff geometry",
+      "references": "AD04 EN01"
+    },
+    "blouse": {
+      "id": "blouse",
+      "family": "woven tops",
+      "english": "Blouse",
+      "vietnamese": "Áo kiểu",
+      "base_modules": "top_body sleeve_setin neck_bind hem_finish",
+      "optional_modules": "collar_stand button_front sleeveless pockets pleats straps artwork sleeve_placket asymmetric",
+      "design_options": "drape; darts; tie neck; puff sleeve; concealed placket",
+      "technical_focus": "Darts and gathering; fabric transparency/drape",
+      "references": "AD04 EN01"
+    },
+    "overshirt": {
+      "id": "overshirt",
+      "family": "woven tops",
+      "english": "Overshirt / shacket",
+      "vietnamese": "Áo sơ mi khoác",
+      "base_modules": "top_body sleeve_setin collar_stand button_front hem_finish",
+      "optional_modules": "yoke pockets lining artwork",
+      "design_options": "utility; flannel; quilted; snap/button; relaxed layering",
+      "technical_focus": "Pocket gusset, layering ease and overlap",
+      "references": "AD16 FU01"
+    },
+    "fishing_shirt": {
+      "id": "fishing_shirt",
+      "family": "woven tops",
+      "english": "Technical fishing shirt",
+      "vietnamese": "Áo câu cá kỹ thuật",
+      "base_modules": "top_body sleeve_setin collar_stand button_front yoke hem_finish",
+      "optional_modules": "pockets vents artwork",
+      "design_options": "vented back; roll-tab sleeve; sun collar; mesh panels",
+      "technical_focus": "Airflow, vent layers, UV claim only tested; pocket access",
+      "references": "AD04 AD16 FD01"
+    },
+    "sweatshirt": {
+      "id": "sweatshirt",
+      "family": "sweats",
+      "english": "Crewneck sweatshirt",
+      "vietnamese": "Áo nỉ cổ tròn",
+      "base_modules": "top_body sleeve_setin neck_rib rib_cuff",
+      "optional_modules": "sleeve_raglan sleeve_drop pockets artwork",
+      "design_options": "fleece/terry; oversized; raglan; drop shoulder",
+      "technical_focus": "Rib recovery and dimensional stability",
+      "references": "SY05"
+    },
+    "hoodie": {
+      "id": "hoodie",
+      "family": "sweats",
+      "english": "Pullover hoodie",
+      "vietnamese": "Áo hoodie chui đầu",
+      "base_modules": "top_body sleeve_setin hood rib_cuff",
+      "optional_modules": "sleeve_drop sleeve_raglan pockets lining artwork",
+      "design_options": "2/3 piece hood; kangaroo/separate pockets; drop shoulder; no cord option",
+      "technical_focus": "Hood opening, neck match, rib ratios",
+      "references": "SY02 TP01 GS02 AD06"
+    },
+    "zip_hoodie": {
+      "id": "zip_hoodie",
+      "family": "sweats",
+      "english": "Zip hoodie",
+      "vietnamese": "Áo hoodie khóa kéo",
+      "base_modules": "top_body sleeve_setin hood rib_cuff front_zip",
+      "optional_modules": "pockets sleeve_drop lining artwork",
+      "design_options": "full/half zip; split kangaroo; hood lined/unlined",
+      "technical_focus": "Zipper stability on stretch, hood layering",
+      "references": "SY10 EN01"
+    },
+    "sweater": {
+      "id": "sweater",
+      "family": "knitwear",
+      "english": "Sweater / pullover",
+      "vietnamese": "Áo len chui đầu",
+      "base_modules": "knitwear neck_rib",
+      "optional_modules": "rib_cuff artwork",
+      "design_options": "fully fashioned; cut-and-sew; seamless; cable/intarsia/jacquard",
+      "technical_focus": "Gauge and yarn, stitch mapping and knit shaping",
+      "references": "AD11"
+    },
+    "cardigan": {
+      "id": "cardigan",
+      "family": "knitwear",
+      "english": "Cardigan",
+      "vietnamese": "Áo len cài khuy",
+      "base_modules": "knitwear button_front hem_finish",
+      "optional_modules": "rib_cuff pockets artwork",
+      "design_options": "V/crew; zip or buttons; fully fashioned",
+      "technical_focus": "Gauge, placket and rib shaping",
+      "references": "AD11 EN01"
+    },
+    "denim_jacket": {
+      "id": "denim_jacket",
+      "family": "outerwear",
+      "english": "Denim jacket",
+      "vietnamese": "Áo khoác denim",
+      "base_modules": "top_body sleeve_setin collar_stand button_front yoke pockets hem_finish",
+      "optional_modules": "lining vents artwork",
+      "design_options": "trucker; chore; lined/unlined; waist tabs",
+      "technical_focus": "Wash/shrink, seam bulk, buttons, yoke and pocket geometry",
+      "references": "SY06 FU01"
+    },
+    "work_jacket": {
+      "id": "work_jacket",
+      "family": "outerwear",
+      "english": "Workwear / chore jacket",
+      "vietnamese": "Áo khoác lao động",
+      "base_modules": "top_body sleeve_setin collar_stand pockets hem_finish",
+      "optional_modules": "button_front front_zip lining vents shell_layers artwork",
+      "design_options": "patch/welt/bellows pockets; reinforced elbows; lined/unlined",
+      "technical_focus": "Stress locations, hardware and layering; no certification claim",
+      "references": "FU01 SD01"
+    },
+    "hunting_jacket": {
+      "id": "hunting_jacket",
+      "family": "outerwear",
+      "english": "Field / hunting jacket",
+      "vietnamese": "Áo khoác dã ngoại",
+      "base_modules": "top_body sleeve_raglan pockets collar_stand front_zip lining vents hem_finish",
+      "optional_modules": "hood shell_layers artwork",
+      "design_options": "waxed shell; handwarmer pockets; storm flap; action back",
+      "technical_focus": "Interior/exterior layers and pocket access",
+      "references": "FU01"
+    },
+    "softshell": {
+      "id": "softshell",
+      "family": "technical outerwear",
+      "english": "Softshell jacket",
+      "vietnamese": "Áo khoác softshell",
+      "base_modules": "top_body sleeve_raglan front_zip collar_standonly pockets hem_finish",
+      "optional_modules": "hood elastic_cuff vents shell_layers artwork",
+      "design_options": "hood/stand collar; stretch woven; bonded fleece; adjustable hem",
+      "technical_focus": "Stretch direction, membrane if present and articulation",
+      "references": "SK01 FU01"
+    },
+    "hardshell": {
+      "id": "hardshell",
+      "family": "technical outerwear",
+      "english": "Hardshell / rain jacket",
+      "vietnamese": "Áo khoác chống mưa",
+      "base_modules": "top_body sleeve_raglan front_zip hood shell_layers pockets hem_finish",
+      "optional_modules": "elastic_cuff vents lining artwork cuff_opening",
+      "design_options": "2/2.5/3 layer; pit zip; helmet hood; drop hem; seam-taped",
+      "technical_focus": "Sealing paths, laminate, hood adjustment and weather test data",
+      "references": "SK01 FU01"
+    },
+    "ski_jacket": {
+      "id": "ski_jacket",
+      "family": "technical outerwear",
+      "english": "Ski / snowboard jacket",
+      "vietnamese": "Áo khoác trượt tuyết",
+      "base_modules": "top_body sleeve_setin front_zip hood shell_layers pockets vents hem_finish",
+      "optional_modules": "insulation lining elastic_cuff rib_cuff artwork powder_skirt cuff_opening",
+      "design_options": "insulated/shell; powder skirt; pass pocket; helmet hood; pit vents",
+      "technical_focus": "Gaiter/powder skirt, insulation, waterproof construction and layered fit",
+      "references": "SK01 FU01"
+    },
+    "puffer": {
+      "id": "puffer",
+      "family": "outerwear",
+      "english": "Puffer / insulated jacket",
+      "vietnamese": "Áo khoác phao",
+      "base_modules": "top_body sleeve_setin front_zip insulation pockets hem_finish",
+      "optional_modules": "hood collar_standonly lining elastic_cuff artwork",
+      "design_options": "down/synthetic; horizontal/box baffle; hood/no hood; elastic hem",
+      "technical_focus": "Fill distribution per chamber, loft, baffle geometry",
+      "references": "SK01 UF02"
+    },
+    "vest": {
+      "id": "vest",
+      "family": "outerwear",
+      "english": "Utility / insulated vest",
+      "vietnamese": "Áo gile",
+      "base_modules": "top_body sleeveless front_zip pockets hem_finish",
+      "optional_modules": "insulation shell_layers lining collar_standonly artwork button_front",
+      "design_options": "utility/fleece/down; zip/snaps; stand/V neck",
+      "technical_focus": "Armhole fit, lining and pocket capacities",
+      "references": "FU01 SK01"
+    },
+    "leather_jacket": {
+      "id": "leather_jacket",
+      "family": "outerwear",
+      "english": "Leather / biker jacket",
+      "vietnamese": "Áo khoác da",
+      "base_modules": "top_body sleeve_setin front_zip pockets collar_stand hem_finish",
+      "optional_modules": "lining tailoring vents artwork asymmetric",
+      "design_options": "moto; asymmetric closure; waxed leather; hardware",
+      "technical_focus": "Leather thickness and grain, seam bulk, hardware points",
+      "references": "UF02 FU01"
+    },
+    "blazer": {
+      "id": "blazer",
+      "family": "tailoring",
+      "english": "Tailored blazer",
+      "vietnamese": "Áo blazer",
+      "base_modules": "top_body sleeve_setin tailoring collar_stand button_front pockets lining hem_finish",
+      "optional_modules": "vents artwork",
+      "design_options": "single/double breasted; notch/peak/shawl; half/full lined; vents",
+      "technical_focus": "Lapel break line, canvas/shoulder support, sleeve pitch",
+      "references": "AD13"
+    },
+    "trench": {
+      "id": "trench",
+      "family": "tailoring",
+      "english": "Trench coat",
+      "vietnamese": "Áo măng tô trench",
+      "base_modules": "top_body sleeve_raglan collar_stand button_front pockets lining vents hem_finish",
+      "optional_modules": "tailoring belt_loops artwork",
+      "design_options": "double/single breasted; belt; storm shield; epaulettes",
+      "technical_focus": "Overlap; belt and storm flaps; vent construction",
+      "references": "FU01 AD13"
+    },
+    "coat": {
+      "id": "coat",
+      "family": "tailoring",
+      "english": "Overcoat / parka",
+      "vietnamese": "Áo khoác dài",
+      "base_modules": "top_body sleeve_setin pockets hem_finish",
+      "optional_modules": "collar_stand hood button_front front_zip lining tailoring insulation vents shell_layers artwork cuff_opening asymmetric",
+      "design_options": "wool/technical; hooded; knee/long; belted; layered fit",
+      "technical_focus": "Heavy material drape, lining ease, closure and hem balance",
+      "references": "AD13 FU01 SK01"
+    },
+    "jeans": {
+      "id": "jeans",
+      "family": "bottoms",
+      "english": "Denim jeans",
+      "vietnamese": "Quần jeans",
+      "base_modules": "pant_body fly belt_loops pockets hem_finish yoke_pants",
+      "optional_modules": "gusset leg_cuff artwork",
+      "design_options": "straight/slim/bootcut/wide; high/mid/low rise; zip/button fly",
+      "technical_focus": "Denim wash shrink, yoke, hardware and pocket position",
+      "references": "GS03 AD09 PT01"
+    },
+    "chinos": {
+      "id": "chinos",
+      "family": "bottoms",
+      "english": "Chinos / casual pants",
+      "vietnamese": "Quần chinos",
+      "base_modules": "pant_body fly belt_loops pockets hem_finish",
+      "optional_modules": "pleats artwork",
+      "design_options": "tapered/straight; flat front/pleated; welt pockets",
+      "technical_focus": "Crease, pocket bag, waist, fly and leg balance",
+      "references": "TH01 TG01 PT01"
+    },
+    "trousers": {
+      "id": "trousers",
+      "family": "bottoms",
+      "english": "Tailored trousers",
+      "vietnamese": "Quần âu",
+      "base_modules": "pant_body fly pockets hem_finish",
+      "optional_modules": "belt_loops pleats lining artwork",
+      "design_options": "pleated/flat; high waist; cuff/no cuff; side adjuster",
+      "technical_focus": "Seat/rise, dart/pleat, crease, waistband and lining",
+      "references": "TG01 PT01 AD13"
+    },
+    "cargo": {
+      "id": "cargo",
+      "family": "bottoms",
+      "english": "Cargo / utility pants",
+      "vietnamese": "Quần cargo",
+      "base_modules": "pant_body fly pockets belt_loops hem_finish",
+      "optional_modules": "gusset leg_cuff shell_layers artwork articulated_knee",
+      "design_options": "bellows/flat pockets; articulated knee; ripstop; tapered/straight",
+      "technical_focus": "Pocket volume, knee articulation and reinforcement",
+      "references": "SY04 AD07"
+    },
+    "jogger": {
+      "id": "jogger",
+      "family": "bottoms",
+      "english": "Joggers / sweatpants",
+      "vietnamese": "Quần jogger",
+      "base_modules": "pant_body elastic_waist pockets leg_cuff",
+      "optional_modules": "hem_finish gusset artwork",
+      "design_options": "taper; wide leg; cuff/open; drawcord waistband",
+      "technical_focus": "Elastic extension and recovery, cuff balance",
+      "references": "AD05 EN01"
+    },
+    "shorts": {
+      "id": "shorts",
+      "family": "bottoms",
+      "english": "Tailored / casual shorts",
+      "vietnamese": "Quần short",
+      "base_modules": "pant_body pockets hem_finish",
+      "optional_modules": "fly belt_loops elastic_waist pleats artwork",
+      "design_options": "flat front; drawcord; cargo; chino; rolled hem",
+      "technical_focus": "Selected length landmarks, rise, pocket opening",
+      "references": "TG01 PT01 EN01"
+    },
+    "running_shorts": {
+      "id": "running_shorts",
+      "family": "activewear",
+      "english": "Running shorts / 2-in-1",
+      "vietnamese": "Quần short chạy bộ 2 lớp",
+      "base_modules": "pant_body elastic_waist hem_finish",
+      "optional_modules": "short_liner pockets gusset artwork",
+      "design_options": "liner/no liner; split hem; compression liner; zip pocket",
+      "technical_focus": "Outer/liner separate POM, side split, stretch, mobility",
+      "references": "TP02 FD01"
+    },
+    "boardshorts": {
+      "id": "boardshorts",
+      "family": "swimwear",
+      "english": "Boardshorts",
+      "vietnamese": "Quần short đi biển",
+      "base_modules": "pant_body hem_finish",
+      "optional_modules": "fly elastic_waist pockets gusset artwork",
+      "design_options": "lace tie; zip/no fly; stretch woven; drainage",
+      "technical_focus": "Inner/outside seam compatibility, wet-use hardware and drain path",
+      "references": "FD02 SW01"
+    },
+    "leggings": {
+      "id": "leggings",
+      "family": "activewear",
+      "english": "Leggings / yoga pants",
+      "vietnamese": "Quần legging",
+      "base_modules": "pant_body elastic_waist gusset hem_finish",
+      "optional_modules": "pockets artwork articulated_knee",
+      "design_options": "high/mid rise; full/7-8/capri; seamless/seamed; compression",
+      "technical_focus": "Stretch, recovery, waistband, gusset, transparency testing",
+      "references": "SY09 FD01"
+    },
+    "cycling_bib": {
+      "id": "cycling_bib",
+      "family": "activewear",
+      "english": "Cycling bib shorts",
+      "vietnamese": "Quần yếm đạp xe",
+      "base_modules": "pant_body bib gusset hem_finish chamois",
+      "optional_modules": "artwork",
+      "design_options": "gripper hem; chamois; mesh straps; zoned stretch",
+      "technical_focus": "Bent riding posture, pad placement, directional compression",
+      "references": "FD01"
+    },
+    "ski_bib": {
+      "id": "ski_bib",
+      "family": "technical outerwear",
+      "english": "Ski / snowboard bib",
+      "vietnamese": "Quần yếm trượt tuyết",
+      "base_modules": "pant_body bib shell_layers pockets hem_finish",
+      "optional_modules": "gusset gaiter fly vents lining insulation leg_cuff artwork articulated_knee",
+      "design_options": "high/low bib; side zip; drop seat; boot gaiter; articulated knees",
+      "technical_focus": "Seat/drop access, boot compatibility, tape, layered fit",
+      "references": "SK01 FU01"
+    },
+    "wader": {
+      "id": "wader",
+      "family": "technical outerwear",
+      "english": "Fishing waders",
+      "vietnamese": "Quần lội nước",
+      "base_modules": "pant_body bib shell_layers gusset hem_finish",
+      "optional_modules": "bootie pockets gaiter fly vents artwork articulated_knee",
+      "design_options": "chest/waist; stockingfoot/bootfoot; gravel guards; knee reinforcement",
+      "technical_focus": "Leak paths, bootie shapes, seam sealing; proof testing mandatory",
+      "references": "SK01 FU01"
+    },
+    "skirt": {
+      "id": "skirt",
+      "family": "skirts",
+      "english": "Skirt",
+      "vietnamese": "Chân váy",
+      "base_modules": "skirt_body hem_finish",
+      "optional_modules": "pleats wrap pockets fly lining artwork back_zip asymmetric",
+      "design_options": "A-line/pencil/pleated/circle; mini/midi/maxi; slit",
+      "technical_focus": "Hem sweep, waist-hip balance, flare and fit",
+      "references": "AD08 UF01"
+    },
+    "dress": {
+      "id": "dress",
+      "family": "dresses",
+      "english": "Day / tailored dress",
+      "vietnamese": "Đầm",
+      "base_modules": "dress_bodice skirt_body hem_finish",
+      "optional_modules": "sleeve_setin sleeveless straps wrap pleats pockets lining artwork back_zip asymmetric",
+      "design_options": "A-line/sheath/shirt/fit-flare; sleeve options; zip back; waist seam",
+      "technical_focus": "Dart, bust placement, bodice-to-skirt seam and hem sweep",
+      "references": "SY08 AD10"
+    },
+    "slip_dress": {
+      "id": "slip_dress",
+      "family": "dresses",
+      "english": "Slip / evening dress",
+      "vietnamese": "Đầm hai dây",
+      "base_modules": "dress_bodice skirt_body straps hem_finish",
+      "optional_modules": "lining pleats artwork back_zip asymmetric",
+      "design_options": "bias cut; cowl; adjustable straps; slit; train",
+      "technical_focus": "Bias drape, strap positioning, seam balance and coverage",
+      "references": "AD10"
+    },
+    "wrap_dress": {
+      "id": "wrap_dress",
+      "family": "dresses",
+      "english": "Wrap dress",
+      "vietnamese": "Đầm quấn",
+      "base_modules": "dress_bodice skirt_body wrap hem_finish",
+      "optional_modules": "sleeve_setin sleeveless straps lining pleats artwork",
+      "design_options": "true/faux wrap; asymmetric; tie/buckle",
+      "technical_focus": "Overlap through movement and pattern orientation",
+      "references": "SY08 TC01"
+    },
+    "jumpsuit": {
+      "id": "jumpsuit",
+      "family": "one-piece",
+      "english": "Jumpsuit / romper",
+      "vietnamese": "Đồ liền thân",
+      "base_modules": "top_body pant_body full_torso hem_finish",
+      "optional_modules": "sleeve_setin sleeveless straps front_zip fly pockets elastic_waist artwork back_zip",
+      "design_options": "short/long leg; elastic or fixed waist; zip/button",
+      "technical_focus": "Torso loop, crotch reach and closure access",
+      "references": "FD01"
+    },
+    "coverall": {
+      "id": "coverall",
+      "family": "workwear",
+      "english": "Coverall / mechanic suit",
+      "vietnamese": "Áo liền quần bảo hộ",
+      "base_modules": "top_body sleeve_setin pant_body full_torso front_zip pockets hem_finish",
+      "optional_modules": "shell_layers elastic_cuff gusset vents artwork",
+      "design_options": "bib/sleeved; reinforced knees; action back; reflective trim",
+      "technical_focus": "Mobility, torso length, reinforcement, verify market-specific claims",
+      "references": "FU01 SD01"
+    },
+    "sports_bra": {
+      "id": "sports_bra",
+      "family": "activewear",
+      "english": "Sports bra",
+      "vietnamese": "Áo ngực thể thao",
+      "base_modules": "bra_band bra_cup straps",
+      "optional_modules": "underwire artwork sleeveless",
+      "design_options": "low/medium/high support intent; racerback; molded/removable cup; compression",
+      "technical_focus": "Support requires testing; band recovery and cup shaping",
+      "references": "BR01 FD01"
+    },
+    "underwire_bra": {
+      "id": "underwire_bra",
+      "family": "lingerie",
+      "english": "Underwire bra",
+      "vietnamese": "Áo ngực có gọng",
+      "base_modules": "bra_band bra_cup underwire straps",
+      "optional_modules": "artwork",
+      "design_options": "balconette/full cup/plunge; molded/seamed cup; hook settings",
+      "technical_focus": "Wire channel curve, cup volume, bridge fit and size system",
+      "references": "VJ01 BR01"
+    },
+    "bralette": {
+      "id": "bralette",
+      "family": "lingerie",
+      "english": "Bralette",
+      "vietnamese": "Áo ngực không gọng",
+      "base_modules": "bra_band straps",
+      "optional_modules": "bra_cup artwork",
+      "design_options": "wireless; triangle/crop; lined/unlined; closure/pullover",
+      "technical_focus": "Stretch and coverage, strap and band placement",
+      "references": "VJ01 BR01"
+    },
+    "briefs": {
+      "id": "briefs",
+      "family": "lingerie",
+      "english": "Brief / thong / bikini brief",
+      "vietnamese": "Quần lót nữ",
+      "base_modules": "brief hem_finish",
+      "optional_modules": "artwork",
+      "design_options": "brief/thong/high waist; lace/bonded/elastic edge",
+      "technical_focus": "Coverage, gusset lining, elastic opening and recovery",
+      "references": "VJ01 FD01"
+    },
+    "boxer": {
+      "id": "boxer",
+      "family": "lingerie",
+      "english": "Boxer briefs",
+      "vietnamese": "Quần boxer",
+      "base_modules": "brief elastic_waist hem_finish",
+      "optional_modules": "gusset artwork",
+      "design_options": "boxer/brief/trunk; functional/mock fly; pouch shaping",
+      "technical_focus": "Front pouch geometry, gusset, hem and waist recovery",
+      "references": "FD01"
+    },
+    "bikini": {
+      "id": "bikini",
+      "family": "swimwear",
+      "english": "Two-piece bikini",
+      "vietnamese": "Bikini hai mảnh",
+      "base_modules": "bra_band straps brief",
+      "optional_modules": "bra_cup underwire artwork",
+      "design_options": "triangle/bandeau/underwire; tie/fixed; high-cut/high-waist",
+      "technical_focus": "Two separable garment IDs; wet-use stretch/lining, hardware",
+      "references": "SW01 FD02 BR01"
+    },
+    "swimsuit": {
+      "id": "swimsuit",
+      "family": "swimwear",
+      "english": "One-piece swimsuit",
+      "vietnamese": "Đồ bơi một mảnh",
+      "base_modules": "top_body full_torso sleeveless neck_bind",
+      "optional_modules": "bra_cup straps artwork",
+      "design_options": "racerback; plunge; high leg; shelf bra; mesh panel",
+      "technical_focus": "Torso loop, coverage, lining, elastomer recovery under wet conditions",
+      "references": "SW01 FD02"
+    },
+    "rashguard": {
+      "id": "rashguard",
+      "family": "swimwear",
+      "english": "Rash guard",
+      "vietnamese": "Áo chống nắng dưới nước",
+      "base_modules": "top_body sleeve_raglan neck_bind hem_finish",
+      "optional_modules": "front_zip artwork",
+      "design_options": "short/long sleeve; crew/mock; half zip",
+      "technical_focus": "Stretch direction, flat seams, dry/wet fit, no untested UPF",
+      "references": "SW01 FD02"
+    },
+    "wetsuit": {
+      "id": "wetsuit",
+      "family": "swimwear",
+      "english": "Wetsuit",
+      "vietnamese": "Đồ lặn giữ nhiệt",
+      "base_modules": "top_body sleeve_raglan pant_body full_torso hem_finish wetsuit_seals",
+      "optional_modules": "front_zip gusset vents artwork",
+      "design_options": "full/shorty; back/chest/no zip; thickness zones; seals",
+      "technical_focus": "Neoprene laminate and thickness map, closure, cuff seal and mobility",
+      "references": "FD02 SW01"
+    },
+    "baby_bodysuit": {
+      "id": "baby_bodysuit",
+      "family": "children",
+      "english": "Baby bodysuit",
+      "vietnamese": "Áo liền thân em bé",
+      "base_modules": "top_body full_torso baby_closure neck_bind hem_finish",
+      "optional_modules": "sleeve_setin sleeveless artwork",
+      "design_options": "envelope/snap shoulder; short/long sleeve; crotch snaps",
+      "technical_focus": "Opening and snap placement, fabric and product safety validation",
+      "references": "BB01 FD01"
+    },
+    "child_top": {
+      "id": "child_top",
+      "family": "children",
+      "english": "Children's top",
+      "vietnamese": "Áo trẻ em",
+      "base_modules": "top_body sleeve_setin neck_rib hem_finish",
+      "optional_modules": "sleeveless collar_polo button_front pockets artwork",
+      "design_options": "tee/polo/sweat; age and height ranges",
+      "technical_focus": "Child-specific body chart and growth ease; trim safety",
+      "references": "FD01 EN01"
+    },
+    "child_bottom": {
+      "id": "child_bottom",
+      "family": "children",
+      "english": "Children's bottoms",
+      "vietnamese": "Quần trẻ em",
+      "base_modules": "pant_body elastic_waist hem_finish",
+      "optional_modules": "pockets leg_cuff artwork",
+      "design_options": "pants/shorts/jogger; adjustable waist",
+      "technical_focus": "Age/height/body-chart fit, closure and safety",
+      "references": "FD01 EN01"
+    },
+    "cap": {
+      "id": "cap",
+      "family": "accessories",
+      "english": "Baseball cap / trucker",
+      "vietnamese": "Mũ lưỡi trai",
+      "base_modules": "hat",
+      "optional_modules": "artwork",
+      "design_options": "5/6-panel; curved/flat brim; mesh back; snap/strap",
+      "technical_focus": "Head circumference and visor geometry, sweatband, closure",
+      "references": "SD01 EN01"
+    },
+    "beanie": {
+      "id": "beanie",
+      "family": "accessories",
+      "english": "Beanie",
+      "vietnamese": "Mũ len",
+      "base_modules": "hat",
+      "optional_modules": "artwork",
+      "design_options": "cuffed/slouch; lined/unlined; rib or jacquard",
+      "technical_focus": "Use head/crown/cuff POM only; knit gauge and recovery; engineered knit zones rather than top body POM",
+      "references": "AD12 EN01"
+    },
+    "sock": {
+      "id": "sock",
+      "family": "accessories",
+      "english": "Sock",
+      "vietnamese": "Tất",
+      "base_modules": "sock",
+      "optional_modules": "artwork",
+      "design_options": "crew/ankle/overcalf; heel/toe type; cushioned/gauge zones",
+      "technical_focus": "Knitted zones, heel-toe dimensions, recovery; compression testing if claimed",
+      "references": "FD01"
+    }
+  },
+  "modules": {
+    "top_body": {
+      "id": "top_body",
+      "english": "Top body",
+      "vietnamese": "Thân áo",
+      "poms": "T01 T02 T03 T04 T06 T07 T14 T24",
+      "pattern_components": "front; back",
+      "parameters_and_checks": "Front/back lengths and ease; neckline and armhole geometry; asymmetric variants separate"
+    },
+    "sleeve_setin": {
+      "id": "sleeve_setin",
+      "english": "Set-in sleeve",
+      "vietnamese": "Tay ráp",
+      "poms": "T15 T16 T18 T19 T20 T43 T44",
+      "pattern_components": "sleeve L/R",
+      "parameters_and_checks": "Cap ease, pitch, elbow articulation, front/back notch mapping"
+    },
+    "sleeve_raglan": {
+      "id": "sleeve_raglan",
+      "english": "Raglan sleeve",
+      "vietnamese": "Tay raglan",
+      "poms": "T17 T18 T19 T20",
+      "pattern_components": "raglan sleeve L/R; front/back raglan joins",
+      "parameters_and_checks": "Underarm/neck seam topology; front/back raglan edge pairings"
+    },
+    "sleeve_drop": {
+      "id": "sleeve_drop",
+      "english": "Drop-shoulder sleeve",
+      "vietnamese": "Tay vai rơi",
+      "poms": "T07 T16 T18 T20 T43 T44",
+      "pattern_components": "sleeve L/R",
+      "parameters_and_checks": "Shoulder extension and altered cap geometry; do not reuse set-in armhole"
+    },
+    "sleeveless": {
+      "id": "sleeveless",
+      "english": "Sleeveless",
+      "vietnamese": "Cộc nách",
+      "poms": "T47 T08 T09",
+      "pattern_components": "armhole binding or facing L/R",
+      "parameters_and_checks": "Armhole finishing, opening, neckline and armhole coverage"
+    },
+    "neck_rib": {
+      "id": "neck_rib",
+      "english": "Rib neckline",
+      "vietnamese": "Bo cổ",
+      "poms": "T10 T11 T12 T13 A17 A18",
+      "pattern_components": "rib neck band",
+      "parameters_and_checks": "Band length/ratio from approved fabric, join and stretch recovery"
+    },
+    "neck_bind": {
+      "id": "neck_bind",
+      "english": "Bound neckline",
+      "vietnamese": "Viền cổ",
+      "poms": "T10 T11 T12 T13",
+      "pattern_components": "neck binding",
+      "parameters_and_checks": "Binding width, cut grain, ratio, finished edge"
+    },
+    "collar_stand": {
+      "id": "collar_stand",
+      "english": "Shirt collar and stand",
+      "vietnamese": "Cổ áo và chân cổ",
+      "poms": "T25 T26 T27 T28 T29 T30 A08 A09 A10",
+      "pattern_components": "upper collar; undercollar; stand outer/inner; placket; interfacing",
+      "parameters_and_checks": "Collar roll, grain, stand shape and closure spacing"
+    },
+    "collar_polo": {
+      "id": "collar_polo",
+      "english": "Polo collar",
+      "vietnamese": "Cổ polo",
+      "poms": "T25 T26 T28 T29 T30 A08 A09 A10",
+      "pattern_components": "collar; placket upper/lower",
+      "parameters_and_checks": "Flat knit or cut-and-sew collar; placket overlap, button spacing"
+    },
+    "collar_standonly": {
+      "id": "collar_standonly",
+      "english": "Stand collar",
+      "vietnamese": "Cổ đứng",
+      "poms": "T25 T28",
+      "pattern_components": "stand outer; inner facing",
+      "parameters_and_checks": "Collar height, neck fit, zipper guard if needed"
+    },
+    "hood": {
+      "id": "hood",
+      "english": "Hood",
+      "vietnamese": "Mũ áo",
+      "poms": "T32 T33 T34 T35 A16",
+      "pattern_components": "hood side L/R; optional centre panel; lining or edge facing",
+      "parameters_and_checks": "Hood panel count and neck match; cord only if approved; child safety verification"
+    },
+    "rib_cuff": {
+      "id": "rib_cuff",
+      "english": "Rib cuffs and hem",
+      "vietnamese": "Bo tay và gấu",
+      "poms": "T20 T21 T22 T23 A17 A18",
+      "pattern_components": "cuffs L/R; hem band",
+      "parameters_and_checks": "Rib orientation, stretch ratio/recovery, join position"
+    },
+    "elastic_cuff": {
+      "id": "elastic_cuff",
+      "english": "Elastic cuff",
+      "vietnamese": "Đường cửa tay thun",
+      "poms": "T20 T21 T22 A17 A18",
+      "pattern_components": "cuff casing; elastic",
+      "parameters_and_checks": "Elastic length, extension/load, cuff attachment"
+    },
+    "front_zip": {
+      "id": "front_zip",
+      "english": "Front zipper",
+      "vietnamese": "Khóa kéo trước",
+      "poms": "T36 T37 O12",
+      "pattern_components": "zip tape/pull; facing; optional wind flap",
+      "parameters_and_checks": "Closure type, stop position, guard, supplier SKU, verify overlap"
+    },
+    "button_front": {
+      "id": "button_front",
+      "english": "Button front",
+      "vietnamese": "Nẹp nút trước",
+      "poms": "T29 T30 A08 A09 A10",
+      "pattern_components": "placket; button; buttonholes",
+      "parameters_and_checks": "Spacing, count, position, overlap; optional concealed placket"
+    },
+    "pockets": {
+      "id": "pockets",
+      "english": "Pockets",
+      "vietnamese": "Túi",
+      "poms": "A01 A02 A03 A04 A05 A06 A07",
+      "pattern_components": "pocket bag; pocket face; flap or welt if selected",
+      "parameters_and_checks": "Only active pocket types, counts, mirrored positions, closure and internal bag construction"
+    },
+    "yoke": {
+      "id": "yoke",
+      "english": "Yoke",
+      "vietnamese": "Cầu vai",
+      "poms": "T31",
+      "pattern_components": "yoke; inner yoke",
+      "parameters_and_checks": "Match grain, seam edges, pleats and darts"
+    },
+    "lining": {
+      "id": "lining",
+      "english": "Lining",
+      "vietnamese": "Lớp lót",
+      "poms": "T01 T02 T03 T24",
+      "pattern_components": "lining front/back; sleeve lining when applicable",
+      "parameters_and_checks": "Lining ease, hem jump, attachment and access; own material IDs"
+    },
+    "tailoring": {
+      "id": "tailoring",
+      "english": "Tailoring structure",
+      "vietnamese": "Kết cấu may đo",
+      "poms": "T38 T39 T40 T41 T45 T46 T42",
+      "pattern_components": "lapel/facings; chest canvas; interfacing; pad and sleeve-head support when approved",
+      "parameters_and_checks": "Lapel roll, break, canvas/fusing, vents, shoulder support, lining ease"
+    },
+    "hem_finish": {
+      "id": "hem_finish",
+      "english": "Hem finishing",
+      "vietnamese": "Hoàn thiện gấu",
+      "poms": "A23",
+      "pattern_components": "hem facing or turnback",
+      "parameters_and_checks": "Select fold, binding or separate facing; allowance and visible finish"
+    },
+    "pant_body": {
+      "id": "pant_body",
+      "english": "Pants foundation",
+      "vietnamese": "Thân quần",
+      "poms": "L01 L03 L04 L05 L06 L07 L08 L09 L10 L11 L12 L14 L15",
+      "pattern_components": "front legs L/R; back legs L/R; waistband",
+      "parameters_and_checks": "Rise, seat and crotch geometry; leg balance, finished circumference vs half-width"
+    },
+    "elastic_waist": {
+      "id": "elastic_waist",
+      "english": "Elastic waist",
+      "vietnamese": "Cạp thun",
+      "poms": "L01 L02 L03 A16 A17 A18",
+      "pattern_components": "casing or separate waistband; elastic; drawcord if approved",
+      "parameters_and_checks": "Relaxed/extended condition, cut length, join, channels"
+    },
+    "fly": {
+      "id": "fly",
+      "english": "Fly closure",
+      "vietnamese": "Cửa quần",
+      "poms": "L16 T36 A08 A09 A10",
+      "pattern_components": "fly facing; fly shield; zipper or buttons",
+      "parameters_and_checks": "Zipper or buttons, stop and overlap"
+    },
+    "belt_loops": {
+      "id": "belt_loops",
+      "english": "Belt loops",
+      "vietnamese": "Đỉa quần",
+      "poms": "L17 L18",
+      "pattern_components": "belt loop strips",
+      "parameters_and_checks": "Quantity, placement, finished loop, attachment"
+    },
+    "gusset": {
+      "id": "gusset",
+      "english": "Crotch gusset",
+      "vietnamese": "Miếng đáp đũng",
+      "poms": "L21 L22 I14 I15",
+      "pattern_components": "gusset",
+      "parameters_and_checks": "Shape, directional stretch, seam pairs and layer function"
+    },
+    "leg_cuff": {
+      "id": "leg_cuff",
+      "english": "Leg cuffs",
+      "vietnamese": "Bo ống",
+      "poms": "L12 L13 L19 L20",
+      "pattern_components": "cuff bands or casing",
+      "parameters_and_checks": "Elastic/zip/adjustable configuration"
+    },
+    "short_liner": {
+      "id": "short_liner",
+      "english": "Shorts liner",
+      "vietnamese": "Quần lót bên trong",
+      "poms": "L23 L24 I14 I15",
+      "pattern_components": "liner legs; gusset; liner waistband",
+      "parameters_and_checks": "Independent stretch/material and suspension seam"
+    },
+    "skirt_body": {
+      "id": "skirt_body",
+      "english": "Skirt foundation",
+      "vietnamese": "Thân váy",
+      "poms": "L01 L03 T05 D02 D03 D04",
+      "pattern_components": "skirt front/back; waistband or waist facing",
+      "parameters_and_checks": "Closure, hem sweep, hip depth, lining if selected"
+    },
+    "dress_bodice": {
+      "id": "dress_bodice",
+      "english": "Dress bodice",
+      "vietnamese": "Thân trên váy",
+      "poms": "T01 T03 T04 T05 T10 T11 T12 D01 D04 D05 D06",
+      "pattern_components": "bodice front/back; shaping panels",
+      "parameters_and_checks": "Bust/waist fit, dart/pleat logic, bodice to skirt joining"
+    },
+    "straps": {
+      "id": "straps",
+      "english": "Shoulder straps",
+      "vietnamese": "Dây vai",
+      "poms": "D07 D08 I11 I12",
+      "pattern_components": "straps; rings/sliders if selected",
+      "parameters_and_checks": "Fixed or adjustable; min/max only if adjustable"
+    },
+    "wrap": {
+      "id": "wrap",
+      "english": "Wrap closure",
+      "vietnamese": "Vạt chồng",
+      "poms": "D09 D10",
+      "pattern_components": "wrap front; tie; anchor",
+      "parameters_and_checks": "Tie length, overlap, security, asymmetric piece orientation"
+    },
+    "pleats": {
+      "id": "pleats",
+      "english": "Pleats and tiers",
+      "vietnamese": "Ly xếp và tầng",
+      "poms": "D11 D12 D13 A24",
+      "pattern_components": "pleat sections; tiers as selected",
+      "parameters_and_checks": "Fold direction, release, gather ratio, tier seamline matching"
+    },
+    "bra_band": {
+      "id": "bra_band",
+      "english": "Bra structure",
+      "vietnamese": "Kết cấu áo ngực",
+      "poms": "I01 I02 I03 I10 T10 T11 T12",
+      "pattern_components": "band; wings; front/lining panels",
+      "parameters_and_checks": "Support intent, negative ease per tested stretch, closure configuration"
+    },
+    "bra_cup": {
+      "id": "bra_cup",
+      "english": "Cup system",
+      "vietnamese": "Kết cấu cúp ngực",
+      "poms": "I04 I05 I06 I08 I09",
+      "pattern_components": "cup shells or cut-and-sew pieces; cradle where applicable",
+      "parameters_and_checks": "Cup size system, cup depth path, molded vs panel construction"
+    },
+    "underwire": {
+      "id": "underwire",
+      "english": "Underwire",
+      "vietnamese": "Gọng ngực",
+      "poms": "I07 I08 I09",
+      "pattern_components": "wire; channel; cradle",
+      "parameters_and_checks": "Wire curve, supplier size, channel clearance and end placement"
+    },
+    "brief": {
+      "id": "brief",
+      "english": "Brief foundation",
+      "vietnamese": "Thân quần lót",
+      "poms": "L01 L02 I13 I14 I15 I17 I18 I19",
+      "pattern_components": "front; back; gusset lining",
+      "parameters_and_checks": "Front/back coverage, opening elasticity, finish and sanitation requirements if applicable"
+    },
+    "full_torso": {
+      "id": "full_torso",
+      "english": "One-piece torso",
+      "vietnamese": "Thân liền",
+      "poms": "I16 T03 T04 T05 I13 I14 I15",
+      "pattern_components": "front/back torso; crotch/gusset",
+      "parameters_and_checks": "Vertical torso fit, graded length, openings and closure access"
+    },
+    "shell_layers": {
+      "id": "shell_layers",
+      "english": "Technical shell layers",
+      "vietnamese": "Các lớp vỏ kỹ thuật",
+      "poms": "A19 A21 O08 O09",
+      "pattern_components": "shell panels; membrane as laminate layer if applicable; lining if separate",
+      "parameters_and_checks": "2L/2.5L/3L architecture, physical-layer honesty, seam tape mapping, reinforcement"
+    },
+    "insulation": {
+      "id": "insulation",
+      "english": "Insulation and baffles",
+      "vietnamese": "Lớp cách nhiệt",
+      "poms": "O15 O16 O17",
+      "pattern_components": "shell panels; lining; baffles; fill zones",
+      "parameters_and_checks": "Fill mass by zone, loft and tests; sewn-through/box-wall/other per approved design"
+    },
+    "vents": {
+      "id": "vents",
+      "english": "Vents and storm protection",
+      "vietnamese": "Thông gió và chắn gió",
+      "poms": "T41 O10 O12",
+      "pattern_components": "vent facing; storm flap; zipper gusset as selected",
+      "parameters_and_checks": "Vent placement, length, water ingress path, closure"
+    },
+    "bib": {
+      "id": "bib",
+      "english": "Bib and suspenders",
+      "vietnamese": "Yếm và dây đeo",
+      "poms": "O01 O02 O03 O04 O05",
+      "pattern_components": "bib front/back; suspenders; adjustable hardware",
+      "parameters_and_checks": "Anchor coordinates, adjustment range, waist attachment and load path"
+    },
+    "gaiter": {
+      "id": "gaiter",
+      "english": "Boot gaiter",
+      "vietnamese": "Ống chống tuyết",
+      "poms": "O06 O07",
+      "pattern_components": "gaiter tube; elastic or grip; attachment",
+      "parameters_and_checks": "Boot circumference/compatibility and opening extension"
+    },
+    "bootie": {
+      "id": "bootie",
+      "english": "Integrated bootie",
+      "vietnamese": "Tất liền ủng",
+      "poms": "O13 O14 B14",
+      "pattern_components": "bootie toe/vamp/sole pieces or verified form",
+      "parameters_and_checks": "Footsize mapping, material thickness, seam sealing, approved test"
+    },
+    "artwork": {
+      "id": "artwork",
+      "english": "Artwork and branding",
+      "vietnamese": "Hình trang trí và nhãn",
+      "poms": "A11 A12 A13 A14 A15",
+      "pattern_components": "artwork decals/embroidery layer; labels",
+      "parameters_and_checks": "Actual supplied vectors, target scale, method, color and orientation"
+    },
+    "knitwear": {
+      "id": "knitwear",
+      "english": "Engineered knitwear",
+      "vietnamese": "Đồ dệt kim định hình",
+      "poms": "T01 T03 T04 T06 T16 T18 T20 T23",
+      "pattern_components": "knit panels or seamless knit zones",
+      "parameters_and_checks": "Gauge, yarn count, stitch structure, shaping/transfer and finishing; no fabricated cut pieces"
+    },
+    "baby_closure": {
+      "id": "baby_closure",
+      "english": "Baby garment closure",
+      "vietnamese": "Nẹp áo trẻ nhỏ",
+      "poms": "C06 I13 I16",
+      "pattern_components": "snap placket; reinforcements; snaps",
+      "parameters_and_checks": "Snap size/position and relevant market safety tests; no assumed compliance"
+    },
+    "hat": {
+      "id": "hat",
+      "english": "Hat structure",
+      "vietnamese": "Kết cấu mũ",
+      "poms": "C01 C02 C03 C04 C05",
+      "pattern_components": "crown panel or knit tube; brim/visor if selected",
+      "parameters_and_checks": "Head size system, sweatband, adjustable closure or stretch"
+    },
+    "sock": {
+      "id": "sock",
+      "english": "Sock structure",
+      "vietnamese": "Kết cấu tất",
+      "poms": "C07 C08 B14",
+      "pattern_components": "knit sock zones",
+      "parameters_and_checks": "Heel/toe geometry, gauge, yarn and compression specification where applicable"
+    },
+    "powder_skirt": {
+      "id": "powder_skirt",
+      "english": "Powder skirt",
+      "vietnamese": "Đai chắn tuyết",
+      "poms": "O11 A17 A18",
+      "pattern_components": "skirt inner band; gripper; snaps or closure",
+      "parameters_and_checks": "Attach to lining or shell at approved level; fastened circumference and extension"
+    },
+    "articulated_knee": {
+      "id": "articulated_knee",
+      "english": "Articulated knee",
+      "vietnamese": "Gối tạo khối",
+      "poms": "L10 L11 O08 O09 A24",
+      "pattern_components": "knee panels; darts or pleats",
+      "parameters_and_checks": "Define joint axis, knee elevation, bend pose and matching curved seams"
+    },
+    "cuff_opening": {
+      "id": "cuff_opening",
+      "english": "Adjustable sleeve cuff",
+      "vietnamese": "Cửa tay điều chỉnh",
+      "poms": "T20 T21 T22 A08 A10",
+      "pattern_components": "cuff outer/inner; placket or adjuster tabs",
+      "parameters_and_checks": "Closure, range and cuff width; specify cuff type"
+    },
+    "wetsuit_seals": {
+      "id": "wetsuit_seals",
+      "english": "Wetsuit seals",
+      "vietnamese": "Gioăng đồ lặn",
+      "poms": "T13 T20 T21 L12 L13",
+      "pattern_components": "neck seal; wrist/ankle seals",
+      "parameters_and_checks": "Thickness and compression fit, bonded/stitched edge method; wet performance tests"
+    },
+    "chamois": {
+      "id": "chamois",
+      "english": "Cycling pad",
+      "vietnamese": "Đệm quần xe đạp",
+      "poms": "A04 A05 A13 A14",
+      "pattern_components": "pad assembly; pad support zone",
+      "parameters_and_checks": "Chamois supplier exact shape, thickness map, position and attachment"
+    },
+    "yoke_pants": {
+      "id": "yoke_pants",
+      "english": "Trouser yoke",
+      "vietnamese": "Cầu mông",
+      "poms": "L04 A24",
+      "pattern_components": "back yoke panels",
+      "parameters_and_checks": "Shape and seamline to seat, mirrored unless asymmetric"
+    },
+    "sleeve_placket": {
+      "id": "sleeve_placket",
+      "english": "Sleeve placket",
+      "vietnamese": "Nẹp cửa tay",
+      "poms": "T20 T22 A08 A09 A10",
+      "pattern_components": "cuff outer/inner; sleeve placket",
+      "parameters_and_checks": "Longitudinal placket length, cuff overlap, closure and button position"
+    },
+    "back_zip": {
+      "id": "back_zip",
+      "english": "Back or side zipper",
+      "vietnamese": "Khóa kéo lưng hoặc sườn",
+      "poms": "T36",
+      "pattern_components": "zip; seam facing; guard as required",
+      "parameters_and_checks": "Specify location, closed/open state, zipper stop and length"
+    },
+    "asymmetric": {
+      "id": "asymmetric",
+      "english": "Asymmetric garment",
+      "vietnamese": "Bất đối xứng",
+      "poms": "T01 T02 T24",
+      "pattern_components": "individually specified L/R pieces",
+      "parameters_and_checks": "No blind mirroring; independent POMs plus coordinate-specific detail placement"
+    }
+  },
+  "poms": {
+    "B01": {
+      "id": "B01",
+      "english": "Body stature",
+      "vietnamese": "Chiều cao cơ thể",
+      "basis": "body vertical",
+      "method": "Standing erect, crown to floor",
+      "condition_or_parameter": "Avatar posture and footwear"
+    },
+    "B02": {
+      "id": "B02",
+      "english": "Body chest/bust girth",
+      "vietnamese": "Vòng ngực cơ thể",
+      "basis": "body full girth",
+      "method": "Horizontal around defined fullest chest/bust",
+      "condition_or_parameter": "Landmark, posture, breathing"
+    },
+    "B03": {
+      "id": "B03",
+      "english": "Body waist girth",
+      "vietnamese": "Vòng eo cơ thể",
+      "basis": "body full girth",
+      "method": "Horizontal around defined natural or design waist",
+      "condition_or_parameter": "Landmark"
+    },
+    "B04": {
+      "id": "B04",
+      "english": "Body hip girth",
+      "vietnamese": "Vòng mông cơ thể",
+      "basis": "body full girth",
+      "method": "Horizontal around fullest seat",
+      "condition_or_parameter": "Landmark"
+    },
+    "B05": {
+      "id": "B05",
+      "english": "Body shoulder breadth",
+      "vietnamese": "Rộng vai cơ thể",
+      "basis": "body straight",
+      "method": "Between defined shoulder points",
+      "condition_or_parameter": "Posture"
+    },
+    "B06": {
+      "id": "B06",
+      "english": "Body arm length",
+      "vietnamese": "Chiều dài tay cơ thể",
+      "basis": "body contour",
+      "method": "Shoulder point to wrist along defined arm path",
+      "condition_or_parameter": "Arm flexion"
+    },
+    "B07": {
+      "id": "B07",
+      "english": "Body inseam",
+      "vietnamese": "Dài trong chân cơ thể",
+      "basis": "body vertical",
+      "method": "Crotch landmark to floor or designated ankle",
+      "condition_or_parameter": "End landmark"
+    },
+    "B08": {
+      "id": "B08",
+      "english": "Body torso loop",
+      "vietnamese": "Vòng thân dọc cơ thể",
+      "basis": "body full contour",
+      "method": "Shoulder through crotch around torso back to shoulder",
+      "condition_or_parameter": "Pose and path"
+    },
+    "B09": {
+      "id": "B09",
+      "english": "Body neck girth",
+      "vietnamese": "Vòng cổ cơ thể",
+      "basis": "body full girth",
+      "method": "Around specified neck base",
+      "condition_or_parameter": "Level"
+    },
+    "B10": {
+      "id": "B10",
+      "english": "Body thigh girth",
+      "vietnamese": "Vòng đùi cơ thể",
+      "basis": "body full girth",
+      "method": "Around specified thigh level",
+      "condition_or_parameter": "Level"
+    },
+    "B11": {
+      "id": "B11",
+      "english": "Body underbust girth",
+      "vietnamese": "Vòng chân ngực cơ thể",
+      "basis": "body full girth",
+      "method": "Around chest below bust",
+      "condition_or_parameter": "Posture and breathing"
+    },
+    "B12": {
+      "id": "B12",
+      "english": "Body head circumference",
+      "vietnamese": "Vòng đầu cơ thể",
+      "basis": "body full girth",
+      "method": "Around forehead and widest occiput",
+      "condition_or_parameter": "Level"
+    },
+    "B13": {
+      "id": "B13",
+      "english": "Body wrist girth",
+      "vietnamese": "Vòng cổ tay cơ thể",
+      "basis": "body full girth",
+      "method": "Around specified wrist landmark",
+      "condition_or_parameter": "Level"
+    },
+    "B14": {
+      "id": "B14",
+      "english": "Body foot length",
+      "vietnamese": "Dài bàn chân cơ thể",
+      "basis": "body straight",
+      "method": "Heel to longest toe",
+      "condition_or_parameter": "Weight-bearing condition"
+    },
+    "T01": {
+      "id": "T01",
+      "english": "Body length from high shoulder",
+      "vietnamese": "Dài thân từ điểm vai cao",
+      "basis": "finished straight",
+      "method": "HPS to finished hem along defined line",
+      "condition_or_parameter": "Front or back; HPS defined"
+    },
+    "T02": {
+      "id": "T02",
+      "english": "Centre-back length",
+      "vietnamese": "Dài giữa thân sau",
+      "basis": "finished straight",
+      "method": "CB neck seam to hem",
+      "condition_or_parameter": "Exclude collar unless specified"
+    },
+    "T03": {
+      "id": "T03",
+      "english": "Chest/bust half-width",
+      "vietnamese": "Ngang ngực 1/2",
+      "basis": "finished half",
+      "method": "Flat edge to edge at specified chest line",
+      "condition_or_parameter": "Offset below armhole; relaxed"
+    },
+    "T04": {
+      "id": "T04",
+      "english": "Waist half-width",
+      "vietnamese": "Ngang eo 1/2",
+      "basis": "finished half",
+      "method": "Flat across marked waist line",
+      "condition_or_parameter": "Reference level"
+    },
+    "T05": {
+      "id": "T05",
+      "english": "Hip half-width",
+      "vietnamese": "Ngang mông 1/2",
+      "basis": "finished half",
+      "method": "Flat across defined hip line",
+      "condition_or_parameter": "Offset from waist or HPS"
+    },
+    "T06": {
+      "id": "T06",
+      "english": "Bottom opening half-width",
+      "vietnamese": "Ngang gấu 1/2",
+      "basis": "finished half",
+      "method": "Edge to edge across garment hem",
+      "condition_or_parameter": "Closed; relaxed or extended separately"
+    },
+    "T07": {
+      "id": "T07",
+      "english": "Shoulder width",
+      "vietnamese": "Rộng vai",
+      "basis": "finished straight",
+      "method": "Between shoulder seam endpoints",
+      "condition_or_parameter": "Front/back and straight/contour"
+    },
+    "T08": {
+      "id": "T08",
+      "english": "Across front width",
+      "vietnamese": "Ngang thân trước",
+      "basis": "finished straight",
+      "method": "Between defined armhole points across front",
+      "condition_or_parameter": "Vertical offset and armhole points"
+    },
+    "T09": {
+      "id": "T09",
+      "english": "Across back width",
+      "vietnamese": "Ngang thân sau",
+      "basis": "finished straight",
+      "method": "Between defined armhole points across back",
+      "condition_or_parameter": "Vertical offset"
+    },
+    "T10": {
+      "id": "T10",
+      "english": "Neck opening width",
+      "vietnamese": "Rộng cửa cổ",
+      "basis": "finished straight",
+      "method": "HPS points or neck seam intersection across opening",
+      "condition_or_parameter": "Specify landmarks"
+    },
+    "T11": {
+      "id": "T11",
+      "english": "Front neck drop",
+      "vietnamese": "Hạ cổ trước",
+      "basis": "finished vertical",
+      "method": "HPS reference line to lowest CF neck seam",
+      "condition_or_parameter": "Exclude trim or include as specified"
+    },
+    "T12": {
+      "id": "T12",
+      "english": "Back neck drop",
+      "vietnamese": "Hạ cổ sau",
+      "basis": "finished vertical",
+      "method": "HPS reference line to CB neck seam",
+      "condition_or_parameter": "Exclude trim or include as specified"
+    },
+    "T13": {
+      "id": "T13",
+      "english": "Neck opening circumference",
+      "vietnamese": "Vòng cửa cổ",
+      "basis": "finished full contour",
+      "method": "Trace opening at seam or finished edge",
+      "condition_or_parameter": "Relaxed; seam/edge declared"
+    },
+    "T14": {
+      "id": "T14",
+      "english": "Armhole depth",
+      "vietnamese": "Hạ nách",
+      "basis": "finished vertical",
+      "method": "Shoulder reference to underarm level",
+      "condition_or_parameter": "Front/back"
+    },
+    "T15": {
+      "id": "T15",
+      "english": "Armhole seam length",
+      "vietnamese": "Vòng đường may nách",
+      "basis": "finished full contour",
+      "method": "Trace front and back armhole seamline separately then total",
+      "condition_or_parameter": "Curve; without allowance"
+    },
+    "T16": {
+      "id": "T16",
+      "english": "Sleeve length from shoulder",
+      "vietnamese": "Dài tay từ vai",
+      "basis": "finished contour",
+      "method": "Shoulder seam to cuff along sleeve top",
+      "condition_or_parameter": "Include cuff or not"
+    },
+    "T17": {
+      "id": "T17",
+      "english": "Sleeve length from centre back",
+      "vietnamese": "Dài tay từ giữa gáy",
+      "basis": "finished contour",
+      "method": "CB neck through shoulder to cuff",
+      "condition_or_parameter": "Alternative for raglan"
+    },
+    "T18": {
+      "id": "T18",
+      "english": "Upper sleeve half-width",
+      "vietnamese": "Ngang bắp tay 1/2",
+      "basis": "finished half",
+      "method": "Across sleeve at marked point below armhole",
+      "condition_or_parameter": "Offset, perpendicular to sleeve"
+    },
+    "T19": {
+      "id": "T19",
+      "english": "Elbow half-width",
+      "vietnamese": "Ngang khuỷu tay 1/2",
+      "basis": "finished half",
+      "method": "Across sleeve at specified elbow level",
+      "condition_or_parameter": "Offset"
+    },
+    "T20": {
+      "id": "T20",
+      "english": "Cuff opening half-width relaxed",
+      "vietnamese": "Ngang cửa tay 1/2 thả lỏng",
+      "basis": "finished half",
+      "method": "Flat across finished cuff opening",
+      "condition_or_parameter": "Relaxed"
+    },
+    "T21": {
+      "id": "T21",
+      "english": "Cuff opening half-width extended",
+      "vietnamese": "Ngang cửa tay 1/2 kéo giãn",
+      "basis": "finished half",
+      "method": "Across cuff using defined load or extension method",
+      "condition_or_parameter": "Load and dwell required"
+    },
+    "T22": {
+      "id": "T22",
+      "english": "Cuff height",
+      "vietnamese": "Cao bo tay",
+      "basis": "finished straight",
+      "method": "Across cuff depth seam to finished edge",
+      "condition_or_parameter": "Perpendicular to edge"
+    },
+    "T23": {
+      "id": "T23",
+      "english": "Hem band height",
+      "vietnamese": "Cao bo gấu",
+      "basis": "finished straight",
+      "method": "Band seam to finished edge",
+      "condition_or_parameter": "Perpendicular"
+    },
+    "T24": {
+      "id": "T24",
+      "english": "Side seam length",
+      "vietnamese": "Dài sườn thân",
+      "basis": "finished contour",
+      "method": "Underarm junction to hem along side seam",
+      "condition_or_parameter": "Exclude vent if specified"
+    },
+    "T25": {
+      "id": "T25",
+      "english": "Collar height",
+      "vietnamese": "Cao cổ",
+      "basis": "finished straight",
+      "method": "Neck seam to collar top along designated location",
+      "condition_or_parameter": "Stand/turnover distinction"
+    },
+    "T26": {
+      "id": "T26",
+      "english": "Collar point length",
+      "vietnamese": "Dài lá cổ",
+      "basis": "finished straight",
+      "method": "Collar fold/stand reference to collar tip",
+      "condition_or_parameter": "Left/right"
+    },
+    "T27": {
+      "id": "T27",
+      "english": "Collar stand height",
+      "vietnamese": "Cao chân cổ",
+      "basis": "finished straight",
+      "method": "Stand bottom seam to upper seam at defined location",
+      "condition_or_parameter": "CB or CF"
+    },
+    "T28": {
+      "id": "T28",
+      "english": "Collar circumference",
+      "vietnamese": "Vòng cổ áo",
+      "basis": "finished full contour",
+      "method": "Trace collar seam or closed usable neck opening",
+      "condition_or_parameter": "Closure and measurement path"
+    },
+    "T29": {
+      "id": "T29",
+      "english": "Front placket length",
+      "vietnamese": "Dài nẹp trước",
+      "basis": "finished straight",
+      "method": "From top datum to bottom end of placket",
+      "condition_or_parameter": "Finished edge"
+    },
+    "T30": {
+      "id": "T30",
+      "english": "Front placket width",
+      "vietnamese": "Rộng nẹp trước",
+      "basis": "finished straight",
+      "method": "Across finished placket overlap",
+      "condition_or_parameter": "Closed or opened"
+    },
+    "T31": {
+      "id": "T31",
+      "english": "Yoke depth",
+      "vietnamese": "Sâu cầu vai",
+      "basis": "finished vertical",
+      "method": "Neck datum to yoke seam at specified point",
+      "condition_or_parameter": "CB/front and side"
+    },
+    "T32": {
+      "id": "T32",
+      "english": "Hood height",
+      "vietnamese": "Cao mũ",
+      "basis": "finished straight",
+      "method": "Neck attachment datum to crown",
+      "condition_or_parameter": "Laid flat, shape defined"
+    },
+    "T33": {
+      "id": "T33",
+      "english": "Hood depth",
+      "vietnamese": "Sâu mũ",
+      "basis": "finished straight",
+      "method": "Face opening datum to back at specified level",
+      "condition_or_parameter": "Laid flat"
+    },
+    "T34": {
+      "id": "T34",
+      "english": "Hood face opening",
+      "vietnamese": "Vòng cửa mũ",
+      "basis": "finished full contour",
+      "method": "Trace opening edge from attachment to attachment",
+      "condition_or_parameter": "Relaxed; drawcord released"
+    },
+    "T35": {
+      "id": "T35",
+      "english": "Hood neckline attachment",
+      "vietnamese": "Dài đường ráp mũ",
+      "basis": "finished contour",
+      "method": "Trace neck attachment seam of hood",
+      "condition_or_parameter": "Seamline"
+    },
+    "T36": {
+      "id": "T36",
+      "english": "Zipper chain length",
+      "vietnamese": "Dài dây kéo",
+      "basis": "trim straight",
+      "method": "Usable chain between designated stops",
+      "condition_or_parameter": "Stop-to-stop, tape excluded"
+    },
+    "T37": {
+      "id": "T37",
+      "english": "Front overlap width",
+      "vietnamese": "Rộng phần chồng thân trước",
+      "basis": "finished straight",
+      "method": "Across overlapped closed front panels",
+      "condition_or_parameter": "Closed and flat"
+    },
+    "T38": {
+      "id": "T38",
+      "english": "Lapel width",
+      "vietnamese": "Rộng ve áo",
+      "basis": "finished straight",
+      "method": "Perpendicular from break line to outer lapel edge",
+      "condition_or_parameter": "Specified level"
+    },
+    "T39": {
+      "id": "T39",
+      "english": "Lapel notch position",
+      "vietnamese": "Vị trí khuyết ve áo",
+      "basis": "finished location",
+      "method": "From HPS or CB datum to notch coordinates",
+      "condition_or_parameter": "Datum and axes"
+    },
+    "T40": {
+      "id": "T40",
+      "english": "Break point position",
+      "vietnamese": "Vị trí điểm gập ve",
+      "basis": "finished location",
+      "method": "From HPS/CF reference to break point",
+      "condition_or_parameter": "Datum and axes"
+    },
+    "T41": {
+      "id": "T41",
+      "english": "Vent/slit length",
+      "vietnamese": "Dài xẻ",
+      "basis": "finished contour",
+      "method": "Vent start to hem along opening",
+      "condition_or_parameter": "Location; each vent"
+    },
+    "T42": {
+      "id": "T42",
+      "english": "Shoulder slope drop",
+      "vietnamese": "Độ hạ vai",
+      "basis": "pattern vertical",
+      "method": "Vertical offset between neck/shoulder landmarks",
+      "condition_or_parameter": "Pattern geometry; not body girth"
+    },
+    "T43": {
+      "id": "T43",
+      "english": "Sleeve cap height",
+      "vietnamese": "Cao đầu tay",
+      "basis": "pattern vertical",
+      "method": "From bicep baseline to sleeve cap apex",
+      "condition_or_parameter": "Pattern seamline"
+    },
+    "T44": {
+      "id": "T44",
+      "english": "Sleeve cap seam length",
+      "vietnamese": "Dài vòng đầu tay",
+      "basis": "pattern contour",
+      "method": "Trace cap seamline between underarm endpoints",
+      "condition_or_parameter": "Compare against armhole, ease separately"
+    },
+    "T45": {
+      "id": "T45",
+      "english": "Chest dart uptake",
+      "vietnamese": "Lượng chiết ly ngực",
+      "basis": "pattern straight",
+      "method": "Distance between dart legs on originating seam",
+      "condition_or_parameter": "Seamline; apex placement separate"
+    },
+    "T46": {
+      "id": "T46",
+      "english": "Princess seam placement",
+      "vietnamese": "Vị trí đường chiết dọc",
+      "basis": "finished location",
+      "method": "Record named landmarks and distances along front/back",
+      "condition_or_parameter": "Specify datum"
+    },
+    "T47": {
+      "id": "T47",
+      "english": "Armhole opening half length",
+      "vietnamese": "Nửa vòng nách",
+      "basis": "finished contour",
+      "method": "Trace specified single side of sleeveless/vest armhole",
+      "condition_or_parameter": "Front/back explicitly"
+    },
+    "T48": {
+      "id": "T48",
+      "english": "Back pleat expansion",
+      "vietnamese": "Độ mở ly lưng",
+      "basis": "finished straight",
+      "method": "Width released between marked folds",
+      "condition_or_parameter": "Closed and expanded separately"
+    },
+    "L01": {
+      "id": "L01",
+      "english": "Waist half-width relaxed",
+      "vietnamese": "Ngang eo 1/2 thả lỏng",
+      "basis": "finished half",
+      "method": "Across closed waistband at specified edge",
+      "condition_or_parameter": "Relaxed"
+    },
+    "L02": {
+      "id": "L02",
+      "english": "Waist half-width extended",
+      "vietnamese": "Ngang eo 1/2 kéo giãn",
+      "basis": "finished half",
+      "method": "Across waistband under defined extension protocol",
+      "condition_or_parameter": "Load/dwell; no guessed maximum"
+    },
+    "L03": {
+      "id": "L03",
+      "english": "Waistband height",
+      "vietnamese": "Cao cạp",
+      "basis": "finished straight",
+      "method": "Top to lower waistband seam",
+      "condition_or_parameter": "CF/CB/side"
+    },
+    "L04": {
+      "id": "L04",
+      "english": "Hip/seat half-width",
+      "vietnamese": "Ngang mông 1/2",
+      "basis": "finished half",
+      "method": "Flat across seat at defined offset below waistband",
+      "condition_or_parameter": "Offset and method"
+    },
+    "L05": {
+      "id": "L05",
+      "english": "Front rise",
+      "vietnamese": "Dài đũng trước",
+      "basis": "finished contour",
+      "method": "CF top edge or seam datum to crotch intersection",
+      "condition_or_parameter": "Include waistband if declared"
+    },
+    "L06": {
+      "id": "L06",
+      "english": "Back rise",
+      "vietnamese": "Dài đũng sau",
+      "basis": "finished contour",
+      "method": "CB top edge or seam datum to crotch intersection",
+      "condition_or_parameter": "Same convention as front"
+    },
+    "L07": {
+      "id": "L07",
+      "english": "Inseam",
+      "vietnamese": "Dài đường trong chân",
+      "basis": "finished contour",
+      "method": "Crotch junction to hem along inseam",
+      "condition_or_parameter": "Each leg where asymmetric"
+    },
+    "L08": {
+      "id": "L08",
+      "english": "Outseam",
+      "vietnamese": "Dài đường ngoài chân",
+      "basis": "finished contour",
+      "method": "Waistband datum to hem along side",
+      "condition_or_parameter": "Include waistband if declared"
+    },
+    "L09": {
+      "id": "L09",
+      "english": "Thigh half-width",
+      "vietnamese": "Ngang đùi 1/2",
+      "basis": "finished half",
+      "method": "Across leg at defined vertical offset from crotch",
+      "condition_or_parameter": "Offset, orientation"
+    },
+    "L10": {
+      "id": "L10",
+      "english": "Knee level",
+      "vietnamese": "Vị trí gối",
+      "basis": "finished location",
+      "method": "Crotch or waist datum to knee line",
+      "condition_or_parameter": "Specify axis"
+    },
+    "L11": {
+      "id": "L11",
+      "english": "Knee half-width",
+      "vietnamese": "Ngang gối 1/2",
+      "basis": "finished half",
+      "method": "Across leg at declared knee level",
+      "condition_or_parameter": "Relaxed"
+    },
+    "L12": {
+      "id": "L12",
+      "english": "Leg opening half-width relaxed",
+      "vietnamese": "Ngang ống 1/2 thả lỏng",
+      "basis": "finished half",
+      "method": "Across finished leg opening",
+      "condition_or_parameter": "Relaxed"
+    },
+    "L13": {
+      "id": "L13",
+      "english": "Leg opening half-width extended",
+      "vietnamese": "Ngang ống 1/2 kéo giãn",
+      "basis": "finished half",
+      "method": "Across opening under specified load",
+      "condition_or_parameter": "Load/dwell"
+    },
+    "L14": {
+      "id": "L14",
+      "english": "Front crotch extension",
+      "vietnamese": "Độ nhô đũng trước",
+      "basis": "pattern straight",
+      "method": "From CF construction baseline to front crotch tip",
+      "condition_or_parameter": "Seamline"
+    },
+    "L15": {
+      "id": "L15",
+      "english": "Back crotch extension",
+      "vietnamese": "Độ nhô đũng sau",
+      "basis": "pattern straight",
+      "method": "From CB construction baseline to back crotch tip",
+      "condition_or_parameter": "Seamline"
+    },
+    "L16": {
+      "id": "L16",
+      "english": "Fly opening length",
+      "vietnamese": "Dài cửa quần",
+      "basis": "finished contour",
+      "method": "Top datum to fly base along closure",
+      "condition_or_parameter": "Usable opening"
+    },
+    "L17": {
+      "id": "L17",
+      "english": "Belt loop finished length",
+      "vietnamese": "Dài đỉa quần",
+      "basis": "finished straight",
+      "method": "Between attachment lines or usable opening",
+      "condition_or_parameter": "Declare which"
+    },
+    "L18": {
+      "id": "L18",
+      "english": "Belt loop width",
+      "vietnamese": "Rộng đỉa quần",
+      "basis": "finished straight",
+      "method": "Across finished loop",
+      "condition_or_parameter": "Finished width"
+    },
+    "L19": {
+      "id": "L19",
+      "english": "Bottom cuff height",
+      "vietnamese": "Cao bo ống",
+      "basis": "finished straight",
+      "method": "From cuff seam to leg edge",
+      "condition_or_parameter": "Relaxed"
+    },
+    "L20": {
+      "id": "L20",
+      "english": "Ankle zipper length",
+      "vietnamese": "Dài khóa kéo cổ chân",
+      "basis": "trim straight",
+      "method": "Usable zipper chain between stops",
+      "condition_or_parameter": "Stop-to-stop"
+    },
+    "L21": {
+      "id": "L21",
+      "english": "Gusset length",
+      "vietnamese": "Dài miếng đáp đũng",
+      "basis": "pattern contour",
+      "method": "Between named gusset endpoints",
+      "condition_or_parameter": "Seamline; shape file required"
+    },
+    "L22": {
+      "id": "L22",
+      "english": "Gusset width",
+      "vietnamese": "Rộng miếng đáp đũng",
+      "basis": "pattern straight",
+      "method": "Across gusset at defined station",
+      "condition_or_parameter": "Seamline"
+    },
+    "L23": {
+      "id": "L23",
+      "english": "Shorts liner inseam",
+      "vietnamese": "Dài trong chân lớp lót",
+      "basis": "finished contour",
+      "method": "Liner crotch junction to liner hem",
+      "condition_or_parameter": "Separate layer"
+    },
+    "L24": {
+      "id": "L24",
+      "english": "Shorts liner leg opening",
+      "vietnamese": "Ngang cửa ống lớp lót",
+      "basis": "finished half",
+      "method": "Across relaxed liner hem",
+      "condition_or_parameter": "Extension separate where relevant"
+    },
+    "D01": {
+      "id": "D01",
+      "english": "Bodice length",
+      "vietnamese": "Dài thân trên",
+      "basis": "finished straight",
+      "method": "HPS or shoulder datum to waist seam",
+      "condition_or_parameter": "Front/back separately"
+    },
+    "D02": {
+      "id": "D02",
+      "english": "Skirt length",
+      "vietnamese": "Dài chân váy",
+      "basis": "finished contour",
+      "method": "Waist seam to hem at declared location",
+      "condition_or_parameter": "CF/CB/side"
+    },
+    "D03": {
+      "id": "D03",
+      "english": "Hem sweep",
+      "vietnamese": "Chu vi gấu váy",
+      "basis": "finished full contour",
+      "method": "Trace complete hem without stretch",
+      "condition_or_parameter": "Closed, unfolded if required"
+    },
+    "D04": {
+      "id": "D04",
+      "english": "Waist-to-hip depth",
+      "vietnamese": "Hạ mông",
+      "basis": "finished vertical",
+      "method": "Waist datum to marked hip level",
+      "condition_or_parameter": "Define landmark"
+    },
+    "D05": {
+      "id": "D05",
+      "english": "Dart length",
+      "vietnamese": "Dài ly chiết",
+      "basis": "pattern straight",
+      "method": "Dart origin midpoint to apex",
+      "condition_or_parameter": "Pattern seamline origin"
+    },
+    "D06": {
+      "id": "D06",
+      "english": "Dart intake",
+      "vietnamese": "Lượng chiết ly",
+      "basis": "pattern straight",
+      "method": "Distance between dart legs at origin",
+      "condition_or_parameter": "Unsewn"
+    },
+    "D07": {
+      "id": "D07",
+      "english": "Strap length",
+      "vietnamese": "Dài dây vai",
+      "basis": "finished contour",
+      "method": "Between attachment lines following strap",
+      "condition_or_parameter": "Adjustable variants min/max separately"
+    },
+    "D08": {
+      "id": "D08",
+      "english": "Strap width",
+      "vietnamese": "Rộng dây vai",
+      "basis": "finished straight",
+      "method": "Across finished strap",
+      "condition_or_parameter": "Specify location"
+    },
+    "D09": {
+      "id": "D09",
+      "english": "Wrap overlap",
+      "vietnamese": "Rộng độ chồng vạt",
+      "basis": "finished straight",
+      "method": "Between wrap edges at marked level",
+      "condition_or_parameter": "Closed on declared form"
+    },
+    "D10": {
+      "id": "D10",
+      "english": "Waist tie length",
+      "vietnamese": "Dài dây buộc eo",
+      "basis": "finished straight",
+      "method": "Attachment to tip",
+      "condition_or_parameter": "Each tie"
+    },
+    "D11": {
+      "id": "D11",
+      "english": "Tier depth",
+      "vietnamese": "Cao tầng váy",
+      "basis": "finished contour",
+      "method": "Between tier seams along specified line",
+      "condition_or_parameter": "Layer ID"
+    },
+    "D12": {
+      "id": "D12",
+      "english": "Pleat depth",
+      "vietnamese": "Sâu ly xếp",
+      "basis": "pattern straight",
+      "method": "From fold line to underfold",
+      "condition_or_parameter": "Define fold and direction"
+    },
+    "D13": {
+      "id": "D13",
+      "english": "Pleat spacing",
+      "vietnamese": "Khoảng cách ly",
+      "basis": "pattern straight",
+      "method": "Between repeat fold reference points",
+      "condition_or_parameter": "Pattern, unfolded"
+    },
+    "D14": {
+      "id": "D14",
+      "english": "Train length",
+      "vietnamese": "Dài đuôi váy",
+      "basis": "finished contour",
+      "method": "CB waist or hem datum to train end",
+      "condition_or_parameter": "Define reference"
+    },
+    "I01": {
+      "id": "I01",
+      "english": "Underband half-width relaxed",
+      "vietnamese": "Ngang chân ngực 1/2 thả lỏng",
+      "basis": "finished half",
+      "method": "Across closed underband flat",
+      "condition_or_parameter": "Closure setting, relaxed"
+    },
+    "I02": {
+      "id": "I02",
+      "english": "Underband half-width extended",
+      "vietnamese": "Ngang chân ngực 1/2 kéo giãn",
+      "basis": "finished half",
+      "method": "Across closed underband using specified load",
+      "condition_or_parameter": "Closure setting, load and time"
+    },
+    "I03": {
+      "id": "I03",
+      "english": "Underband height",
+      "vietnamese": "Cao đai chân ngực",
+      "basis": "finished straight",
+      "method": "Band seam to lower edge",
+      "condition_or_parameter": "At named point"
+    },
+    "I04": {
+      "id": "I04",
+      "english": "Cup height",
+      "vietnamese": "Cao cúp ngực",
+      "basis": "finished contour",
+      "method": "Along cup surface from lower seam through apex to top edge",
+      "condition_or_parameter": "Path specified"
+    },
+    "I05": {
+      "id": "I05",
+      "english": "Cup width",
+      "vietnamese": "Rộng cúp ngực",
+      "basis": "finished contour",
+      "method": "Along cup surface at declared level",
+      "condition_or_parameter": "Do not substitute chord"
+    },
+    "I06": {
+      "id": "I06",
+      "english": "Cup depth",
+      "vietnamese": "Sâu cúp ngực",
+      "basis": "finished contour",
+      "method": "Defined lower-to-upper or lateral path through apex",
+      "condition_or_parameter": "Axis and method require approval"
+    },
+    "I07": {
+      "id": "I07",
+      "english": "Underwire channel length",
+      "vietnamese": "Dài đường ống gọng",
+      "basis": "finished contour",
+      "method": "Trace channel centerline between ends",
+      "condition_or_parameter": "Wire style separately"
+    },
+    "I08": {
+      "id": "I08",
+      "english": "Centre bridge height",
+      "vietnamese": "Cao cầu ngực",
+      "basis": "finished straight",
+      "method": "Lower to upper bridge reference at CF",
+      "condition_or_parameter": "Closure state"
+    },
+    "I09": {
+      "id": "I09",
+      "english": "Centre bridge width",
+      "vietnamese": "Rộng cầu ngực",
+      "basis": "finished straight",
+      "method": "Across bridge at defined station",
+      "condition_or_parameter": "Between cup edges"
+    },
+    "I10": {
+      "id": "I10",
+      "english": "Bra wing height",
+      "vietnamese": "Cao cánh áo ngực",
+      "basis": "finished straight",
+      "method": "Upper to lower wing edge at named location",
+      "condition_or_parameter": "Relaxed"
+    },
+    "I11": {
+      "id": "I11",
+      "english": "Strap minimum usable length",
+      "vietnamese": "Dài dây vai nhỏ nhất",
+      "basis": "finished contour",
+      "method": "Attachment to attachment at shortest setting",
+      "condition_or_parameter": "Adjusted without stretch"
+    },
+    "I12": {
+      "id": "I12",
+      "english": "Strap maximum usable length",
+      "vietnamese": "Dài dây vai lớn nhất",
+      "basis": "finished contour",
+      "method": "Attachment to attachment at longest setting",
+      "condition_or_parameter": "Adjusted without stretch"
+    },
+    "I13": {
+      "id": "I13",
+      "english": "Leg opening circumference",
+      "vietnamese": "Vòng cửa chân",
+      "basis": "finished full contour",
+      "method": "Trace edge of each leg opening",
+      "condition_or_parameter": "Relaxed or load stated"
+    },
+    "I14": {
+      "id": "I14",
+      "english": "Gusset finished length",
+      "vietnamese": "Dài đáy thành phẩm",
+      "basis": "finished contour",
+      "method": "From front crotch join to rear join",
+      "condition_or_parameter": "Finished garment"
+    },
+    "I15": {
+      "id": "I15",
+      "english": "Gusset finished width",
+      "vietnamese": "Rộng đáy thành phẩm",
+      "basis": "finished straight",
+      "method": "Across crotch at designated station",
+      "condition_or_parameter": "Finished garment"
+    },
+    "I16": {
+      "id": "I16",
+      "english": "Torso loop on garment",
+      "vietnamese": "Vòng thân dọc áo",
+      "basis": "finished full contour",
+      "method": "Shoulder through crotch along garment contour and back",
+      "condition_or_parameter": "Relaxed or extension specified"
+    },
+    "I17": {
+      "id": "I17",
+      "english": "Back coverage height",
+      "vietnamese": "Cao che phủ thân sau",
+      "basis": "finished vertical",
+      "method": "From crotch or waistband datum to target back edge",
+      "condition_or_parameter": "Design landmark"
+    },
+    "I18": {
+      "id": "I18",
+      "english": "Brief front height",
+      "vietnamese": "Cao thân trước quần lót",
+      "basis": "finished contour",
+      "method": "Top edge to crotch seam at CF",
+      "condition_or_parameter": "Relaxed"
+    },
+    "I19": {
+      "id": "I19",
+      "english": "Brief back height",
+      "vietnamese": "Cao thân sau quần lót",
+      "basis": "finished contour",
+      "method": "Top edge to crotch seam at CB",
+      "condition_or_parameter": "Relaxed"
+    },
+    "O01": {
+      "id": "O01",
+      "english": "Across bib width",
+      "vietnamese": "Ngang yếm",
+      "basis": "finished straight",
+      "method": "Across bib at designated level",
+      "condition_or_parameter": "Front or back"
+    },
+    "O02": {
+      "id": "O02",
+      "english": "Bib height",
+      "vietnamese": "Cao yếm",
+      "basis": "finished vertical",
+      "method": "Waistline to upper bib edge",
+      "condition_or_parameter": "CF/CB"
+    },
+    "O03": {
+      "id": "O03",
+      "english": "Suspender minimum length",
+      "vietnamese": "Dài dây đeo nhỏ nhất",
+      "basis": "finished contour",
+      "method": "Anchor to anchor shortest setting",
+      "condition_or_parameter": "Without stretch"
+    },
+    "O04": {
+      "id": "O04",
+      "english": "Suspender maximum length",
+      "vietnamese": "Dài dây đeo lớn nhất",
+      "basis": "finished contour",
+      "method": "Anchor to anchor longest setting",
+      "condition_or_parameter": "Without stretch"
+    },
+    "O05": {
+      "id": "O05",
+      "english": "Suspender width",
+      "vietnamese": "Rộng dây đeo",
+      "basis": "finished straight",
+      "method": "Across webbing",
+      "condition_or_parameter": "Finished"
+    },
+    "O06": {
+      "id": "O06",
+      "english": "Boot gaiter height",
+      "vietnamese": "Cao ống chống tuyết",
+      "basis": "finished straight",
+      "method": "Attachment seam to gaiter opening",
+      "condition_or_parameter": "Layer specified"
+    },
+    "O07": {
+      "id": "O07",
+      "english": "Gaiter opening circumference",
+      "vietnamese": "Vòng cửa ống chống tuyết",
+      "basis": "finished full contour",
+      "method": "Trace opening at elastic",
+      "condition_or_parameter": "Relaxed and extended separate"
+    },
+    "O08": {
+      "id": "O08",
+      "english": "Reinforcement patch width",
+      "vietnamese": "Rộng miếng gia cố",
+      "basis": "finished straight",
+      "method": "Across patch at labeled station",
+      "condition_or_parameter": "Location, geometry"
+    },
+    "O09": {
+      "id": "O09",
+      "english": "Reinforcement patch length",
+      "vietnamese": "Dài miếng gia cố",
+      "basis": "finished straight",
+      "method": "Between patch endpoints",
+      "condition_or_parameter": "Location, geometry"
+    },
+    "O10": {
+      "id": "O10",
+      "english": "Pit vent usable length",
+      "vietnamese": "Dài cửa thông gió nách",
+      "basis": "finished contour",
+      "method": "Trace vent opening between endpoints",
+      "condition_or_parameter": "Closed/opened state"
+    },
+    "O11": {
+      "id": "O11",
+      "english": "Powder skirt circumference",
+      "vietnamese": "Vòng đai chắn tuyết",
+      "basis": "finished full contour",
+      "method": "Trace tension-free fastened skirt edge",
+      "condition_or_parameter": "Closure and stretch"
+    },
+    "O12": {
+      "id": "O12",
+      "english": "Storm flap width",
+      "vietnamese": "Rộng nẹp chắn gió",
+      "basis": "finished straight",
+      "method": "Covered closure edge to flap outer edge",
+      "condition_or_parameter": "Closed"
+    },
+    "O13": {
+      "id": "O13",
+      "english": "Bootie foot length",
+      "vietnamese": "Dài tất liền ủng",
+      "basis": "finished straight",
+      "method": "Internal heel datum to toe",
+      "condition_or_parameter": "Size and intended fit"
+    },
+    "O14": {
+      "id": "O14",
+      "english": "Bootie ankle circumference",
+      "vietnamese": "Vòng cổ tất liền ủng",
+      "basis": "finished full contour",
+      "method": "Trace ankle section at marked level",
+      "condition_or_parameter": "Relaxed"
+    },
+    "O15": {
+      "id": "O15",
+      "english": "Quilt channel spacing",
+      "vietnamese": "Khoảng cách đường chần",
+      "basis": "finished straight",
+      "method": "Across successive channel centerlines",
+      "condition_or_parameter": "Specify location and direction"
+    },
+    "O16": {
+      "id": "O16",
+      "english": "Baffle height",
+      "vietnamese": "Cao vách ngăn lớp bông",
+      "basis": "pattern straight",
+      "method": "Between upper and lower joining edges",
+      "condition_or_parameter": "Uncompressed design"
+    },
+    "O17": {
+      "id": "O17",
+      "english": "Insulation loft",
+      "vietnamese": "Độ phồng lớp cách nhiệt",
+      "basis": "material thickness",
+      "method": "Thickness at defined pressure, conditioning and time",
+      "condition_or_parameter": "Test protocol; not inferred"
+    },
+    "O18": {
+      "id": "O18",
+      "english": "Layered system ease",
+      "vietnamese": "Độ cử động khi mặc nhiều lớp",
+      "basis": "derived",
+      "method": "Compare finished garment circumference to specified layered avatar/body",
+      "condition_or_parameter": "Matched landmarks; negative or positive"
+    },
+    "A01": {
+      "id": "A01",
+      "english": "Pocket opening length",
+      "vietnamese": "Dài miệng túi",
+      "basis": "finished contour",
+      "method": "Usable opening between stops/ends",
+      "condition_or_parameter": "Each pocket ID"
+    },
+    "A02": {
+      "id": "A02",
+      "english": "Pocket bag depth",
+      "vietnamese": "Sâu túi",
+      "basis": "finished straight",
+      "method": "Opening datum to bag deepest point",
+      "condition_or_parameter": "Pocket ID"
+    },
+    "A03": {
+      "id": "A03",
+      "english": "Pocket width",
+      "vietnamese": "Rộng túi",
+      "basis": "finished straight",
+      "method": "Across pocket at specified level",
+      "condition_or_parameter": "Pocket ID"
+    },
+    "A04": {
+      "id": "A04",
+      "english": "Pocket placement X",
+      "vietnamese": "Vị trí ngang túi",
+      "basis": "finished location",
+      "method": "Horizontal signed offset from CF/CB or other documented datum",
+      "condition_or_parameter": "Side and datum"
+    },
+    "A05": {
+      "id": "A05",
+      "english": "Pocket placement Y",
+      "vietnamese": "Vị trí dọc túi",
+      "basis": "finished location",
+      "method": "Vertical offset from HPS/waist or documented datum",
+      "condition_or_parameter": "Side and datum"
+    },
+    "A06": {
+      "id": "A06",
+      "english": "Pocket flap height",
+      "vietnamese": "Cao nắp túi",
+      "basis": "finished straight",
+      "method": "Hinge seam to flap edge",
+      "condition_or_parameter": "Pocket ID"
+    },
+    "A07": {
+      "id": "A07",
+      "english": "Pocket gusset depth",
+      "vietnamese": "Sâu hộp túi",
+      "basis": "pattern straight",
+      "method": "Between gusset seamlines",
+      "condition_or_parameter": "Seamline and end profile"
+    },
+    "A08": {
+      "id": "A08",
+      "english": "Button spacing",
+      "vietnamese": "Khoảng cách nút",
+      "basis": "trim location",
+      "method": "Centre to centre along closure",
+      "condition_or_parameter": "Count and first button datum"
+    },
+    "A09": {
+      "id": "A09",
+      "english": "Button diameter",
+      "vietnamese": "Đường kính nút",
+      "basis": "trim straight",
+      "method": "Across outer diameter",
+      "condition_or_parameter": "Shape and specification"
+    },
+    "A10": {
+      "id": "A10",
+      "english": "Buttonhole usable length",
+      "vietnamese": "Dài khuyết nút",
+      "basis": "finished straight",
+      "method": "Between usable buttonhole endpoints",
+      "condition_or_parameter": "Orientation"
+    },
+    "A11": {
+      "id": "A11",
+      "english": "Artwork placement X",
+      "vietnamese": "Vị trí ngang hình trang trí",
+      "basis": "finished location",
+      "method": "Offset from documented garment datum",
+      "condition_or_parameter": "Artwork anchor and side"
+    },
+    "A12": {
+      "id": "A12",
+      "english": "Artwork placement Y",
+      "vietnamese": "Vị trí dọc hình trang trí",
+      "basis": "finished location",
+      "method": "Offset from documented garment datum",
+      "condition_or_parameter": "Artwork anchor and side"
+    },
+    "A13": {
+      "id": "A13",
+      "english": "Artwork width",
+      "vietnamese": "Rộng hình trang trí",
+      "basis": "artwork straight",
+      "method": "Bounding box width at production scale",
+      "condition_or_parameter": "Artwork ID"
+    },
+    "A14": {
+      "id": "A14",
+      "english": "Artwork height",
+      "vietnamese": "Cao hình trang trí",
+      "basis": "artwork straight",
+      "method": "Bounding box height at production scale",
+      "condition_or_parameter": "Artwork ID"
+    },
+    "A15": {
+      "id": "A15",
+      "english": "Label placement",
+      "vietnamese": "Vị trí nhãn",
+      "basis": "finished location",
+      "method": "Offsets and orientation for label anchor",
+      "condition_or_parameter": "Label ID and datum"
+    },
+    "A16": {
+      "id": "A16",
+      "english": "Drawcord usable length",
+      "vietnamese": "Dài dây rút",
+      "basis": "trim contour",
+      "method": "Length between specified endpoints",
+      "condition_or_parameter": "Tips included/excluded"
+    },
+    "A17": {
+      "id": "A17",
+      "english": "Elastic cut length",
+      "vietnamese": "Dài cắt dây thun",
+      "basis": "trim straight",
+      "method": "Cut piece before joining and stretching",
+      "condition_or_parameter": "Preconditioning, join allowance"
+    },
+    "A18": {
+      "id": "A18",
+      "english": "Elastic width",
+      "vietnamese": "Rộng dây thun",
+      "basis": "trim straight",
+      "method": "Across tape",
+      "condition_or_parameter": "Relaxed"
+    },
+    "A19": {
+      "id": "A19",
+      "english": "Seam allowance width",
+      "vietnamese": "Rộng đường chừa may",
+      "basis": "pattern straight",
+      "method": "Perpendicular offset from sew line to cut edge",
+      "condition_or_parameter": "By edge segment; graded if necessary"
+    },
+    "A20": {
+      "id": "A20",
+      "english": "Topstitch offset",
+      "vietnamese": "Khoảng cách đường diễu",
+      "basis": "finished straight",
+      "method": "Perpendicular from reference edge/seam to stitch path",
+      "condition_or_parameter": "By operation"
+    },
+    "A21": {
+      "id": "A21",
+      "english": "Seam tape width",
+      "vietnamese": "Rộng băng ép đường may",
+      "basis": "trim straight",
+      "method": "Across applied seam sealing tape",
+      "condition_or_parameter": "Tape ID and spec"
+    },
+    "A22": {
+      "id": "A22",
+      "english": "Notch placement",
+      "vietnamese": "Vị trí dấu bấm",
+      "basis": "pattern location",
+      "method": "Along named seam edge from start to notch",
+      "condition_or_parameter": "Edge ID and arc distance"
+    },
+    "A23": {
+      "id": "A23",
+      "english": "Hem turnback depth",
+      "vietnamese": "Sâu gập gấu",
+      "basis": "pattern straight",
+      "method": "Cut edge to hem fold line",
+      "condition_or_parameter": "Fold and allowance per edge"
+    },
+    "A24": {
+      "id": "A24",
+      "english": "Pleat/tuck position",
+      "vietnamese": "Vị trí ly xếp",
+      "basis": "pattern location",
+      "method": "From piece origin to fold/placement line",
+      "condition_or_parameter": "Pattern datum"
+    },
+    "C01": {
+      "id": "C01",
+      "english": "Head opening circumference",
+      "vietnamese": "Vòng cửa đầu",
+      "basis": "finished full contour",
+      "method": "Trace internal headband opening",
+      "condition_or_parameter": "Relaxed, closure setting"
+    },
+    "C02": {
+      "id": "C02",
+      "english": "Crown height",
+      "vietnamese": "Cao chóp mũ",
+      "basis": "finished straight",
+      "method": "Base opening to crown highest point",
+      "condition_or_parameter": "Front or side"
+    },
+    "C03": {
+      "id": "C03",
+      "english": "Brim length",
+      "vietnamese": "Dài vành mũ",
+      "basis": "finished straight",
+      "method": "From crown seam to brim outer edge",
+      "condition_or_parameter": "Centreline"
+    },
+    "C04": {
+      "id": "C04",
+      "english": "Brim width",
+      "vietnamese": "Rộng vành mũ",
+      "basis": "finished straight",
+      "method": "Between brim ends or defined section",
+      "condition_or_parameter": "Specify points"
+    },
+    "C05": {
+      "id": "C05",
+      "english": "Beanie cuff height",
+      "vietnamese": "Cao gập mũ len",
+      "basis": "finished straight",
+      "method": "Finished fold to cuff edge",
+      "condition_or_parameter": "Folded/unfolded"
+    },
+    "C06": {
+      "id": "C06",
+      "english": "Snap placket length",
+      "vietnamese": "Dài nẹp nút bấm",
+      "basis": "finished contour",
+      "method": "From opening start to end",
+      "condition_or_parameter": "Closed"
+    },
+    "C07": {
+      "id": "C07",
+      "english": "Ankle to sock cuff height",
+      "vietnamese": "Cao cổ tất",
+      "basis": "finished straight",
+      "method": "Defined heel datum to cuff",
+      "condition_or_parameter": "Sock orientation"
+    },
+    "C08": {
+      "id": "C08",
+      "english": "Sock foot length",
+      "vietnamese": "Dài bàn tất",
+      "basis": "finished straight",
+      "method": "Heel to toe",
+      "condition_or_parameter": "Relaxed"
+    }
+  },
+  "references": {
+    "SY01": {
+      "id": "SY01",
+      "category": "knit tops",
+      "title": "Oversized tee",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/oversized-t-shirt-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY02": {
+      "id": "SY02",
+      "category": "sweats",
+      "title": "Pullover hoodie",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/hoodie-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY03": {
+      "id": "SY03",
+      "category": "knit tops",
+      "title": "Classic tee",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/t-shirt-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY04": {
+      "id": "SY04",
+      "category": "bottoms",
+      "title": "Cargo pants",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/cargo-pants-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY05": {
+      "id": "SY05",
+      "category": "sweats",
+      "title": "Crewneck sweatshirt",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/sweatshirt-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY06": {
+      "id": "SY06",
+      "category": "outerwear",
+      "title": "Denim jacket",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/denim-jacket-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY07": {
+      "id": "SY07",
+      "category": "knit tops",
+      "title": "Polo shirt",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/polo-shirt-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY08": {
+      "id": "SY08",
+      "category": "dresses",
+      "title": "Summer dress",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/summer-dress-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY09": {
+      "id": "SY09",
+      "category": "activewear",
+      "title": "Athletic leggings",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/leggings-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "SY10": {
+      "id": "SY10",
+      "category": "sweats",
+      "title": "Zip hoodie",
+      "access": "public educational example",
+      "url": "https://sylai.co/examples/zip-up-hoodie-tech-pack",
+      "coverage": "Flat, measurements, sewing, PDF"
+    },
+    "TP01": {
+      "id": "TP01",
+      "category": "sweats",
+      "title": "Panelled pullover hoodie",
+      "access": "public sample PDF via index",
+      "url": "https://www.techpackit.com/resources/example-tech-packs",
+      "coverage": "Construction and professional presentation"
+    },
+    "TP02": {
+      "id": "TP02",
+      "category": "activewear",
+      "title": "2-in-1 running shorts",
+      "access": "public sample PDF via index",
+      "url": "https://www.techpackit.com/resources/example-tech-packs",
+      "coverage": "Layered shorts and liner"
+    },
+    "TP03": {
+      "id": "TP03",
+      "category": "knit tops",
+      "title": "Relaxed tee",
+      "access": "public sample PDF via index",
+      "url": "https://www.techpackit.com/resources/example-tech-packs",
+      "coverage": "Fit, construction and flat drawings"
+    },
+    "GS01": {
+      "id": "GS01",
+      "category": "knit tops",
+      "title": "T-shirt",
+      "access": "public page-by-page example",
+      "url": "https://www.garmentspec.com/tech-pack-examples/",
+      "coverage": "Grading, BOM, tolerances"
+    },
+    "GS02": {
+      "id": "GS02",
+      "category": "sweats",
+      "title": "Hoodie",
+      "access": "public page-by-page example",
+      "url": "https://www.garmentspec.com/tech-pack-examples/",
+      "coverage": "Grading, BOM, tolerances"
+    },
+    "GS03": {
+      "id": "GS03",
+      "category": "bottoms",
+      "title": "Jeans",
+      "access": "public page-by-page example",
+      "url": "https://www.garmentspec.com/tech-pack-examples/",
+      "coverage": "Grading, BOM, tolerances"
+    },
+    "AD01": {
+      "id": "AD01",
+      "category": "knit tops",
+      "title": "Classic crewneck tee",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "18 published POM rows"
+    },
+    "AD02": {
+      "id": "AD02",
+      "category": "knit tops",
+      "title": "Boxy tee",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "19 published POM rows"
+    },
+    "AD03": {
+      "id": "AD03",
+      "category": "knit tops",
+      "title": "Graphic tee",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "17 published POM rows"
+    },
+    "AD04": {
+      "id": "AD04",
+      "category": "woven tops",
+      "title": "Oxford shirt",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "36 published POM rows"
+    },
+    "AD05": {
+      "id": "AD05",
+      "category": "bottoms",
+      "title": "Cuffed joggers",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "21 published POM rows"
+    },
+    "AD06": {
+      "id": "AD06",
+      "category": "sweats",
+      "title": "Drop-shoulder hoodie",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "26 published POM rows"
+    },
+    "AD07": {
+      "id": "AD07",
+      "category": "bottoms",
+      "title": "Utility cargo pants",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "26 published POM rows"
+    },
+    "AD08": {
+      "id": "AD08",
+      "category": "skirts",
+      "title": "A-line mini skirt",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "20 published POM rows"
+    },
+    "AD09": {
+      "id": "AD09",
+      "category": "bottoms",
+      "title": "High-rise jeans",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "24 published POM rows"
+    },
+    "AD10": {
+      "id": "AD10",
+      "category": "dresses",
+      "title": "Maxi slip dress",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "20 published POM rows"
+    },
+    "AD11": {
+      "id": "AD11",
+      "category": "knitwear",
+      "title": "Intarsia crewneck sweater",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "24 published POM rows"
+    },
+    "AD12": {
+      "id": "AD12",
+      "category": "accessories",
+      "title": "Ribbed beanie",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "13 published POM rows"
+    },
+    "AD13": {
+      "id": "AD13",
+      "category": "tailoring",
+      "title": "Two-button blazer",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "37 published POM rows"
+    },
+    "AD14": {
+      "id": "AD14",
+      "category": "footwear",
+      "title": "Canvas sneaker",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "30 published POM rows; adjacent category only"
+    },
+    "AD15": {
+      "id": "AD15",
+      "category": "bags",
+      "title": "Suede backpack",
+      "access": "generated sample PDF via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "28 published POM rows; adjacent category only"
+    },
+    "AD16": {
+      "id": "AD16",
+      "category": "woven tops",
+      "title": "Utility overshirt",
+      "access": "AI-assisted product export via index",
+      "url": "https://www.adstronaut.net/blog/tech-pack-examples",
+      "coverage": "14 pages, 30 published POM rows; not verified production"
+    },
+    "FU01": {
+      "id": "FU01",
+      "category": "outerwear",
+      "title": "Hunting jacket",
+      "access": "inspected public sample PDF",
+      "url": "https://www.fush.rs/documents/Sample_Tech_Pack_Advanced.pdf",
+      "coverage": "16 pages; front/back/interior, BOM, seams, measurements"
+    },
+    "SK01": {
+      "id": "SK01",
+      "category": "technical outerwear",
+      "title": "Ski jacket",
+      "access": "inspected public portfolio PDF",
+      "url": "https://static1.squarespace.com/static/6417b975e77cf06d37e3f442/t/646fda3411dfb258c3154a85/1685051957186/Ski%2BJacket%2BTechPack.pdf",
+      "coverage": "11 pages; CAD pattern and multi-component construction"
+    },
+    "TG01": {
+      "id": "TG01",
+      "category": "bottoms",
+      "title": "Pants fit pack",
+      "access": "public portfolio PDF",
+      "url": "https://www.tatianagrande.com/assets/tech-packs/Tech_Pack_Pants_Fit.pdf",
+      "coverage": "Fit and measurement documentation"
+    },
+    "PT01": {
+      "id": "PT01",
+      "category": "bottoms",
+      "title": "Mens pants",
+      "access": "public portfolio PDF",
+      "url": "https://static1.squarespace.com/static/6034828e43a6ee3fd8fba623/t/61dce3e5cd63f51e8527c40c/1641866229642/TechPack.xlsx-2.pdf",
+      "coverage": "Flat drawings and details"
+    },
+    "BR01": {
+      "id": "BR01",
+      "category": "activewear",
+      "title": "Sports bras and tops",
+      "access": "public portfolio PDF",
+      "url": "https://static1.squarespace.com/static/57218bc42fe131dadf79a5b7/t/65592dfecff7ea40fca5c56a/1700343294779/TECHPACKS_TOPSwatermark.pdf",
+      "coverage": "Cups, mesh, straps, bonded hems"
+    },
+    "SW01": {
+      "id": "SW01",
+      "category": "swimwear",
+      "title": "Swimwear construction checklist",
+      "access": "public checklist PDF",
+      "url": "https://shunwangapparel.com/wp-content/themes/shunwang-theme/assets/downloads/Shunwang_Tech_Pack_Checklist.pdf",
+      "coverage": "Lining, elastic, apertures, hardware, decoration"
+    },
+    "BB01": {
+      "id": "BB01",
+      "category": "children",
+      "title": "Baby bodysuit",
+      "access": "product specification PDF",
+      "url": "https://www.th4.com/pdf/8449.pdf",
+      "coverage": "Not full tech pack; dimensions and product specification"
+    },
+    "SI01": {
+      "id": "SI01",
+      "category": "general",
+      "title": "Manufacturer tech-pack template",
+      "access": "blank form PDF",
+      "url": "https://siatexgarments.com/wp/wp-content/themes/siatex/assets/downloads/siatex-tech-pack-template.pdf",
+      "coverage": "Sections for styles and POM"
+    },
+    "BO01": {
+      "id": "BO01",
+      "category": "general",
+      "title": "BOMME Studio template",
+      "access": "free template landing page",
+      "url": "https://www.bommestudio.com/free-tech-pack-template",
+      "coverage": "Template reference, not actual populated pack"
+    },
+    "EN01": {
+      "id": "EN01",
+      "category": "general",
+      "title": "Entreupia garment forms",
+      "access": "template catalog",
+      "url": "https://entreupia.com/pages/tech-pack-templates",
+      "coverage": "Individual tops, bottoms, outerwear and hats"
+    },
+    "TH01": {
+      "id": "TH01",
+      "category": "general",
+      "title": "Threadpack measurement templates",
+      "access": "template catalog",
+      "url": "https://threadpack.com/templates",
+      "coverage": "Style-specific POM templates"
+    },
+    "FF01": {
+      "id": "FF01",
+      "category": "general",
+      "title": "The Fashion File",
+      "access": "paid catalog preview",
+      "url": "https://www.the-fashion-file.com/fashion-tech-packs",
+      "coverage": "Not accessed behind paywall"
+    },
+    "SD01": {
+      "id": "SD01",
+      "category": "general",
+      "title": "Seam Department toolkit",
+      "access": "email-gated download",
+      "url": "https://seamdepartment.com/resources/tech-pack-toolkit",
+      "coverage": "Tee, workwear jacket and trucker hat; not acquired"
+    },
+    "FD01": {
+      "id": "FD01",
+      "category": "activewear",
+      "title": "FittDesign garment tech packs",
+      "access": "paid catalog preview",
+      "url": "https://www.fittdesign.com/products/tech-packs/t-shirts?style=ladies-set-in-sleeve-split-hem-relaxed-tee-tech-pack",
+      "coverage": "Activewear, tops, outerwear, bottoms, intimates and kids"
+    },
+    "FD02": {
+      "id": "FD02",
+      "category": "swimwear",
+      "title": "FittDesign swimwear packs",
+      "access": "paid catalog preview",
+      "url": "https://www.fittdesign.com/products/tech-packs/swimwear?style=ladies-underwire-2-set-bikini-tech-pack",
+      "coverage": "Swim, bikini and wetsuit reference categories"
+    },
+    "VJ01": {
+      "id": "VJ01",
+      "category": "lingerie",
+      "title": "Van Jonsson lingerie specification sheets",
+      "access": "paid catalog preview",
+      "url": "https://vanjonssondesign.com/blog/2017/1/12/specification-sheets-and-tech-sheets-digital-downloads",
+      "coverage": "Bra and brief specialization"
+    },
+    "UF01": {
+      "id": "UF01",
+      "category": "skirts",
+      "title": "University of Fashion skirt tech pack",
+      "access": "training preview",
+      "url": "https://www.universityoffashion.com/lessons/how-to-create-a-basic-skirt-tech-pack/",
+      "coverage": "Skirt methodology"
+    },
+    "UF02": {
+      "id": "UF02",
+      "category": "outerwear",
+      "title": "University of Fashion leather jacket",
+      "access": "training preview",
+      "url": "https://www.universityoffashion.com/lessons/tech-pack-leather-jacket/",
+      "coverage": "Leather jacket methodology"
+    },
+    "TC01": {
+      "id": "TC01",
+      "category": "general",
+      "title": "Techpacker guide",
+      "access": "public guide PDF",
+      "url": "https://techpacker.com/blog/content/files/2023/05/Ebook-for-The-Ultimate-guide-to-Tech-packs-.pdf",
+      "coverage": "Tech pack documents and workflow"
+    },
+    "CL01": {
+      "id": "CL01",
+      "category": "3D",
+      "title": "CLO-SET 3D tech pack",
+      "access": "official documentation",
+      "url": "https://support.clo-set.com/hc/en-us/articles/45303161788057-3D-Tech-pack",
+      "coverage": "3D tech pack capabilities"
+    },
+    "CL02": {
+      "id": "CL02",
+      "category": "3D",
+      "title": "CLO DXF import/export",
+      "access": "official documentation",
+      "url": "https://support.clo3d.com/hc/en-us/articles/115000493067-2D-Pattern-DXF-Import-Export",
+      "coverage": "DXF AAMA/ASTM and unit handling"
+    },
+    "CL03": {
+      "id": "CL03",
+      "category": "3D",
+      "title": "CLO schematic render",
+      "access": "official documentation",
+      "url": "https://support.clo3d.com/hc/en-us/articles/115000411227-Schematic-Render",
+      "coverage": "Technical rendering"
+    },
+    "BW01": {
+      "id": "BW01",
+      "category": "3D",
+      "title": "Browzwear tech pack",
+      "access": "official documentation",
+      "url": "https://help.browzwear.com/en/articles/13065818-creating-a-tech-pack",
+      "coverage": "Tech pack workflow"
+    },
+    "BW02": {
+      "id": "BW02",
+      "category": "3D",
+      "title": "Browzwear glTF",
+      "access": "official documentation",
+      "url": "https://help.browzwear.com/en/articles/13065798-gltf-support",
+      "coverage": "Web-friendly glTF v2"
+    },
+    "BW03": {
+      "id": "BW03",
+      "category": "3D",
+      "title": "Browzwear material import",
+      "access": "official documentation",
+      "url": "https://help.browzwear.com/en/articles/13065600-adding-material",
+      "coverage": "Material and trim assignment; default physics caution"
+    },
+    "BW04": {
+      "id": "BW04",
+      "category": "3D",
+      "title": "Browzwear true-to-life materials",
+      "access": "official documentation",
+      "url": "https://help.browzwear.com/en/articles/13065661-creating-true-to-life-materials",
+      "coverage": "3D trims and multilayer fabrics"
+    },
+    "ISO01": {
+      "id": "ISO01",
+      "category": "standards",
+      "title": "ISO 8559-1 body measurement definitions",
+      "access": "official standard abstract",
+      "url": "https://www.iso.org/standard/61686.html",
+      "coverage": "Body measurement definitions, not garment spec values"
+    },
+    "ED01": {
+      "id": "ED01",
+      "category": "general",
+      "title": "Apparel skills education handbook",
+      "access": "public educational PDF",
+      "url": "https://www.sscamh.com/public/backend-assets/js/ckfinder/files/Fashion%20Designer_V4_0_ENG_PHB-compressed.pdf",
+      "coverage": "Tech pack sections and factory communication"
+    }
+  },
+  "reference_measurements": [
+    {
+      "reference_id": "GS01",
+      "source_page": "3 of 5",
+      "garment": "crewneck tee",
+      "pom_id": "T01",
+      "condition": "HPS to hem, laid flat",
+      "unit": "cm",
+      "sizes": "S|M|L",
+      "values": "70|72|74",
+      "tolerance_plus": "1",
+      "tolerance_minus": "1",
+      "grade_deltas": "2|2",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "GS01",
+      "source_page": "3 of 5",
+      "garment": "crewneck tee",
+      "pom_id": "T03",
+      "condition": "Flat half chest 2.5 cm below armhole",
+      "unit": "cm",
+      "sizes": "S|M|L",
+      "values": "51|54|57",
+      "tolerance_plus": "1",
+      "tolerance_minus": "1",
+      "grade_deltas": "3|3",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "SY04",
+      "source_page": "Measurements and grading",
+      "garment": "cargo pants",
+      "pom_id": "L04",
+      "condition": "Flat half hip 20 cm below waistband top",
+      "unit": "cm",
+      "sizes": "S|M|L",
+      "values": "50.5|53|55.5",
+      "tolerance_plus": "1",
+      "tolerance_minus": "1",
+      "grade_deltas": "2.5|2.5",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "SY04",
+      "source_page": "Measurements and grading",
+      "garment": "cargo pants",
+      "pom_id": "L07",
+      "condition": "Inside leg from crotch seam junction to hem",
+      "unit": "cm",
+      "sizes": "S|M|L",
+      "values": "77|78|79",
+      "tolerance_plus": "1",
+      "tolerance_minus": "1",
+      "grade_deltas": "1|1",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "SY09",
+      "source_page": "Measurements and grading",
+      "garment": "leggings",
+      "pom_id": "L01",
+      "condition": "Across relaxed waistband top",
+      "unit": "cm",
+      "sizes": "S|M|L",
+      "values": "30|32|34",
+      "tolerance_plus": "1",
+      "tolerance_minus": "1",
+      "grade_deltas": "2|2",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "SY09",
+      "source_page": "Measurements and grading",
+      "garment": "leggings",
+      "pom_id": "L04",
+      "condition": "Flat half hip 18 cm below top edge",
+      "unit": "cm",
+      "sizes": "S|M|L",
+      "values": "38.5|41|43.5",
+      "tolerance_plus": "1",
+      "tolerance_minus": "1",
+      "grade_deltas": "2.5|2.5",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "FU01",
+      "source_page": "15 of 16",
+      "garment": "hunting jacket",
+      "pom_id": "T27",
+      "condition": "Finished collar stand height",
+      "unit": "in",
+      "sizes": "XS|S|M|L|XL",
+      "values": "3|3|3|3|3",
+      "tolerance_plus": "0.125",
+      "tolerance_minus": "0.125",
+      "grade_deltas": "0|0|0|0",
+      "status": "reference_only"
+    },
+    {
+      "reference_id": "FU01",
+      "source_page": "15 of 16",
+      "garment": "hunting jacket",
+      "pom_id": "T41",
+      "condition": "Finished back hem vent length",
+      "unit": "in",
+      "sizes": "XS|S|M|L|XL",
+      "values": "5|5|5|5|5",
+      "tolerance_plus": "0.125",
+      "tolerance_minus": "0.125",
+      "grade_deltas": "0|0|0|0",
+      "status": "reference_only"
+    }
+  ],
+  "universal": {
+    "version": "1.0",
+    "measurement_policy": {
+      "canonical_geometry_unit": "mm",
+      "web_scene_unit": "m",
+      "source_units": [
+        "mm",
+        "cm",
+        "in"
+      ],
+      "inch_to_mm_exact": 25.4,
+      "missing_value": null,
+      "statuses": [
+        "missing",
+        "not_applicable",
+        "reference_only",
+        "proposed",
+        "approved",
+        "measured",
+        "rejected"
+      ],
+      "rules": [
+        "Never fill missing dimensions with example data. Preserve source units and convert only explicitly.",
+        "Each selected POM is a candidate until confirmed applicable; declare base size, size system, exact datum, path, half/full basis, measurement condition, finished vs pattern vs body, grade by size and asymmetric side.",
+        "Targets, plus/minus tolerances, grade deltas, physical sample measurements and simulation measurements are different fields.",
+        "For an approximately flat symmetric opening, 2 x half-width represents circumference only if the documented measurement method supports the conversion; it is not a universal conversion for shaped or asymmetric pieces.",
+        "Never scale all dimensions uniformly for grading. Source size chart, grade rules per point, body/avatar per size, fit and non-linear grade breaks.",
+        "For repeated components such as pocket, seam, label, colorway and artwork, use separate item IDs and occurrence-level values.",
+        "Store zero as a real measured value only where explicitly provided; null does not mean zero."
+      ],
+      "record_fields": {
+        "pom_id": "registry ID",
+        "instance_id": "unique per component, side, or condition",
+        "component_id": "piece/assembly/trim identifier",
+        "layer": "shell, lining, insulation, etc.",
+        "side": "left, right, center, front, back, both as applicable",
+        "size": "exact named size",
+        "unit": "mm/cm/in etc.",
+        "value": null,
+        "tol_plus": null,
+        "tol_minus": null,
+        "grade_delta_from_previous_size": null,
+        "measurement_basis": "body, finished half-width, finished full contour, pattern, trim, artwork, derived",
+        "landmark_and_path": null,
+        "offset": null,
+        "condition": null,
+        "measurement_force_and_dwell": null,
+        "sample_measured": null,
+        "simulation_measured": null,
+        "status": "missing",
+        "source_id_and_page_or_file": null,
+        "approved_by": null
+      }
+    },
+    "sections": [
+      {
+        "id": "identity",
+        "en": "Style and revision control",
+        "vi": "Thông tin mẫu và phiên bản",
+        "fields": [
+          "brand",
+          "style_id",
+          "style_name_en",
+          "style_name_vi",
+          "garment_profile_id",
+          "season",
+          "collection",
+          "market",
+          "supplier",
+          "revision",
+          "release_status",
+          "date",
+          "author",
+          "approver",
+          "source_asset_rights",
+          "change_log",
+          "language_review"
+        ]
+      },
+      {
+        "id": "brief",
+        "en": "Design intent and use case",
+        "vi": "Ý đồ thiết kế và mục đích sử dụng",
+        "fields": [
+          "garment_family",
+          "gender_or_fit_block",
+          "age_group",
+          "target_market",
+          "activity",
+          "silhouette",
+          "fit_intent",
+          "layering_intent",
+          "size_range",
+          "base_size",
+          "fit_model_or_avatar_id",
+          "reference_assets",
+          "feature_choices",
+          "excluded_features",
+          "wearing_conditions",
+          "performance_targets_not_claims"
+        ]
+      },
+      {
+        "id": "body",
+        "en": "Body and sizing",
+        "vi": "Cơ thể và hệ kích cỡ",
+        "fields": [
+          "body_chart_source",
+          "measurement_definition_standard",
+          "avatar_pose",
+          "avatar_body_measurements",
+          "avatar_size_per_grade",
+          "body_landmarks",
+          "ease_per_pom",
+          "static_fit",
+          "mobility_pose_set",
+          "size_label_system",
+          "cup_band_system_if_applicable",
+          "tall_petite_plus_variants",
+          "grade_breaks"
+        ]
+      },
+      {
+        "id": "measurements",
+        "en": "Finished measurement schedule",
+        "vi": "Bảng thông số thành phẩm",
+        "fields": [
+          "pom_id",
+          "component_instance",
+          "base_size_target",
+          "all_size_targets",
+          "unit",
+          "basis",
+          "datum",
+          "path",
+          "offset",
+          "side",
+          "layer",
+          "relaxed_or_extended",
+          "measurement_force",
+          "conditioning",
+          "tolerance_plus",
+          "tolerance_minus",
+          "grade_delta",
+          "physical_sample_result",
+          "simulation_result",
+          "approval",
+          "source"
+        ]
+      },
+      {
+        "id": "patterns",
+        "en": "Pattern pieces and cut plan",
+        "vi": "Chi tiết rập và sơ đồ cắt",
+        "fields": [
+          "pattern_source_format",
+          "piece_id",
+          "piece_name_en_vi",
+          "layer",
+          "material_id",
+          "size",
+          "cut_quantity",
+          "mirror_or_fold",
+          "grainline_angle",
+          "piece_outline_curves",
+          "seamline_curves",
+          "cutline_curves",
+          "internal_lines",
+          "edge_ids_and_directions",
+          "notches",
+          "drill_marks",
+          "darts",
+          "pleats",
+          "fold_lines",
+          "seam_allowance_by_edge",
+          "shrinkage_compensation",
+          "print_repeat_and_match",
+          "cut_direction",
+          "lay_plan",
+          "pattern_revision",
+          "dimension_checks"
+        ]
+      },
+      {
+        "id": "materials",
+        "en": "Bill of materials and fabric physics",
+        "vi": "Bảng nguyên phụ liệu và đặc tính vải",
+        "fields": [
+          "material_id",
+          "supplier",
+          "article_sku",
+          "color_standard",
+          "fiber_composition",
+          "knit_or_weave",
+          "yarn_count",
+          "gauge",
+          "gsm",
+          "thickness",
+          "usable_width",
+          "finish",
+          "laminate_layers",
+          "coating",
+          "face_back",
+          "directionality",
+          "stretch_warp_weft_bias",
+          "stretch_force",
+          "test_protocol",
+          "recovery",
+          "shrinkage",
+          "bending",
+          "shear",
+          "friction",
+          "density",
+          "damping",
+          "compression",
+          "solver_specific_units",
+          "measured_vs_preset",
+          "texture_scale",
+          "pbr_maps",
+          "repeat",
+          "supplier_fabric_file",
+          "consumption_estimate",
+          "waste_basis"
+        ]
+      },
+      {
+        "id": "components",
+        "en": "Hardware and trims",
+        "vi": "Phụ kiện và chi tiết cứng",
+        "fields": [
+          "trim_id",
+          "material",
+          "supplier_sku",
+          "component_type",
+          "dimension",
+          "size_code",
+          "quantity",
+          "finish",
+          "color",
+          "location_datum",
+          "orientation",
+          "attachment",
+          "operating_range",
+          "zipper_type_and_stops",
+          "button_hole",
+          "cord_channel",
+          "elastic_cut_length_and_ratio",
+          "buckle_anchor",
+          "hardware_3d_asset",
+          "strength_test_if_required"
+        ]
+      },
+      {
+        "id": "assembly",
+        "en": "Seams and assembly",
+        "vi": "Đường may và trình tự ráp",
+        "fields": [
+          "assembly_id",
+          "seam_id",
+          "piece_a_edge_id",
+          "piece_b_edge_id",
+          "edge_direction",
+          "join_start_end",
+          "notch_alignment",
+          "seam_allowance_each_side",
+          "ease_or_gather_ratio",
+          "seam_type",
+          "stitch_spec_if_supplied",
+          "stitch_density_units",
+          "thread_id",
+          "needle_spec_if_supplied",
+          "topstitch_offset",
+          "reinforcement",
+          "tape_id_width_path",
+          "bonding_method_if_supplied",
+          "fold_order",
+          "assembly_dependency",
+          "access_before_closing",
+          "construction_callout",
+          "inspection_criterion"
+        ]
+      },
+      {
+        "id": "finish",
+        "en": "Surface and garment finishing",
+        "vi": "Hoàn thiện bề mặt và thành phẩm",
+        "fields": [
+          "colorway_id",
+          "color_reference",
+          "artwork_asset_and_rights",
+          "artwork_process",
+          "scale_dimensions",
+          "placement_datum",
+          "registration",
+          "repeat_matching",
+          "embroidery_supplier_spec",
+          "wash_process",
+          "pressing",
+          "hem_method",
+          "labels",
+          "care_instructions",
+          "fiber_content_label",
+          "country_of_origin",
+          "packaging",
+          "folding",
+          "carton_details"
+        ]
+      },
+      {
+        "id": "performance",
+        "en": "Performance requirements and QC",
+        "vi": "Yêu cầu tính năng và kiểm soát chất lượng",
+        "fields": [
+          "test_id",
+          "test_method_and_version",
+          "target_and_units",
+          "sample_condition",
+          "test_lab",
+          "measured_result",
+          "pass_fail",
+          "report_reference",
+          "wash_shrinkage",
+          "colorfastness",
+          "pilling",
+          "abrasion",
+          "seam_strength",
+          "dimensional_stability",
+          "stretch_recovery",
+          "water_resistance_if_applicable",
+          "breathability_if_applicable",
+          "leak_test_if_applicable",
+          "thermal_test_if_applicable",
+          "trim_safety_if_applicable",
+          "market_specific_requirements",
+          "no_certification_without_evidence"
+        ]
+      },
+      {
+        "id": "fit",
+        "en": "Sample fitting and approval",
+        "vi": "Thử mẫu và phê duyệt",
+        "fields": [
+          "sample_round",
+          "size",
+          "date",
+          "measurement_report",
+          "fit_photos",
+          "front_side_back",
+          "pose",
+          "balance",
+          "draglines",
+          "seam_puckering",
+          "range_of_motion",
+          "ease_assessment",
+          "tolerance_result",
+          "correction",
+          "pattern_revision_after_fit",
+          "approval",
+          "physical_validation_status"
+        ]
+      },
+      {
+        "id": "simulation",
+        "en": "3D cloth and geometry",
+        "vi": "Mô phỏng vải và hình học 3D",
+        "fields": [
+          "software_and_version",
+          "native_file_if_available",
+          "pattern_source_hash",
+          "avatar_geometry",
+          "size",
+          "material_solver_inputs",
+          "particle_distance_or_mesh_resolution",
+          "collision_thickness",
+          "gravity_and_units",
+          "drape_pose",
+          "seam_constraints",
+          "solver_status",
+          "interpenetration_check",
+          "fit_pressure_map_only_if_supported",
+          "strain_map_only_if_supported",
+          "geometry_validation",
+          "render_model_status"
+        ]
+      },
+      {
+        "id": "visualization",
+        "en": "Technical 3D and atelier presentation",
+        "vi": "Trình bày kỹ thuật 3D và xưởng may",
+        "fields": [
+          "scene_units_and_axis",
+          "component_mesh_ids",
+          "component_transform",
+          "piece_to_mesh_map",
+          "seam_edge_map",
+          "material_map",
+          "uv_scale",
+          "pbr_textures",
+          "layer_hierarchy",
+          "assembled_pose",
+          "exploded_transforms",
+          "assembly_animation_order",
+          "callout_anchor",
+          "measurement_path_geometry",
+          "en_vi_dictionary",
+          "interaction_states",
+          "camera_views",
+          "orthographic_flats",
+          "section_cut",
+          "render_settings",
+          "glb_and_manifest",
+          "poster_frames",
+          "web_performance_budget",
+          "accessibility",
+          "caption_language_toggle"
+        ]
+      },
+      {
+        "id": "deliverables",
+        "en": "Release package",
+        "vi": "Bộ hồ sơ bàn giao",
+        "fields": [
+          "approved_tech_pack_pdf",
+          "measurement_table_csv",
+          "bom_csv",
+          "pattern_files_if_authorized",
+          "native_cad_file_if_created",
+          "glb_or_gltf",
+          "model_manifest_json",
+          "texture_assets",
+          "fit_report",
+          "test_reports",
+          "review_open_issues",
+          "revision_history",
+          "english_and_vietnamese_documents"
+        ]
+      }
+    ],
+    "feature_axes": {
+      "fit": [
+        "slim",
+        "regular",
+        "relaxed",
+        "oversized",
+        "compression",
+        "tailored"
+      ],
+      "sleeve": [
+        "none",
+        "set-in",
+        "raglan",
+        "drop shoulder",
+        "dolman",
+        "two-piece"
+      ],
+      "neck": [
+        "crew",
+        "V",
+        "scoop",
+        "mock",
+        "stand",
+        "shirt collar",
+        "polo",
+        "hood",
+        "lapel"
+      ],
+      "closure": [
+        "none",
+        "button",
+        "snap",
+        "zip",
+        "hook-and-eye",
+        "tie",
+        "hook-and-loop",
+        "buckle",
+        "concealed"
+      ],
+      "pocket": [
+        "none",
+        "patch",
+        "welt",
+        "slash",
+        "flap",
+        "zip",
+        "kangaroo",
+        "bellows/cargo",
+        "internal"
+      ],
+      "hem": [
+        "turnback",
+        "binding",
+        "rib",
+        "elastic",
+        "facing",
+        "drawcord",
+        "split",
+        "asymmetric"
+      ],
+      "fabric_structure": [
+        "woven",
+        "knit",
+        "nonwoven",
+        "laminate",
+        "leather",
+        "engineered seamless knit"
+      ],
+      "layering": [
+        "single shell",
+        "separate shell and lining",
+        "interlining",
+        "laminate",
+        "shell-insulation-lining",
+        "reinforced zone"
+      ],
+      "surface": [
+        "solid",
+        "stripe",
+        "plaid",
+        "print",
+        "embroidery",
+        "wash",
+        "bonded appliqué",
+        "engineered knit"
+      ],
+      "pattern_method": [
+        "cut-and-sew",
+        "fully fashioned",
+        "seamless knit",
+        "molded",
+        "bonded",
+        "hybrid"
+      ],
+      "grade": [
+        "alpha",
+        "numeric",
+        "regional",
+        "cup/band",
+        "age/height",
+        "custom"
+      ],
+      "presentation": [
+        "production CAD",
+        "technical 3D concept",
+        "photoreal render",
+        "interactive exploded view",
+        "video derived from 3D"
+      ]
+    }
+  }
+}

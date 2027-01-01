@@ -1,0 +1,58 @@
+id	english	vietnamese	poms	pattern_components	parameters_and_checks
+top_body	Top body	Thân áo	T01 T02 T03 T04 T06 T07 T14 T24	front; back	Front/back lengths and ease; neckline and armhole geometry; asymmetric variants separate
+sleeve_setin	Set-in sleeve	Tay ráp	T15 T16 T18 T19 T20 T43 T44	sleeve L/R	Cap ease, pitch, elbow articulation, front/back notch mapping
+sleeve_raglan	Raglan sleeve	Tay raglan	T17 T18 T19 T20	raglan sleeve L/R; front/back raglan joins	Underarm/neck seam topology; front/back raglan edge pairings
+sleeve_drop	Drop-shoulder sleeve	Tay vai rơi	T07 T16 T18 T20 T43 T44	sleeve L/R	Shoulder extension and altered cap geometry; do not reuse set-in armhole
+sleeveless	Sleeveless	Cộc nách	T47 T08 T09	armhole binding or facing L/R	Armhole finishing, opening, neckline and armhole coverage
+neck_rib	Rib neckline	Bo cổ	T10 T11 T12 T13 A17 A18	rib neck band	Band length/ratio from approved fabric, join and stretch recovery
+neck_bind	Bound neckline	Viền cổ	T10 T11 T12 T13	neck binding	Binding width, cut grain, ratio, finished edge
+collar_stand	Shirt collar and stand	Cổ áo và chân cổ	T25 T26 T27 T28 T29 T30 A08 A09 A10	upper collar; undercollar; stand outer/inner; placket; interfacing	Collar roll, grain, stand shape and closure spacing
+collar_polo	Polo collar	Cổ polo	T25 T26 T28 T29 T30 A08 A09 A10	collar; placket upper/lower	Flat knit or cut-and-sew collar; placket overlap, button spacing
+collar_standonly	Stand collar	Cổ đứng	T25 T28	stand outer; inner facing	Collar height, neck fit, zipper guard if needed
+hood	Hood	Mũ áo	T32 T33 T34 T35 A16	hood side L/R; optional centre panel; lining or edge facing	Hood panel count and neck match; cord only if approved; child safety verification
+rib_cuff	Rib cuffs and hem	Bo tay và gấu	T20 T21 T22 T23 A17 A18	cuffs L/R; hem band	Rib orientation, stretch ratio/recovery, join position
+elastic_cuff	Elastic cuff	Đường cửa tay thun	T20 T21 T22 A17 A18	cuff casing; elastic	Elastic length, extension/load, cuff attachment
+front_zip	Front zipper	Khóa kéo trước	T36 T37 O12	zip tape/pull; facing; optional wind flap	Closure type, stop position, guard, supplier SKU, verify overlap
+button_front	Button front	Nẹp nút trước	T29 T30 A08 A09 A10	placket; button; buttonholes	Spacing, count, position, overlap; optional concealed placket
+pockets	Pockets	Túi	A01 A02 A03 A04 A05 A06 A07	pocket bag; pocket face; flap or welt if selected	Only active pocket types, counts, mirrored positions, closure and internal bag construction
+yoke	Yoke	Cầu vai	T31	yoke; inner yoke	Match grain, seam edges, pleats and darts
+lining	Lining	Lớp lót	T01 T02 T03 T24	lining front/back; sleeve lining when applicable	Lining ease, hem jump, attachment and access; own material IDs
+tailoring	Tailoring structure	Kết cấu may đo	T38 T39 T40 T41 T45 T46 T42	lapel/facings; chest canvas; interfacing; pad and sleeve-head support when approved	Lapel roll, break, canvas/fusing, vents, shoulder support, lining ease
+hem_finish	Hem finishing	Hoàn thiện gấu	A23	hem facing or turnback	Select fold, binding or separate facing; allowance and visible finish
+pant_body	Pants foundation	Thân quần	L01 L03 L04 L05 L06 L07 L08 L09 L10 L11 L12 L14 L15	front legs L/R; back legs L/R; waistband	Rise, seat and crotch geometry; leg balance, finished circumference vs half-width
+elastic_waist	Elastic waist	Cạp thun	L01 L02 L03 A16 A17 A18	casing or separate waistband; elastic; drawcord if approved	Relaxed/extended condition, cut length, join, channels
+fly	Fly closure	Cửa quần	L16 T36 A08 A09 A10	fly facing; fly shield; zipper or buttons	Zipper or buttons, stop and overlap
+belt_loops	Belt loops	Đỉa quần	L17 L18	belt loop strips	Quantity, placement, finished loop, attachment
+gusset	Crotch gusset	Miếng đáp đũng	L21 L22 I14 I15	gusset	Shape, directional stretch, seam pairs and layer function
+leg_cuff	Leg cuffs	Bo ống	L12 L13 L19 L20	cuff bands or casing	Elastic/zip/adjustable configuration
+short_liner	Shorts liner	Quần lót bên trong	L23 L24 I14 I15	liner legs; gusset; liner waistband	Independent stretch/material and suspension seam
+skirt_body	Skirt foundation	Thân váy	L01 L03 T05 D02 D03 D04	skirt front/back; waistband or waist facing	Closure, hem sweep, hip depth, lining if selected
+dress_bodice	Dress bodice	Thân trên váy	T01 T03 T04 T05 T10 T11 T12 D01 D04 D05 D06	bodice front/back; shaping panels	Bust/waist fit, dart/pleat logic, bodice to skirt joining
+straps	Shoulder straps	Dây vai	D07 D08 I11 I12	straps; rings/sliders if selected	Fixed or adjustable; min/max only if adjustable
+wrap	Wrap closure	Vạt chồng	D09 D10	wrap front; tie; anchor	Tie length, overlap, security, asymmetric piece orientation
+pleats	Pleats and tiers	Ly xếp và tầng	D11 D12 D13 A24	pleat sections; tiers as selected	Fold direction, release, gather ratio, tier seamline matching
+bra_band	Bra structure	Kết cấu áo ngực	I01 I02 I03 I10 T10 T11 T12	band; wings; front/lining panels	Support intent, negative ease per tested stretch, closure configuration
+bra_cup	Cup system	Kết cấu cúp ngực	I04 I05 I06 I08 I09	cup shells or cut-and-sew pieces; cradle where applicable	Cup size system, cup depth path, molded vs panel construction
+underwire	Underwire	Gọng ngực	I07 I08 I09	wire; channel; cradle	Wire curve, supplier size, channel clearance and end placement
+brief	Brief foundation	Thân quần lót	L01 L02 I13 I14 I15 I17 I18 I19	front; back; gusset lining	Front/back coverage, opening elasticity, finish and sanitation requirements if applicable
+full_torso	One-piece torso	Thân liền	I16 T03 T04 T05 I13 I14 I15	front/back torso; crotch/gusset	Vertical torso fit, graded length, openings and closure access
+shell_layers	Technical shell layers	Các lớp vỏ kỹ thuật	A19 A21 O08 O09	shell panels; membrane as laminate layer if applicable; lining if separate	2L/2.5L/3L architecture, physical-layer honesty, seam tape mapping, reinforcement
+insulation	Insulation and baffles	Lớp cách nhiệt	O15 O16 O17	shell panels; lining; baffles; fill zones	Fill mass by zone, loft and tests; sewn-through/box-wall/other per approved design
+vents	Vents and storm protection	Thông gió và chắn gió	T41 O10 O12	vent facing; storm flap; zipper gusset as selected	Vent placement, length, water ingress path, closure
+bib	Bib and suspenders	Yếm và dây đeo	O01 O02 O03 O04 O05	bib front/back; suspenders; adjustable hardware	Anchor coordinates, adjustment range, waist attachment and load path
+gaiter	Boot gaiter	Ống chống tuyết	O06 O07	gaiter tube; elastic or grip; attachment	Boot circumference/compatibility and opening extension
+bootie	Integrated bootie	Tất liền ủng	O13 O14 B14	bootie toe/vamp/sole pieces or verified form	Footsize mapping, material thickness, seam sealing, approved test
+artwork	Artwork and branding	Hình trang trí và nhãn	A11 A12 A13 A14 A15	artwork decals/embroidery layer; labels	Actual supplied vectors, target scale, method, color and orientation
+knitwear	Engineered knitwear	Đồ dệt kim định hình	T01 T03 T04 T06 T16 T18 T20 T23	knit panels or seamless knit zones	Gauge, yarn count, stitch structure, shaping/transfer and finishing; no fabricated cut pieces
+baby_closure	Baby garment closure	Nẹp áo trẻ nhỏ	C06 I13 I16	snap placket; reinforcements; snaps	Snap size/position and relevant market safety tests; no assumed compliance
+hat	Hat structure	Kết cấu mũ	C01 C02 C03 C04 C05	crown panel or knit tube; brim/visor if selected	Head size system, sweatband, adjustable closure or stretch
+sock	Sock structure	Kết cấu tất	C07 C08 B14	knit sock zones	Heel/toe geometry, gauge, yarn and compression specification where applicable
+powder_skirt	Powder skirt	Đai chắn tuyết	O11 A17 A18	skirt inner band; gripper; snaps or closure	Attach to lining or shell at approved level; fastened circumference and extension
+articulated_knee	Articulated knee	Gối tạo khối	L10 L11 O08 O09 A24	knee panels; darts or pleats	Define joint axis, knee elevation, bend pose and matching curved seams
+cuff_opening	Adjustable sleeve cuff	Cửa tay điều chỉnh	T20 T21 T22 A08 A10	cuff outer/inner; placket or adjuster tabs	Closure, range and cuff width; specify cuff type
+wetsuit_seals	Wetsuit seals	Gioăng đồ lặn	T13 T20 T21 L12 L13	neck seal; wrist/ankle seals	Thickness and compression fit, bonded/stitched edge method; wet performance tests
+chamois	Cycling pad	Đệm quần xe đạp	A04 A05 A13 A14	pad assembly; pad support zone	Chamois supplier exact shape, thickness map, position and attachment
+yoke_pants	Trouser yoke	Cầu mông	L04 A24	back yoke panels	Shape and seamline to seat, mirrored unless asymmetric
+sleeve_placket	Sleeve placket	Nẹp cửa tay	T20 T22 A08 A09 A10	cuff outer/inner; sleeve placket	Longitudinal placket length, cuff overlap, closure and button position
+back_zip	Back or side zipper	Khóa kéo lưng hoặc sườn	T36	zip; seam facing; guard as required	Specify location, closed/open state, zipper stop and length
+asymmetric	Asymmetric garment	Bất đối xứng	T01 T02 T24	individually specified L/R pieces	No blind mirroring; independent POMs plus coordinate-specific detail placement

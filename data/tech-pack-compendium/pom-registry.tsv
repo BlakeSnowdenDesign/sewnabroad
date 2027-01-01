@@ -1,0 +1,170 @@
+id	english	vietnamese	basis	method	condition_or_parameter
+B01	Body stature	Chiều cao cơ thể	body vertical	Standing erect, crown to floor	Avatar posture and footwear
+B02	Body chest/bust girth	Vòng ngực cơ thể	body full girth	Horizontal around defined fullest chest/bust	Landmark, posture, breathing
+B03	Body waist girth	Vòng eo cơ thể	body full girth	Horizontal around defined natural or design waist	Landmark
+B04	Body hip girth	Vòng mông cơ thể	body full girth	Horizontal around fullest seat	Landmark
+B05	Body shoulder breadth	Rộng vai cơ thể	body straight	Between defined shoulder points	Posture
+B06	Body arm length	Chiều dài tay cơ thể	body contour	Shoulder point to wrist along defined arm path	Arm flexion
+B07	Body inseam	Dài trong chân cơ thể	body vertical	Crotch landmark to floor or designated ankle	End landmark
+B08	Body torso loop	Vòng thân dọc cơ thể	body full contour	Shoulder through crotch around torso back to shoulder	Pose and path
+B09	Body neck girth	Vòng cổ cơ thể	body full girth	Around specified neck base	Level
+B10	Body thigh girth	Vòng đùi cơ thể	body full girth	Around specified thigh level	Level
+B11	Body underbust girth	Vòng chân ngực cơ thể	body full girth	Around chest below bust	Posture and breathing
+B12	Body head circumference	Vòng đầu cơ thể	body full girth	Around forehead and widest occiput	Level
+B13	Body wrist girth	Vòng cổ tay cơ thể	body full girth	Around specified wrist landmark	Level
+B14	Body foot length	Dài bàn chân cơ thể	body straight	Heel to longest toe	Weight-bearing condition
+T01	Body length from high shoulder	Dài thân từ điểm vai cao	finished straight	HPS to finished hem along defined line	Front or back; HPS defined
+T02	Centre-back length	Dài giữa thân sau	finished straight	CB neck seam to hem	Exclude collar unless specified
+T03	Chest/bust half-width	Ngang ngực 1/2	finished half	Flat edge to edge at specified chest line	Offset below armhole; relaxed
+T04	Waist half-width	Ngang eo 1/2	finished half	Flat across marked waist line	Reference level
+T05	Hip half-width	Ngang mông 1/2	finished half	Flat across defined hip line	Offset from waist or HPS
+T06	Bottom opening half-width	Ngang gấu 1/2	finished half	Edge to edge across garment hem	Closed; relaxed or extended separately
+T07	Shoulder width	Rộng vai	finished straight	Between shoulder seam endpoints	Front/back and straight/contour
+T08	Across front width	Ngang thân trước	finished straight	Between defined armhole points across front	Vertical offset and armhole points
+T09	Across back width	Ngang thân sau	finished straight	Between defined armhole points across back	Vertical offset
+T10	Neck opening width	Rộng cửa cổ	finished straight	HPS points or neck seam intersection across opening	Specify landmarks
+T11	Front neck drop	Hạ cổ trước	finished vertical	HPS reference line to lowest CF neck seam	Exclude trim or include as specified
+T12	Back neck drop	Hạ cổ sau	finished vertical	HPS reference line to CB neck seam	Exclude trim or include as specified
+T13	Neck opening circumference	Vòng cửa cổ	finished full contour	Trace opening at seam or finished edge	Relaxed; seam/edge declared
+T14	Armhole depth	Hạ nách	finished vertical	Shoulder reference to underarm level	Front/back
+T15	Armhole seam length	Vòng đường may nách	finished full contour	Trace front and back armhole seamline separately then total	Curve; without allowance
+T16	Sleeve length from shoulder	Dài tay từ vai	finished contour	Shoulder seam to cuff along sleeve top	Include cuff or not
+T17	Sleeve length from centre back	Dài tay từ giữa gáy	finished contour	CB neck through shoulder to cuff	Alternative for raglan
+T18	Upper sleeve half-width	Ngang bắp tay 1/2	finished half	Across sleeve at marked point below armhole	Offset, perpendicular to sleeve
+T19	Elbow half-width	Ngang khuỷu tay 1/2	finished half	Across sleeve at specified elbow level	Offset
+T20	Cuff opening half-width relaxed	Ngang cửa tay 1/2 thả lỏng	finished half	Flat across finished cuff opening	Relaxed
+T21	Cuff opening half-width extended	Ngang cửa tay 1/2 kéo giãn	finished half	Across cuff using defined load or extension method	Load and dwell required
+T22	Cuff height	Cao bo tay	finished straight	Across cuff depth seam to finished edge	Perpendicular to edge
+T23	Hem band height	Cao bo gấu	finished straight	Band seam to finished edge	Perpendicular
+T24	Side seam length	Dài sườn thân	finished contour	Underarm junction to hem along side seam	Exclude vent if specified
+T25	Collar height	Cao cổ	finished straight	Neck seam to collar top along designated location	Stand/turnover distinction
+T26	Collar point length	Dài lá cổ	finished straight	Collar fold/stand reference to collar tip	Left/right
+T27	Collar stand height	Cao chân cổ	finished straight	Stand bottom seam to upper seam at defined location	CB or CF
+T28	Collar circumference	Vòng cổ áo	finished full contour	Trace collar seam or closed usable neck opening	Closure and measurement path
+T29	Front placket length	Dài nẹp trước	finished straight	From top datum to bottom end of placket	Finished edge
+T30	Front placket width	Rộng nẹp trước	finished straight	Across finished placket overlap	Closed or opened
+T31	Yoke depth	Sâu cầu vai	finished vertical	Neck datum to yoke seam at specified point	CB/front and side
+T32	Hood height	Cao mũ	finished straight	Neck attachment datum to crown	Laid flat, shape defined
+T33	Hood depth	Sâu mũ	finished straight	Face opening datum to back at specified level	Laid flat
+T34	Hood face opening	Vòng cửa mũ	finished full contour	Trace opening edge from attachment to attachment	Relaxed; drawcord released
+T35	Hood neckline attachment	Dài đường ráp mũ	finished contour	Trace neck attachment seam of hood	Seamline
+T36	Zipper chain length	Dài dây kéo	trim straight	Usable chain between designated stops	Stop-to-stop, tape excluded
+T37	Front overlap width	Rộng phần chồng thân trước	finished straight	Across overlapped closed front panels	Closed and flat
+T38	Lapel width	Rộng ve áo	finished straight	Perpendicular from break line to outer lapel edge	Specified level
+T39	Lapel notch position	Vị trí khuyết ve áo	finished location	From HPS or CB datum to notch coordinates	Datum and axes
+T40	Break point position	Vị trí điểm gập ve	finished location	From HPS/CF reference to break point	Datum and axes
+T41	Vent/slit length	Dài xẻ	finished contour	Vent start to hem along opening	Location; each vent
+T42	Shoulder slope drop	Độ hạ vai	pattern vertical	Vertical offset between neck/shoulder landmarks	Pattern geometry; not body girth
+T43	Sleeve cap height	Cao đầu tay	pattern vertical	From bicep baseline to sleeve cap apex	Pattern seamline
+T44	Sleeve cap seam length	Dài vòng đầu tay	pattern contour	Trace cap seamline between underarm endpoints	Compare against armhole, ease separately
+T45	Chest dart uptake	Lượng chiết ly ngực	pattern straight	Distance between dart legs on originating seam	Seamline; apex placement separate
+T46	Princess seam placement	Vị trí đường chiết dọc	finished location	Record named landmarks and distances along front/back	Specify datum
+T47	Armhole opening half length	Nửa vòng nách	finished contour	Trace specified single side of sleeveless/vest armhole	Front/back explicitly
+T48	Back pleat expansion	Độ mở ly lưng	finished straight	Width released between marked folds	Closed and expanded separately
+L01	Waist half-width relaxed	Ngang eo 1/2 thả lỏng	finished half	Across closed waistband at specified edge	Relaxed
+L02	Waist half-width extended	Ngang eo 1/2 kéo giãn	finished half	Across waistband under defined extension protocol	Load/dwell; no guessed maximum
+L03	Waistband height	Cao cạp	finished straight	Top to lower waistband seam	CF/CB/side
+L04	Hip/seat half-width	Ngang mông 1/2	finished half	Flat across seat at defined offset below waistband	Offset and method
+L05	Front rise	Dài đũng trước	finished contour	CF top edge or seam datum to crotch intersection	Include waistband if declared
+L06	Back rise	Dài đũng sau	finished contour	CB top edge or seam datum to crotch intersection	Same convention as front
+L07	Inseam	Dài đường trong chân	finished contour	Crotch junction to hem along inseam	Each leg where asymmetric
+L08	Outseam	Dài đường ngoài chân	finished contour	Waistband datum to hem along side	Include waistband if declared
+L09	Thigh half-width	Ngang đùi 1/2	finished half	Across leg at defined vertical offset from crotch	Offset, orientation
+L10	Knee level	Vị trí gối	finished location	Crotch or waist datum to knee line	Specify axis
+L11	Knee half-width	Ngang gối 1/2	finished half	Across leg at declared knee level	Relaxed
+L12	Leg opening half-width relaxed	Ngang ống 1/2 thả lỏng	finished half	Across finished leg opening	Relaxed
+L13	Leg opening half-width extended	Ngang ống 1/2 kéo giãn	finished half	Across opening under specified load	Load/dwell
+L14	Front crotch extension	Độ nhô đũng trước	pattern straight	From CF construction baseline to front crotch tip	Seamline
+L15	Back crotch extension	Độ nhô đũng sau	pattern straight	From CB construction baseline to back crotch tip	Seamline
+L16	Fly opening length	Dài cửa quần	finished contour	Top datum to fly base along closure	Usable opening
+L17	Belt loop finished length	Dài đỉa quần	finished straight	Between attachment lines or usable opening	Declare which
+L18	Belt loop width	Rộng đỉa quần	finished straight	Across finished loop	Finished width
+L19	Bottom cuff height	Cao bo ống	finished straight	From cuff seam to leg edge	Relaxed
+L20	Ankle zipper length	Dài khóa kéo cổ chân	trim straight	Usable zipper chain between stops	Stop-to-stop
+L21	Gusset length	Dài miếng đáp đũng	pattern contour	Between named gusset endpoints	Seamline; shape file required
+L22	Gusset width	Rộng miếng đáp đũng	pattern straight	Across gusset at defined station	Seamline
+L23	Shorts liner inseam	Dài trong chân lớp lót	finished contour	Liner crotch junction to liner hem	Separate layer
+L24	Shorts liner leg opening	Ngang cửa ống lớp lót	finished half	Across relaxed liner hem	Extension separate where relevant
+D01	Bodice length	Dài thân trên	finished straight	HPS or shoulder datum to waist seam	Front/back separately
+D02	Skirt length	Dài chân váy	finished contour	Waist seam to hem at declared location	CF/CB/side
+D03	Hem sweep	Chu vi gấu váy	finished full contour	Trace complete hem without stretch	Closed, unfolded if required
+D04	Waist-to-hip depth	Hạ mông	finished vertical	Waist datum to marked hip level	Define landmark
+D05	Dart length	Dài ly chiết	pattern straight	Dart origin midpoint to apex	Pattern seamline origin
+D06	Dart intake	Lượng chiết ly	pattern straight	Distance between dart legs at origin	Unsewn
+D07	Strap length	Dài dây vai	finished contour	Between attachment lines following strap	Adjustable variants min/max separately
+D08	Strap width	Rộng dây vai	finished straight	Across finished strap	Specify location
+D09	Wrap overlap	Rộng độ chồng vạt	finished straight	Between wrap edges at marked level	Closed on declared form
+D10	Waist tie length	Dài dây buộc eo	finished straight	Attachment to tip	Each tie
+D11	Tier depth	Cao tầng váy	finished contour	Between tier seams along specified line	Layer ID
+D12	Pleat depth	Sâu ly xếp	pattern straight	From fold line to underfold	Define fold and direction
+D13	Pleat spacing	Khoảng cách ly	pattern straight	Between repeat fold reference points	Pattern, unfolded
+D14	Train length	Dài đuôi váy	finished contour	CB waist or hem datum to train end	Define reference
+I01	Underband half-width relaxed	Ngang chân ngực 1/2 thả lỏng	finished half	Across closed underband flat	Closure setting, relaxed
+I02	Underband half-width extended	Ngang chân ngực 1/2 kéo giãn	finished half	Across closed underband using specified load	Closure setting, load and time
+I03	Underband height	Cao đai chân ngực	finished straight	Band seam to lower edge	At named point
+I04	Cup height	Cao cúp ngực	finished contour	Along cup surface from lower seam through apex to top edge	Path specified
+I05	Cup width	Rộng cúp ngực	finished contour	Along cup surface at declared level	Do not substitute chord
+I06	Cup depth	Sâu cúp ngực	finished contour	Defined lower-to-upper or lateral path through apex	Axis and method require approval
+I07	Underwire channel length	Dài đường ống gọng	finished contour	Trace channel centerline between ends	Wire style separately
+I08	Centre bridge height	Cao cầu ngực	finished straight	Lower to upper bridge reference at CF	Closure state
+I09	Centre bridge width	Rộng cầu ngực	finished straight	Across bridge at defined station	Between cup edges
+I10	Bra wing height	Cao cánh áo ngực	finished straight	Upper to lower wing edge at named location	Relaxed
+I11	Strap minimum usable length	Dài dây vai nhỏ nhất	finished contour	Attachment to attachment at shortest setting	Adjusted without stretch
+I12	Strap maximum usable length	Dài dây vai lớn nhất	finished contour	Attachment to attachment at longest setting	Adjusted without stretch
+I13	Leg opening circumference	Vòng cửa chân	finished full contour	Trace edge of each leg opening	Relaxed or load stated
+I14	Gusset finished length	Dài đáy thành phẩm	finished contour	From front crotch join to rear join	Finished garment
+I15	Gusset finished width	Rộng đáy thành phẩm	finished straight	Across crotch at designated station	Finished garment
+I16	Torso loop on garment	Vòng thân dọc áo	finished full contour	Shoulder through crotch along garment contour and back	Relaxed or extension specified
+I17	Back coverage height	Cao che phủ thân sau	finished vertical	From crotch or waistband datum to target back edge	Design landmark
+I18	Brief front height	Cao thân trước quần lót	finished contour	Top edge to crotch seam at CF	Relaxed
+I19	Brief back height	Cao thân sau quần lót	finished contour	Top edge to crotch seam at CB	Relaxed
+O01	Across bib width	Ngang yếm	finished straight	Across bib at designated level	Front or back
+O02	Bib height	Cao yếm	finished vertical	Waistline to upper bib edge	CF/CB
+O03	Suspender minimum length	Dài dây đeo nhỏ nhất	finished contour	Anchor to anchor shortest setting	Without stretch
+O04	Suspender maximum length	Dài dây đeo lớn nhất	finished contour	Anchor to anchor longest setting	Without stretch
+O05	Suspender width	Rộng dây đeo	finished straight	Across webbing	Finished
+O06	Boot gaiter height	Cao ống chống tuyết	finished straight	Attachment seam to gaiter opening	Layer specified
+O07	Gaiter opening circumference	Vòng cửa ống chống tuyết	finished full contour	Trace opening at elastic	Relaxed and extended separate
+O08	Reinforcement patch width	Rộng miếng gia cố	finished straight	Across patch at labeled station	Location, geometry
+O09	Reinforcement patch length	Dài miếng gia cố	finished straight	Between patch endpoints	Location, geometry
+O10	Pit vent usable length	Dài cửa thông gió nách	finished contour	Trace vent opening between endpoints	Closed/opened state
+O11	Powder skirt circumference	Vòng đai chắn tuyết	finished full contour	Trace tension-free fastened skirt edge	Closure and stretch
+O12	Storm flap width	Rộng nẹp chắn gió	finished straight	Covered closure edge to flap outer edge	Closed
+O13	Bootie foot length	Dài tất liền ủng	finished straight	Internal heel datum to toe	Size and intended fit
+O14	Bootie ankle circumference	Vòng cổ tất liền ủng	finished full contour	Trace ankle section at marked level	Relaxed
+O15	Quilt channel spacing	Khoảng cách đường chần	finished straight	Across successive channel centerlines	Specify location and direction
+O16	Baffle height	Cao vách ngăn lớp bông	pattern straight	Between upper and lower joining edges	Uncompressed design
+O17	Insulation loft	Độ phồng lớp cách nhiệt	material thickness	Thickness at defined pressure, conditioning and time	Test protocol; not inferred
+O18	Layered system ease	Độ cử động khi mặc nhiều lớp	derived	Compare finished garment circumference to specified layered avatar/body	Matched landmarks; negative or positive
+A01	Pocket opening length	Dài miệng túi	finished contour	Usable opening between stops/ends	Each pocket ID
+A02	Pocket bag depth	Sâu túi	finished straight	Opening datum to bag deepest point	Pocket ID
+A03	Pocket width	Rộng túi	finished straight	Across pocket at specified level	Pocket ID
+A04	Pocket placement X	Vị trí ngang túi	finished location	Horizontal signed offset from CF/CB or other documented datum	Side and datum
+A05	Pocket placement Y	Vị trí dọc túi	finished location	Vertical offset from HPS/waist or documented datum	Side and datum
+A06	Pocket flap height	Cao nắp túi	finished straight	Hinge seam to flap edge	Pocket ID
+A07	Pocket gusset depth	Sâu hộp túi	pattern straight	Between gusset seamlines	Seamline and end profile
+A08	Button spacing	Khoảng cách nút	trim location	Centre to centre along closure	Count and first button datum
+A09	Button diameter	Đường kính nút	trim straight	Across outer diameter	Shape and specification
+A10	Buttonhole usable length	Dài khuyết nút	finished straight	Between usable buttonhole endpoints	Orientation
+A11	Artwork placement X	Vị trí ngang hình trang trí	finished location	Offset from documented garment datum	Artwork anchor and side
+A12	Artwork placement Y	Vị trí dọc hình trang trí	finished location	Offset from documented garment datum	Artwork anchor and side
+A13	Artwork width	Rộng hình trang trí	artwork straight	Bounding box width at production scale	Artwork ID
+A14	Artwork height	Cao hình trang trí	artwork straight	Bounding box height at production scale	Artwork ID
+A15	Label placement	Vị trí nhãn	finished location	Offsets and orientation for label anchor	Label ID and datum
+A16	Drawcord usable length	Dài dây rút	trim contour	Length between specified endpoints	Tips included/excluded
+A17	Elastic cut length	Dài cắt dây thun	trim straight	Cut piece before joining and stretching	Preconditioning, join allowance
+A18	Elastic width	Rộng dây thun	trim straight	Across tape	Relaxed
+A19	Seam allowance width	Rộng đường chừa may	pattern straight	Perpendicular offset from sew line to cut edge	By edge segment; graded if necessary
+A20	Topstitch offset	Khoảng cách đường diễu	finished straight	Perpendicular from reference edge/seam to stitch path	By operation
+A21	Seam tape width	Rộng băng ép đường may	trim straight	Across applied seam sealing tape	Tape ID and spec
+A22	Notch placement	Vị trí dấu bấm	pattern location	Along named seam edge from start to notch	Edge ID and arc distance
+A23	Hem turnback depth	Sâu gập gấu	pattern straight	Cut edge to hem fold line	Fold and allowance per edge
+A24	Pleat/tuck position	Vị trí ly xếp	pattern location	From piece origin to fold/placement line	Pattern datum
+C01	Head opening circumference	Vòng cửa đầu	finished full contour	Trace internal headband opening	Relaxed, closure setting
+C02	Crown height	Cao chóp mũ	finished straight	Base opening to crown highest point	Front or side
+C03	Brim length	Dài vành mũ	finished straight	From crown seam to brim outer edge	Centreline
+C04	Brim width	Rộng vành mũ	finished straight	Between brim ends or defined section	Specify points
+C05	Beanie cuff height	Cao gập mũ len	finished straight	Finished fold to cuff edge	Folded/unfolded
+C06	Snap placket length	Dài nẹp nút bấm	finished contour	From opening start to end	Closed
+C07	Ankle to sock cuff height	Cao cổ tất	finished straight	Defined heel datum to cuff	Sock orientation
+C08	Sock foot length	Dài bàn tất	finished straight	Heel to toe	Relaxed

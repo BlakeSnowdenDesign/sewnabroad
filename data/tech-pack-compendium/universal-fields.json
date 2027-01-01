@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "measurement_policy": {
+    "canonical_geometry_unit": "mm",
+    "web_scene_unit": "m",
+    "source_units": ["mm", "cm", "in"],
+    "inch_to_mm_exact": 25.4,
+    "missing_value": null,
+    "statuses": ["missing", "not_applicable", "reference_only", "proposed", "approved", "measured", "rejected"],
+    "rules": [
+      "Never fill missing dimensions with example data. Preserve source units and convert only explicitly.",
+      "Each selected POM is a candidate until confirmed applicable; declare base size, size system, exact datum, path, half/full basis, measurement condition, finished vs pattern vs body, grade by size and asymmetric side.",
+      "Targets, plus/minus tolerances, grade deltas, physical sample measurements and simulation measurements are different fields.",
+      "For an approximately flat symmetric opening, 2 x half-width represents circumference only if the documented measurement method supports the conversion; it is not a universal conversion for shaped or asymmetric pieces.",
+      "Never scale all dimensions uniformly for grading. Source size chart, grade rules per point, body/avatar per size, fit and non-linear grade breaks.",
+      "For repeated components such as pocket, seam, label, colorway and artwork, use separate item IDs and occurrence-level values.",
+      "Store zero as a real measured value only where explicitly provided; null does not mean zero."
+    ],
+    "record_fields": {
+      "pom_id": "registry ID",
+      "instance_id": "unique per component, side, or condition",
+      "component_id": "piece/assembly/trim identifier",
+      "layer": "shell, lining, insulation, etc.",
+      "side": "left, right, center, front, back, both as applicable",
+      "size": "exact named size",
+      "unit": "mm/cm/in etc.",
+      "value": null,
+      "tol_plus": null,
+      "tol_minus": null,
+      "grade_delta_from_previous_size": null,
+      "measurement_basis": "body, finished half-width, finished full contour, pattern, trim, artwork, derived",
+      "landmark_and_path": null,
+      "offset": null,
+      "condition": null,
+      "measurement_force_and_dwell": null,
+      "sample_measured": null,
+      "simulation_measured": null,
+      "status": "missing",
+      "source_id_and_page_or_file": null,
+      "approved_by": null
+    }
+  },
+  "sections": [
+    {"id":"identity","en":"Style and revision control","vi":"Thông tin mẫu và phiên bản","fields":["brand","style_id","style_name_en","style_name_vi","garment_profile_id","season","collection","market","supplier","revision","release_status","date","author","approver","source_asset_rights","change_log","language_review"]},
+    {"id":"brief","en":"Design intent and use case","vi":"Ý đồ thiết kế và mục đích sử dụng","fields":["garment_family","gender_or_fit_block","age_group","target_market","activity","silhouette","fit_intent","layering_intent","size_range","base_size","fit_model_or_avatar_id","reference_assets","feature_choices","excluded_features","wearing_conditions","performance_targets_not_claims"]},
+    {"id":"body","en":"Body and sizing","vi":"Cơ thể và hệ kích cỡ","fields":["body_chart_source","measurement_definition_standard","avatar_pose","avatar_body_measurements","avatar_size_per_grade","body_landmarks","ease_per_pom","static_fit","mobility_pose_set","size_label_system","cup_band_system_if_applicable","tall_petite_plus_variants","grade_breaks"]},
+    {"id":"measurements","en":"Finished measurement schedule","vi":"Bảng thông số thành phẩm","fields":["pom_id","component_instance","base_size_target","all_size_targets","unit","basis","datum","path","offset","side","layer","relaxed_or_extended","measurement_force","conditioning","tolerance_plus","tolerance_minus","grade_delta","physical_sample_result","simulation_result","approval","source"]},
+    {"id":"patterns","en":"Pattern pieces and cut plan","vi":"Chi tiết rập và sơ đồ cắt","fields":["pattern_source_format","piece_id","piece_name_en_vi","layer","material_id","size","cut_quantity","mirror_or_fold","grainline_angle","piece_outline_curves","seamline_curves","cutline_curves","internal_lines","edge_ids_and_directions","notches","drill_marks","darts","pleats","fold_lines","seam_allowance_by_edge","shrinkage_compensation","print_repeat_and_match","cut_direction","lay_plan","pattern_revision","dimension_checks"]},
+    {"id":"materials","en":"Bill of materials and fabric physics","vi":"Bảng nguyên phụ liệu và đặc tính vải","fields":["material_id","supplier","article_sku","color_standard","fiber_composition","knit_or_weave","yarn_count","gauge","gsm","thickness","usable_width","finish","laminate_layers","coating","face_back","directionality","stretch_warp_weft_bias","stretch_force","test_protocol","recovery","shrinkage","bending","shear","friction","density","damping","compression","solver_specific_units","measured_vs_preset","texture_scale","pbr_maps","repeat","supplier_fabric_file","consumption_estimate","waste_basis"]},
+    {"id":"components","en":"Hardware and trims","vi":"Phụ kiện và chi tiết cứng","fields":["trim_id","material","supplier_sku","component_type","dimension","size_code","quantity","finish","color","location_datum","orientation","attachment","operating_range","zipper_type_and_stops","button_hole","cord_channel","elastic_cut_length_and_ratio","buckle_anchor","hardware_3d_asset","strength_test_if_required"]},
+    {"id":"assembly","en":"Seams and assembly","vi":"Đường may và trình tự ráp","fields":["assembly_id","seam_id","piece_a_edge_id","piece_b_edge_id","edge_direction","join_start_end","notch_alignment","seam_allowance_each_side","ease_or_gather_ratio","seam_type","stitch_spec_if_supplied","stitch_density_units","thread_id","needle_spec_if_supplied","topstitch_offset","reinforcement","tape_id_width_path","bonding_method_if_supplied","fold_order","assembly_dependency","access_before_closing","construction_callout","inspection_criterion"]},
+    {"id":"finish","en":"Surface and garment finishing","vi":"Hoàn thiện bề mặt và thành phẩm","fields":["colorway_id","color_reference","artwork_asset_and_rights","artwork_process","scale_dimensions","placement_datum","registration","repeat_matching","embroidery_supplier_spec","wash_process","pressing","hem_method","labels","care_instructions","fiber_content_label","country_of_origin","packaging","folding","carton_details"]},
+    {"id":"performance","en":"Performance requirements and QC","vi":"Yêu cầu tính năng và kiểm soát chất lượng","fields":["test_id","test_method_and_version","target_and_units","sample_condition","test_lab","measured_result","pass_fail","report_reference","wash_shrinkage","colorfastness","pilling","abrasion","seam_strength","dimensional_stability","stretch_recovery","water_resistance_if_applicable","breathability_if_applicable","leak_test_if_applicable","thermal_test_if_applicable","trim_safety_if_applicable","market_specific_requirements","no_certification_without_evidence"]},
+    {"id":"fit","en":"Sample fitting and approval","vi":"Thử mẫu và phê duyệt","fields":["sample_round","size","date","measurement_report","fit_photos","front_side_back","pose","balance","draglines","seam_puckering","range_of_motion","ease_assessment","tolerance_result","correction","pattern_revision_after_fit","approval","physical_validation_status"]},
+    {"id":"simulation","en":"3D cloth and geometry","vi":"Mô phỏng vải và hình học 3D","fields":["software_and_version","native_file_if_available","pattern_source_hash","avatar_geometry","size","material_solver_inputs","particle_distance_or_mesh_resolution","collision_thickness","gravity_and_units","drape_pose","seam_constraints","solver_status","interpenetration_check","fit_pressure_map_only_if_supported","strain_map_only_if_supported","geometry_validation","render_model_status"]},
+    {"id":"visualization","en":"Technical 3D and atelier presentation","vi":"Trình bày kỹ thuật 3D và xưởng may","fields":["scene_units_and_axis","component_mesh_ids","component_transform","piece_to_mesh_map","seam_edge_map","material_map","uv_scale","pbr_textures","layer_hierarchy","assembled_pose","exploded_transforms","assembly_animation_order","callout_anchor","measurement_path_geometry","en_vi_dictionary","interaction_states","camera_views","orthographic_flats","section_cut","render_settings","glb_and_manifest","poster_frames","web_performance_budget","accessibility","caption_language_toggle"]},
+    {"id":"deliverables","en":"Release package","vi":"Bộ hồ sơ bàn giao","fields":["approved_tech_pack_pdf","measurement_table_csv","bom_csv","pattern_files_if_authorized","native_cad_file_if_created","glb_or_gltf","model_manifest_json","texture_assets","fit_report","test_reports","review_open_issues","revision_history","english_and_vietnamese_documents"]}
+  ],
+  "feature_axes": {
+    "fit":["slim","regular","relaxed","oversized","compression","tailored"],
+    "sleeve":["none","set-in","raglan","drop shoulder","dolman","two-piece"],
+    "neck":["crew","V","scoop","mock","stand","shirt collar","polo","hood","lapel"],
+    "closure":["none","button","snap","zip","hook-and-eye","tie","hook-and-loop","buckle","concealed"],
+    "pocket":["none","patch","welt","slash","flap","zip","kangaroo","bellows/cargo","internal"],
+    "hem":["turnback","binding","rib","elastic","facing","drawcord","split","asymmetric"],
+    "fabric_structure":["woven","knit","nonwoven","laminate","leather","engineered seamless knit"],
+    "layering":["single shell","separate shell and lining","interlining","laminate","shell-insulation-lining","reinforced zone"],
+    "surface":["solid","stripe","plaid","print","embroidery","wash","bonded appliqué","engineered knit"],
+    "pattern_method":["cut-and-sew","fully fashioned","seamless knit","molded","bonded","hybrid"],
+    "grade":["alpha","numeric","regional","cup/band","age/height","custom"],
+    "presentation":["production CAD","technical 3D concept","photoreal render","interactive exploded view","video derived from 3D"]
+  }
+}
