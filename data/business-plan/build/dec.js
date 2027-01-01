@@ -12,7 +12,7 @@ const T=(k,s,x,y,t)=>{const f=F[k];let q='',w=0,p='';for(const c of sp(t)){const
 return[`BT/${k} ${s} Tf 1 0 0 -1 ${r2(x)} ${r2(y)} Tm[<${q}>]TJ ET\n`,w*s/1e3]};
 const rr=(x,y,w,h,r)=>{const c=r*.4477,X=x+w,Y=y+h;return`${x+r} ${y} m ${X-r} ${y} l ${X-c} ${y} ${X} ${y+c} ${X} ${y+r} c ${X} ${Y-r} l ${X} ${Y-c} ${X-c} ${Y} ${X-r} ${Y} c ${x+r} ${Y} l ${x+c} ${Y} ${x} ${Y-c} ${x} ${Y-r} c ${x} ${y+r} l ${x} ${y+c} ${x+c} ${y} ${x+r} ${y} c h\n`};
 const S={A:['a',32],B:['a',22],C:['a',18],e:['e',16],t:['e',15.04],g:['g',16]},C={'':'.1216 .1176 .1137','^':'.0902 .3412 .6745','.':'.095 .095 .095','!':'.381 .381 .381'},ns=s=>s.split(' ').map(Number);
-const D=()=>{let s='q .5 0 0 .5 12 0 cm 2.2 w .765 .761 .718 RG 201.5 290 m 201.5 162.5 l 822 162.5 l S 361 360.5 m 822 360.5 l S 201.5 432 m 201.5 558.5 l 822 558.5 l S 884 219 m 884 294 l S .765 .761 .718 rg ';
+const D=oy=>{let s='q .5 0 0 .5 12 '+oy+' cm 2.2 w .765 .761 .718 RG 201.5 290 m 201.5 162.5 l 822 162.5 l S 361 360.5 m 822 360.5 l S 201.5 432 m 201.5 558.5 l 822 558.5 l S 884 219 m 884 294 l S .765 .761 .718 rg ';
 for(const y of[162.5,360.5,558.5])s+=`819 ${y-6.5} m 832 ${y} l 819 ${y+6.5} l f `;s+='877.5 292 m 884 305 l 890.5 292 l f\n';
 for(const[x,y,w,h]of[[42.5,290.3,318,141.4],[831,106.2,470.5,113],[831,502.3,470.5,113]])s+=rr(x,y,w,h,14)+'S\n';s+='.898 .937 .98 rg .165 .471 .839 RG 3.4 w '+rr(831.2,304.2,470.5,113,14)+'B\n';
 const a='.098 .098 .098',b='.318 .318 .318';for(const[k,z,x,y,c,t]of DT)s+=c?b+' rg ':a+' rg ',s+=T(k,z,x,y,t)[0];return s+'Q\n'};
@@ -22,7 +22,7 @@ const run=(st,x,y,s)=>{let c=st[1]||'';if('^!.*'.includes(s[0])&&s[0]!=='.'){c=s
 if(!pi)d+='.952 .952 .952 rg '+rr(13,47,120,22,11)+'f '+rr(145,47,70,22,11)+'f\n';
 for(const l of pg.split('\n')){const c=l[0],v=l.slice(1);
 if(c==='K'){d+='.5216 .5216 .5216 RG 1 w\n';for(const y of ns(v))d+=rr(17.5,y,15,15,3.5)+'S\n'}
-else if(c==='D')d+=D();
+else if(c==='D')d+=D(+v);
 else if(c==='U'){d+=C['^']+' rg\n';for(const e of v.split(';')){const[x,y,w]=ns(e);d+=`${x} ${y} ${w} 1 re f\n`}}
 else if(c==='*'){d+=C['']+' rg\n';for(const y of ns(v))d+=rr(25,y-7,5,5,2.5)+'f\n'}
 else if(c==='T'){const[a,b,e]=v.split(';'),[y0,y1]=ns(a),xs=ns(b),ys=e?ns(e):[],R=[y0,...ys];tb={R,X:[23,...xs]};ri=0;const V=xs.map(x=>Math.round(x-10.95));

@@ -532,16 +532,6 @@ Against companies that do both, Sewn Abroad sits in the middle. These totals are
 
 - **Neutrality.** Cosmo Sourcing says it takes no commission, and so does Sourcing in Vietnam’s tour page. Sewn Abroad’s 5% factory fee is harder to defend beside that.
 
-### The money test
-
-- **Break-even is low.** At \$6,950 per full project, three projects cover the \$20,500 of yearly costs. Without the factory fee it takes four.
-
-- **Two salaries are far off.** Paying each partner \$60,000 takes about 21 full projects a year. The strong case has 18, plus 16 tech packs.
-
-- **Order size decides demand.** Cosmo Sourcing says outdoor factories in Vietnam [typically want 500 to 1,000 pieces](https://www.cosmosourcing.com/blog/how-to-find-hunting-clothes-manufacturers-in-vietnam) per style and color. Many new brands cannot order that much.
-
-- **Most new firms face long odds.** About [49% of new US employer businesses](https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf) last five years.
-
 ### What would make this not work
 
 - Wiser will not take first orders of 300 to 500 pieces, and no second factory will either.
