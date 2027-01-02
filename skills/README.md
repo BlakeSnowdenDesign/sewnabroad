@@ -8,7 +8,7 @@ Copied here because they are Blake's own uploaded skills and relate to this work
 
 Created for this project:
 
-- `sewn-abroad-stitch-animation`: luxury muslin/sepia art direction, stitch construction references, asset registry and web animation treatment
+- `sewn-abroad-stitch-animation`: atelier colors and type, the animated stitch line from the live plan page with ready-to-use code, stitch construction references and asset registry
 
 Not copied, because they are built into Claude or come with plugins:
 

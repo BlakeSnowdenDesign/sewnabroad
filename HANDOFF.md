@@ -19,7 +19,7 @@ Sewn Abroad (working name, not final) takes American brands from a sketch to a f
 | Competitor tech pack pricing | Delivered, awaiting Blake's review | `data/competitor-research/` |
 | Plan page for Kryss | Live with the new atelier design since January 1, 2027. Same file as `data/business-plan/sewn-abroad-plan.html` | https://www.snowden-design.com/sewn-abroad-plan |
 | Email to Kryss | Drafted in Apple Mail. Not known whether Blake sent it | `conversations/07-draft-email-to-kryss.md` |
-| Launch website | Draft brief. Typeface approved, visual direction on hold | `SITE-BRIEF.md` |
+| Launch website | Draft brief. Its "on hold" color notes predate the atelier colors in the design skill | `SITE-BRIEF.md`, `skills/sewn-abroad-stitch-animation/SKILL.md` |
 | Atelier film | Prototype videos made by a session on Blake's Mac | `assets/website-animation/atelier-film/` |
 | Tech pack compendium | Added by the session on Blake's Mac | `data/tech-pack-compendium/CLAUDE-HANDOFF.md` |
 | Interactive 3D tech pack | Not built in this project. See below | `prompts/SEWNABROAD-MASTER-APPAREL-TECH-PACK.md`, `prompts/SEWNABROAD-PARAMETRIC-3D-TECH-PACK.md` |
