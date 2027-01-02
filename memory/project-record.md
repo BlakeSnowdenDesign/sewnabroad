@@ -8,3 +8,4 @@ description: Where the saved copy of chats, memory, skills and data lives, and G
 - GitHub branch: claude/project-thread-nthk3c. Other sessions push there too: fetch and merge first, never force-push.
 - Left out of the public copy by Claude: Kryss's personal email address and one note about another page on Blake's Wix site. Kryss's submitted notes live only in Wix.
 - The Mac folder is a git clone in use by another session (branch launch-site, uncommitted work). Don't write or run git changes there without checking.
+- The atelier design of the plan page (live 2027-01-01) loads pictures and film from this repository, assets/website-animation/atelier-film/ at commit 8bb82be, via jsDelivr. Making the repository private or rewriting its history can break the live page.
