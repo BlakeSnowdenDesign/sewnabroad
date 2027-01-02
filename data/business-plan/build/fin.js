@@ -1,0 +1,3 @@
+const fs=require('fs');const B='https://cdn.jsdelivr.net/gh/blakesnowdendesign/sewnabroad@8bb82be7bc3988e27d5dbbdc124f5d4b1dbe6d2c/assets/website-animation/atelier-film/';
+let s=fs.readFileSync('page.html','utf8');for(const[k,v]of Object.entries({'garment.jpg':'source/atelier-finished-garment.jpg','sketch.jpg':'source/sketch.jpg','pattern.jpg':'source/pattern.jpg','stitch.jpg':'source/stitch.jpg','film.mp4':'SEWNABROAD-Atelier-Film-v2.mp4'})){console.log(k,s.split('@M@'+k).length-1);s=s.replaceAll('@M@'+k,B+v)}
+if(s.includes('@M@'))throw 1;fs.writeFileSync('page.html',s);console.log(s.length,require('crypto').createHash('sha256').update(s).digest('hex').slice(0,12))

@@ -6,6 +6,6 @@ const[len,ch,b]=JSON.parse(fs.readFileSync('fonts.json','utf8'));const fc=JSON.s
 const view=fs.readFileSync('view.js','utf8').trim();
 globalThis.S={live,src,dec,fc,b,view};
 const as=fs.readFileSync('asm.js','utf8').trim();eval(as+';globalThis.A=asm');
-const o=A(live,src,dec,fc,b,view);fs.writeFileSync('page.html',o);
+const o=A(live,src,dec,fc,b,view);fs.writeFileSync('page.html',o.replaceAll('@M@',process.argv[2]||'m/'));
 for(const k of['live','src','dec','fc','b','view'])console.log(k,h(S[k]));console.log('asm',h(as),'out',h(o));
 fs.writeFileSync('b.txt',b.match(/.{1,3000}/g).map(x=>h(x)+'\n'+x).join('\n'));

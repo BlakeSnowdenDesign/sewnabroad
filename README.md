@@ -14,6 +14,7 @@ Snapshot taken January 1, 2027, late afternoon Denver time.
 | `SITE-BRIEF.md` | Draft brief for the launch website |
 | `font-contact-sheet.html`, `.pdf` | Typeface comparison; Plus Jakarta Sans was chosen |
 | `data/competitor-research/` | Competitor tech pack services and pricing (Word, PDF, Markdown) |
+| `data/tech-pack-compendium/` | Garment, measurement and module reference for the parametric 3D tech pack |
 | `data/factory-research/` | Vietnam factory report (Word, PDF, Markdown) |
 | `data/business-plan/` | Written plan (Word, PDF, Markdown) and the web presentation page (HTML) |
 

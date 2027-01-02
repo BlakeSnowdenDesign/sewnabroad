@@ -17,11 +17,12 @@ Sewn Abroad (working name, not final) takes American brands from a sketch to a f
 | Vietnam factory research | Delivered, awaiting Blake's review. Desk research only | `data/factory-research/` |
 | Business plan | Finished with the competitor pricing added, 20-page PDF. "The money test" section was removed at his request | `data/business-plan/` |
 | Competitor tech pack pricing | Delivered, awaiting Blake's review | `data/competitor-research/` |
-| Plan page for Kryss | Live. Should match `data/business-plan/sewn-abroad-plan.html` | https://www.snowden-design.com/sewn-abroad-plan |
+| Plan page for Kryss | Live, with a new atelier design being published January 1, 2027. Should match `data/business-plan/sewn-abroad-plan.html` | https://www.snowden-design.com/sewn-abroad-plan |
 | Email to Kryss | Drafted in Apple Mail. Not known whether Blake sent it | `conversations/07-draft-email-to-kryss.md` |
 | Launch website | Draft brief. Typeface approved, visual direction on hold | `SITE-BRIEF.md` |
 | Atelier film | Prototype videos made by a session on Blake's Mac | `assets/website-animation/atelier-film/` |
-| Interactive 3D tech pack | Not built. See below | `prompts/SEWNABROAD-MASTER-APPAREL-TECH-PACK.md` |
+| Tech pack compendium | Added by the session on Blake's Mac | `data/tech-pack-compendium/CLAUDE-HANDOFF.md` |
+| Interactive 3D tech pack | Not built in this project. See below | `prompts/SEWNABROAD-MASTER-APPAREL-TECH-PACK.md`, `prompts/SEWNABROAD-PARAMETRIC-3D-TECH-PACK.md` |
 
 ## The 3D tech pack
 
@@ -67,6 +68,7 @@ The page is one full-screen HTML embed on Blake's Wix site.
 
 **Take care with these:**
 
+- The page loads its pictures and film from `assets/website-animation/atelier-film/` in this repository, at commit `8bb82be`. Making the repository private or rewriting its history can break the live page.
 - A Wix publish pushes the whole site. Someone else may have unfinished edits, so compare drafts with the live pages first.
 - Blake pre-approved publishing for specific updates only. Ask before publishing anything else.
 - The embed `#html37` sends notes to the `PlanNotes` collection. The code is in `data/business-plan/build/wix-page-code.js`.
