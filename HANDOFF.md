@@ -22,13 +22,13 @@ Sewn Abroad (working name, not final) takes American brands from a sketch to a f
 | Launch website | Draft brief. Its "on hold" color notes predate the atelier colors in the design skill | `SITE-BRIEF.md`, `skills/sewn-abroad-stitch-animation/SKILL.md` |
 | Atelier film | Prototype videos made by a session on Blake's Mac | `assets/website-animation/atelier-film/` |
 | Tech pack compendium | Added by the session on Blake's Mac | `data/tech-pack-compendium/CLAUDE-HANDOFF.md` |
-| Interactive 3D tech pack | Not built in this project. See below | `prompts/SEWNABROAD-MASTER-APPAREL-TECH-PACK.md`, `prompts/SEWNABROAD-PARAMETRIC-3D-TECH-PACK.md` |
+| Interactive 3D tech pack | A tailored blazer prototype was pushed by another session. See below | `data/3d-tech-pack-blazer/README.md`, both briefs in `prompts/` |
 
 ## The 3D tech pack
 
 Blake's goal: "build a digital, three-dimensional tech pack with all options as selectable."
 
-He then paused it in this project: "Pause for now. I don't want you to be overwriting another thread." Nothing was built here. A Claude Code session on his Mac, "Wix site development planning", has the same brief. **Ask Blake which session owns it before building.**
+He then paused it in this project: "Pause for now. I don't want you to be overwriting another thread." Nothing was built in this project. Another session has since pushed an interactive blazer prototype to `data/3d-tech-pack-blazer/`. A Claude Code session on his Mac, "Wix site development planning", has the same brief. **Ask Blake which session owns it before building.**
 
 The sample garment in the brief is a sandstone technical shell with a hood, raglan sleeves, chest zip and welt pockets.
 
