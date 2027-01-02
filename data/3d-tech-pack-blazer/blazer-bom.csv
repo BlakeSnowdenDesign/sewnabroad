@@ -1,0 +1,10 @@
+﻿id,en,vi,material,spec,spec_vi,unit,quantity,status,notes
+MAT-SHELL,Wool-blend twill shell,Vải ngoài twill len pha,wool,55% wool / 45% polyester; 260 gsm; TBD supplier,55% len / 45% polyester; 260 gsm; chưa chọn NCC,m,,proposed,Proposed composition and weight; no swatch
+MAT-LINING,Cupro-like lining,Vải lót kiểu cupro,lining,100% cupro proposal; 75 gsm; TBD,Đề xuất 100% cupro; 75 gsm; chưa chốt,m,,proposed,Proposed only; actual fabric required
+MAT-CANVAS,Chest canvas / undercollar,Dựng ngực / cổ dưới,canvas,Woven hair canvas concept; 120 gsm target,Dựng dệt đề xuất; mục tiêu 120 gsm,m,,proposed,Construction and supplier unapproved
+MAT-PAD,Shoulder pad,Đệm vai,felt,8 mm nominal design target; pair,Mục tiêu dày 8 mm; một cặp,pair,1,proposed,Thickness not modeled/verified
+MAT-POCK,Pocketing,Vải bao túi,pocket,Cotton-blend woven 105 gsm concept,Vải dệt cotton pha 105 gsm đề xuất,m,,proposed,Consumption pending CAD marker
+TRIM-FRONT,Front buttons,Nút thân trước,button,21 mm horn-look; dark brown,21 mm kiểu sừng; nâu đậm,each,2,proposed,Unspecified SKU
+TRIM-CUFF,Sleeve buttons,Nút tay,button,14 mm horn-look; dark brown,14 mm kiểu sừng; nâu đậm,each,8,proposed,Unspecified SKU
+TRIM-THREAD,Thread,Chỉ may,thread,Tonal thread; type/count TBD,Chỉ đồng màu; loại/cỡ chưa chốt,m,,proposed,Actual thread/seam test required
+TRIM-LABEL,Interior brand label,Nhãn trong,label,70 × 26 mm placeholder; artwork TBD,70 × 26 mm mẫu; thiết kế chưa chốt,each,1,proposed,No brand artwork or care label approved

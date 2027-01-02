@@ -1,0 +1,3242 @@
+{
+  "meta": {
+    "style": "SA-BLZ-CONCEPT-001",
+    "revision": "V0.1",
+    "status": "CONCEPT_ONLY",
+    "status_vi": "CHỈ Ý TƯỞNG",
+    "base_size": "M",
+    "size_range": [
+      "S",
+      "M",
+      "L"
+    ],
+    "units": "m (geometry); cm (provisional measurement schedule)",
+    "assumptions": [
+      "Original single-breasted 2-button notch-lapel blazer; classic tailored fit; full lining; twin vent design intent.",
+      "S/M/L values are hypothetical design targets; the mesh is visual, not generated from those grades.",
+      "No approved body chart, fabrics, pattern coordinates, grading or fit data; no cloth simulation.",
+      "Vent lines and buttonholes are visual markers only, not opened/cut features.",
+      "Materials and quantities are provisional; actual consumption requires pattern marker.",
+      "Vietnamese terminology requires factory review."
+    ]
+  },
+  "materials": {
+    "wool": {
+      "en": "Worsted wool blend shell",
+      "vi": "Vải ngoài len pha",
+      "color": [
+        0.455,
+        0.345,
+        0.255
+      ],
+      "rough": 0.92,
+      "texture": true,
+      "role": "Shell",
+      "role_vi": "Vải ngoài"
+    },
+    "lapel": {
+      "en": "Matching wool — lapel / collar",
+      "vi": "Len đồng bộ — ve và cổ áo",
+      "color": [
+        0.48,
+        0.365,
+        0.265
+      ],
+      "rough": 0.92,
+      "texture": true,
+      "role": "Shell",
+      "role_vi": "Vải ngoài"
+    },
+    "edge": {
+      "en": "Matching wool — edge / welt",
+      "vi": "Len đồng bộ — mép và viền túi",
+      "color": [
+        0.349,
+        0.255,
+        0.183
+      ],
+      "rough": 0.9,
+      "texture": true,
+      "role": "Shell",
+      "role_vi": "Vải ngoài"
+    },
+    "lining": {
+      "en": "Cupro-like twill lining concept",
+      "vi": "Lót twill kiểu cupro (đề xuất)",
+      "color": [
+        0.206,
+        0.187,
+        0.169
+      ],
+      "rough": 0.72,
+      "texture": false,
+      "role": "Lining",
+      "role_vi": "Lớp lót"
+    },
+    "canvas": {
+      "en": "Woven chest canvas concept",
+      "vi": "Vải dựng ngực dệt (đề xuất)",
+      "color": [
+        0.73,
+        0.63,
+        0.43
+      ],
+      "rough": 1,
+      "texture": true,
+      "role": "Interfacing",
+      "role_vi": "Dựng áo"
+    },
+    "felt": {
+      "en": "Shoulder pad / sleeve-head wadding",
+      "vi": "Đệm vai / bông đầu tay",
+      "color": [
+        0.64,
+        0.55,
+        0.43
+      ],
+      "rough": 1,
+      "texture": true,
+      "role": "Interfacing",
+      "role_vi": "Dựng áo"
+    },
+    "pocket": {
+      "en": "Lightweight pocketing concept",
+      "vi": "Vải lót túi nhẹ (đề xuất)",
+      "color": [
+        0.5,
+        0.43,
+        0.34
+      ],
+      "rough": 0.95,
+      "texture": true,
+      "role": "Pocketing",
+      "role_vi": "Lót túi"
+    },
+    "button": {
+      "en": "Dark horn-look button",
+      "vi": "Nút màu sừng tối",
+      "color": [
+        0.106,
+        0.077,
+        0.049
+      ],
+      "rough": 0.47,
+      "texture": false,
+      "role": "Trim",
+      "role_vi": "Phụ liệu"
+    },
+    "thread": {
+      "en": "Tonal seam / thread marker",
+      "vi": "Đường may / chỉ đồng màu",
+      "color": [
+        0.23,
+        0.16,
+        0.11
+      ],
+      "rough": 0.95,
+      "texture": false,
+      "role": "Seam",
+      "role_vi": "Đường may"
+    },
+    "label": {
+      "en": "Woven brand label concept",
+      "vi": "Nhãn dệt (đề xuất)",
+      "color": [
+        0.78,
+        0.72,
+        0.59
+      ],
+      "rough": 0.9,
+      "texture": true,
+      "role": "Trim",
+      "role_vi": "Phụ liệu"
+    }
+  },
+  "groups": [
+    {
+      "id": "front",
+      "en": "Front shell",
+      "vi": "Thân trước",
+      "desc": "Shaped front panels, chest and waist suppression.",
+      "desc_vi": "Thân trước tạo dáng ngực và eo.",
+      "poms": [
+        "T01",
+        "T03",
+        "T04",
+        "T06"
+      ],
+      "pieces": [
+        "front_L",
+        "front_R"
+      ]
+    },
+    {
+      "id": "back",
+      "en": "Back shell",
+      "vi": "Thân sau",
+      "desc": "Center-back seam, tailored back and twin vent treatment.",
+      "desc_vi": "Đường giữa lưng, thân sau và xử lý hai đường xẻ.",
+      "poms": [
+        "T02",
+        "T41"
+      ],
+      "pieces": [
+        "back_L",
+        "back_R"
+      ]
+    },
+    {
+      "id": "side",
+      "en": "Side body",
+      "vi": "Thân sườn",
+      "desc": "Side shaping and balance between front and back.",
+      "desc_vi": "Tạo dáng sườn, cân bằng thân trước và sau.",
+      "poms": [
+        "T24"
+      ],
+      "pieces": [
+        "side_L",
+        "side_R"
+      ]
+    },
+    {
+      "id": "sleeve",
+      "en": "Two-piece sleeves",
+      "vi": "Tay áo hai mảnh",
+      "desc": "Set-in sleeves with upper and under-sleeve pieces.",
+      "desc_vi": "Tay ráp gồm mảnh tay trên và mảnh tay dưới.",
+      "poms": [
+        "T14",
+        "T15",
+        "T16",
+        "T18",
+        "T19",
+        "T20",
+        "T43"
+      ],
+      "pieces": [
+        "upper_sleeve_L",
+        "under_sleeve_L",
+        "upper_sleeve_R",
+        "under_sleeve_R"
+      ]
+    },
+    {
+      "id": "lapel",
+      "en": "Notch lapels",
+      "vi": "Ve chữ K",
+      "desc": "Rolled lapel and facing; single-breasted two-button stance.",
+      "desc_vi": "Ve cuộn và nẹp ve; một hàng hai nút.",
+      "poms": [
+        "T38",
+        "T39",
+        "T40"
+      ],
+      "pieces": [
+        "lapel_L",
+        "lapel_R"
+      ]
+    },
+    {
+      "id": "collar",
+      "en": "Upper / under collar",
+      "vi": "Cổ trên / cổ dưới",
+      "desc": "Curved collar with stand and roll around the neck.",
+      "desc_vi": "Cổ cong có chân cổ và đường cuộn quanh cổ.",
+      "poms": [
+        "T25",
+        "T27",
+        "T28"
+      ],
+      "pieces": [
+        "collar_L",
+        "under_collar_L",
+        "collar_R",
+        "under_collar_R"
+      ]
+    },
+    {
+      "id": "pocket",
+      "en": "Pockets & welts",
+      "vi": "Túi và viền túi",
+      "desc": "Two flap hip pockets and an angled chest welt.",
+      "desc_vi": "Hai túi hông có nắp và một túi ngực viền xéo.",
+      "poms": [
+        "A01",
+        "A04",
+        "A05",
+        "A06",
+        "A01-CH"
+      ],
+      "pieces": [
+        "flap_L",
+        "welt_L",
+        "flap_R",
+        "welt_R",
+        "chest_welt"
+      ]
+    },
+    {
+      "id": "fastener",
+      "en": "Buttons & closures",
+      "vi": "Nút và khuy",
+      "desc": "Two front buttons and four cuff buttons per sleeve.",
+      "desc_vi": "Hai nút thân trước và bốn nút mỗi cửa tay.",
+      "poms": [
+        "A08",
+        "A09",
+        "A10"
+      ],
+      "pieces": [
+        "cuff_button_L_1",
+        "cuff_button_L_2",
+        "cuff_button_L_3",
+        "cuff_button_L_4",
+        "cuff_button_R_1",
+        "cuff_button_R_2",
+        "cuff_button_R_3",
+        "cuff_button_R_4",
+        "front_button_1",
+        "buttonhole_1",
+        "front_button_2",
+        "buttonhole_2"
+      ]
+    },
+    {
+      "id": "canvas",
+      "en": "Chest canvas",
+      "vi": "Dựng ngực",
+      "desc": "Separate proposed interlining below the front shell.",
+      "desc_vi": "Lớp dựng ngực đề xuất dưới vải ngoài thân trước.",
+      "poms": [
+        "T45"
+      ],
+      "pieces": [
+        "canvas_L",
+        "canvas_R"
+      ]
+    },
+    {
+      "id": "pad",
+      "en": "Shoulder support",
+      "vi": "Đệm vai",
+      "desc": "Shaped shoulder pads shown as independent layers.",
+      "desc_vi": "Đệm vai tạo hình hiển thị như các lớp riêng.",
+      "poms": [
+        "T07",
+        "T42"
+      ],
+      "pieces": [
+        "pad_L",
+        "pad_R"
+      ]
+    },
+    {
+      "id": "lining",
+      "en": "Body & sleeve lining",
+      "vi": "Lót thân và tay",
+      "desc": "Independent interior lining surfaces, including sleeves.",
+      "desc_vi": "Bề mặt lót riêng bên trong thân và tay.",
+      "poms": [],
+      "pieces": [
+        "front_lining_L",
+        "back_lining_L",
+        "sleeve_lining_L",
+        "front_lining_R",
+        "back_lining_R",
+        "sleeve_lining_R"
+      ]
+    },
+    {
+      "id": "bag",
+      "en": "Pocket bags",
+      "vi": "Bao túi",
+      "desc": "Independent internal pocketing behind openings.",
+      "desc_vi": "Vải bao túi riêng phía sau miệng túi.",
+      "poms": [
+        "A02",
+        "A03"
+      ],
+      "pieces": [
+        "bag_L",
+        "bag_R",
+        "chest_bag"
+      ]
+    },
+    {
+      "id": "facing",
+      "en": "Facings & hem",
+      "vi": "Nẹp và gấu",
+      "desc": "Internal front facing and hem allowances represented visually.",
+      "desc_vi": "Nẹp trong thân trước và gấu được biểu diễn trực quan.",
+      "poms": [
+        "A23"
+      ],
+      "pieces": [
+        "facing_L",
+        "hem_L",
+        "facing_R",
+        "hem_R"
+      ]
+    },
+    {
+      "id": "seam",
+      "en": "Seam paths",
+      "vi": "Đường ráp",
+      "desc": "Visible seam path markers; not an isolated stitch diagram.",
+      "desc_vi": "Đường ráp hiển thị; không phải sơ đồ mũi may riêng.",
+      "poms": [
+        "A19",
+        "A20"
+      ],
+      "pieces": [
+        "front_seam_L",
+        "side-front_L",
+        "side-back_L",
+        "vent_L",
+        "front_seam_R",
+        "side-front_R",
+        "side-back_R",
+        "vent_R",
+        "center_back_seam"
+      ]
+    },
+    {
+      "id": "label",
+      "en": "Interior label",
+      "vi": "Nhãn trong",
+      "desc": "Illustrative label placement; no final branding artwork.",
+      "desc_vi": "Vị trí nhãn minh họa; chưa có thiết kế nhãn cuối.",
+      "poms": [
+        "A15"
+      ],
+      "pieces": [
+        "neck_label"
+      ]
+    }
+  ],
+  "pieces": [
+    {
+      "id": "front_L",
+      "group": "front",
+      "en": "Front shell L",
+      "vi": "Thân trước trái",
+      "material": "wool",
+      "explode": [
+        -0.12,
+        0.015,
+        0.23
+      ],
+      "center": [
+        -0.13677,
+        0.39456,
+        0.09528
+      ],
+      "notes": "Shaped front with V opening and single-breasted lower closure.",
+      "notes_vi": "Thân trước tạo dáng, mở chữ V và cài một hàng nút.",
+      "poms": [
+        "T01",
+        "T03",
+        "T04",
+        "T38"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "side_L",
+      "group": "side",
+      "en": "Side body L",
+      "vi": "Thân sườn trái",
+      "material": "wool",
+      "explode": [
+        -0.3,
+        0.015,
+        0
+      ],
+      "center": [
+        -0.22736,
+        0.389,
+        0.00433
+      ],
+      "notes": "Separately named side panel; join to front and back in CAD.",
+      "notes_vi": "Mảnh sườn riêng; cần ráp thân trước và sau trong CAD.",
+      "poms": [
+        "T04",
+        "T24"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "back_L",
+      "group": "back",
+      "en": "Back shell L",
+      "vi": "Thân sau trái",
+      "material": "wool",
+      "explode": [
+        -0.11,
+        0,
+        -0.27
+      ],
+      "center": [
+        -0.12714,
+        0.389,
+        -0.0964
+      ],
+      "notes": "Center-back join and double-vent design intent.",
+      "notes_vi": "Ráp giữa lưng và ý đồ hai đường xẻ.",
+      "poms": [
+        "T02",
+        "T07",
+        "T41"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "upper_sleeve_L",
+      "group": "sleeve",
+      "en": "Upper sleeve L",
+      "vi": "Mảnh tay trên trái",
+      "material": "wool",
+      "explode": [
+        -0.36,
+        0.06,
+        0.04
+      ],
+      "center": [
+        -0.30488,
+        0.45193,
+        0.04922
+      ],
+      "notes": "Two-piece sleeve upper; sleeve pitch and cap still unverified.",
+      "notes_vi": "Mảnh tay trên; độ xoay và đầu tay chưa xác minh.",
+      "poms": [
+        "T16",
+        "T18",
+        "T19",
+        "T43"
+      ],
+      "vertex_count": 1147,
+      "triangle_count": 2160
+    },
+    {
+      "id": "under_sleeve_L",
+      "group": "sleeve",
+      "en": "Under sleeve L",
+      "vi": "Mảnh tay dưới trái",
+      "material": "wool",
+      "explode": [
+        -0.42,
+        -0.035,
+        -0.11
+      ],
+      "center": [
+        -0.3108,
+        0.45419,
+        -0.04048
+      ],
+      "notes": "Independent under-sleeve piece.",
+      "notes_vi": "Mảnh tay dưới riêng.",
+      "poms": [
+        "T16",
+        "T18",
+        "T20"
+      ],
+      "vertex_count": 1147,
+      "triangle_count": 2160
+    },
+    {
+      "id": "lapel_L",
+      "group": "lapel",
+      "en": "Notched lapel L",
+      "vi": "Ve chữ K trái",
+      "material": "lapel",
+      "explode": [
+        -0.24,
+        0.055,
+        0.4
+      ],
+      "center": [
+        -0.0965,
+        0.58438,
+        0.15211
+      ],
+      "notes": "Notch lapel roll; geometry is a sculpt, not verified turn of cloth.",
+      "notes_vi": "Ve chữ K cuộn; hình học minh họa, chưa kiểm tra độ lật vải.",
+      "poms": [
+        "T38",
+        "T39",
+        "T40"
+      ],
+      "vertex_count": 288,
+      "triangle_count": 392
+    },
+    {
+      "id": "collar_L",
+      "group": "collar",
+      "en": "Upper collar L",
+      "vi": "Cổ trên trái",
+      "material": "lapel",
+      "explode": [
+        -0.08,
+        0.25,
+        -0.08
+      ],
+      "center": [
+        -0.07323,
+        0.7634,
+        -0.03089
+      ],
+      "notes": "Collar roll and upper-collar surface, separate from lapel.",
+      "notes_vi": "Đường cuộn và bề mặt cổ trên, tách khỏi ve.",
+      "poms": [
+        "T25",
+        "T27",
+        "T28"
+      ],
+      "vertex_count": 324,
+      "triangle_count": 560
+    },
+    {
+      "id": "under_collar_L",
+      "group": "collar",
+      "en": "Under collar L",
+      "vi": "Cổ dưới trái",
+      "material": "edge",
+      "explode": [
+        -0.14,
+        0.34,
+        -0.14
+      ],
+      "center": [
+        -0.06993,
+        0.75886,
+        -0.02934
+      ],
+      "notes": "Undercollar shown independently for explanation.",
+      "notes_vi": "Cổ dưới hiển thị riêng để giải thích.",
+      "poms": [
+        "T25",
+        "T27"
+      ],
+      "vertex_count": 156,
+      "triangle_count": 250
+    },
+    {
+      "id": "facing_L",
+      "group": "facing",
+      "en": "Front facing L",
+      "vi": "Nẹp trong thân trước trái",
+      "material": "wool",
+      "explode": [
+        -0.1,
+        -0.13,
+        0.48
+      ],
+      "center": [
+        -0.08486,
+        0.41229,
+        0.10806
+      ],
+      "notes": "Inner facing; edge allowance and joining method pending.",
+      "notes_vi": "Nẹp trong; chừa đường may và phương pháp ráp chưa chốt.",
+      "poms": [
+        "A19",
+        "A23"
+      ],
+      "vertex_count": 252,
+      "triangle_count": 343
+    },
+    {
+      "id": "canvas_L",
+      "group": "canvas",
+      "en": "Chest canvas L",
+      "vi": "Dựng ngực trái",
+      "material": "canvas",
+      "explode": [
+        -0.27,
+        0.16,
+        0.08
+      ],
+      "center": [
+        -0.15114,
+        0.52729,
+        0.0864
+      ],
+      "notes": "Proposed floating chest canvas; supplier and tailoring method unconfirmed.",
+      "notes_vi": "Dựng ngực nổi đề xuất; chưa chốt nhà cung cấp và phương pháp may.",
+      "poms": [
+        "T45"
+      ],
+      "vertex_count": 252,
+      "triangle_count": 343
+    },
+    {
+      "id": "pad_L",
+      "group": "pad",
+      "en": "Shoulder pad L",
+      "vi": "Đệm vai trái",
+      "material": "felt",
+      "explode": [
+        -0.27,
+        0.25,
+        0
+      ],
+      "center": [
+        -0.1725,
+        0.672,
+        -0.008
+      ],
+      "notes": "Illustrative shoulder pad shape; thickness and compression pending.",
+      "notes_vi": "Hình đệm vai minh họa; chưa chốt độ dày và độ nén.",
+      "poms": [
+        "T07",
+        "T42"
+      ],
+      "vertex_count": 325,
+      "triangle_count": 576
+    },
+    {
+      "id": "front_lining_L",
+      "group": "lining",
+      "en": "Front lining L",
+      "vi": "Lót thân trước trái",
+      "material": "lining",
+      "explode": [
+        -0.49,
+        -0.055,
+        0.14
+      ],
+      "center": [
+        -0.13596,
+        0.39456,
+        0.07992
+      ],
+      "notes": "Independent front lining; ease and hem jump need CAD review.",
+      "notes_vi": "Lót thân trước riêng; cần kiểm tra độ dư và độ chùng gấu.",
+      "poms": [
+        "T01",
+        "T03"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "back_lining_L",
+      "group": "lining",
+      "en": "Back lining L",
+      "vi": "Lót thân sau trái",
+      "material": "lining",
+      "explode": [
+        -0.47,
+        -0.06,
+        -0.19
+      ],
+      "center": [
+        -0.14987,
+        0.39,
+        -0.05635
+      ],
+      "notes": "Lining drape and center-back pleat not simulated.",
+      "notes_vi": "Chưa mô phỏng độ rủ hoặc ly lưng lót.",
+      "poms": [
+        "T02",
+        "T03"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "sleeve_lining_L",
+      "group": "lining",
+      "en": "Sleeve lining L",
+      "vi": "Lót tay trái",
+      "material": "lining",
+      "explode": [
+        -0.62,
+        -0.05,
+        -0.12
+      ],
+      "center": [
+        -0.30558,
+        0.45222,
+        0.01316
+      ],
+      "notes": "Independent sleeve lining; attachment and ease pending.",
+      "notes_vi": "Lót tay riêng; chưa chốt ráp và độ dư.",
+      "poms": [
+        "T16",
+        "T18"
+      ],
+      "vertex_count": 1147,
+      "triangle_count": 2160
+    },
+    {
+      "id": "flap_L",
+      "group": "pocket",
+      "en": "Hip pocket flap L",
+      "vi": "Nắp túi hông trái",
+      "material": "lapel",
+      "explode": [
+        -0.35,
+        -0.1,
+        0.25
+      ],
+      "center": [
+        -0.14025,
+        0.2635,
+        0.09947
+      ],
+      "notes": "Flap pocket cover; pocket width and location are provisional.",
+      "notes_vi": "Nắp túi; rộng và vị trí túi là đề xuất.",
+      "poms": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "vertex_count": 144,
+      "triangle_count": 196
+    },
+    {
+      "id": "welt_L",
+      "group": "pocket",
+      "en": "Hip pocket welt L",
+      "vi": "Viền túi hông trái",
+      "material": "edge",
+      "explode": [
+        -0.37,
+        -0.06,
+        0.32
+      ],
+      "center": [
+        -0.1415,
+        0.287,
+        0.10048
+      ],
+      "notes": "Welt / opening edge; cut dimensions pending.",
+      "notes_vi": "Viền / miệng túi; chưa chốt kích thước cắt.",
+      "poms": [
+        "A01",
+        "A04",
+        "A05"
+      ],
+      "vertex_count": 126,
+      "triangle_count": 200
+    },
+    {
+      "id": "bag_L",
+      "group": "bag",
+      "en": "Hip pocket bag L",
+      "vi": "Bao túi hông trái",
+      "material": "pocket",
+      "explode": [
+        -0.37,
+        -0.26,
+        0.09
+      ],
+      "center": [
+        -0.1314,
+        0.1834,
+        0.08003
+      ],
+      "notes": "Pocket bag behind visible opening; not a tested volume.",
+      "notes_vi": "Bao túi phía sau miệng; chưa kiểm tra sức chứa.",
+      "poms": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "vertex_count": 180,
+      "triangle_count": 245
+    },
+    {
+      "id": "hem_L",
+      "group": "facing",
+      "en": "Hem facing L",
+      "vi": "Nẹp gấu trái",
+      "material": "wool",
+      "explode": [
+        -0.22,
+        -0.23,
+        0
+      ],
+      "center": [
+        -0.14982,
+        0.02144,
+        0.00656
+      ],
+      "notes": "Inner hem facing as concept; actual fold allowance pending.",
+      "notes_vi": "Nẹp gấu minh họa; chưa chốt lượng gập.",
+      "poms": [
+        "A23",
+        "T06"
+      ],
+      "vertex_count": 315,
+      "triangle_count": 528
+    },
+    {
+      "id": "cuff_button_L_1",
+      "group": "fastener",
+      "en": "Cuff button L 1",
+      "vi": "Nút tay trái 1",
+      "material": "button",
+      "explode": [
+        -0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        -0.36862,
+        0.21722,
+        0.10208
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "cuff_button_L_2",
+      "group": "fastener",
+      "en": "Cuff button L 2",
+      "vi": "Nút tay trái 2",
+      "material": "button",
+      "explode": [
+        -0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        -0.37293,
+        0.19229,
+        0.10215
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "cuff_button_L_3",
+      "group": "fastener",
+      "en": "Cuff button L 3",
+      "vi": "Nút tay trái 3",
+      "material": "button",
+      "explode": [
+        -0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        -0.37691,
+        0.16908,
+        0.10322
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "cuff_button_L_4",
+      "group": "fastener",
+      "en": "Cuff button L 4",
+      "vi": "Nút tay trái 4",
+      "material": "button",
+      "explode": [
+        -0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        -0.38074,
+        0.14669,
+        0.10451
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "front_seam_L",
+      "group": "seam",
+      "en": "Front edge path L",
+      "vi": "Đường mép trước trái",
+      "material": "thread",
+      "explode": [
+        -0.12,
+        0.015,
+        0.23
+      ],
+      "center": [
+        -0.03457,
+        0.383,
+        0.12981
+      ],
+      "notes": "Visual front-edge path, not a manufacturing seam drawing.",
+      "notes_vi": "Đường mép trước minh họa, không phải bản vẽ đường may sản xuất.",
+      "poms": [
+        "A19",
+        "A20"
+      ],
+      "vertex_count": 315,
+      "triangle_count": 616
+    },
+    {
+      "id": "side-front_L",
+      "group": "seam",
+      "en": "side-front seam L",
+      "vi": "Đường ráp sườn trái",
+      "material": "thread",
+      "explode": [
+        -0.12,
+        0.015,
+        0.23
+      ],
+      "center": [
+        -0.22695,
+        0.3585,
+        0.05227
+      ],
+      "notes": "Visual seam path; edge correspondence requires pattern geometry.",
+      "notes_vi": "Đường ráp minh họa; cần rập để xác định cặp mép.",
+      "poms": [
+        "A19",
+        "T24"
+      ],
+      "vertex_count": 266,
+      "triangle_count": 518
+    },
+    {
+      "id": "side-back_L",
+      "group": "seam",
+      "en": "side-back seam L",
+      "vi": "Đường ráp sườn trái",
+      "material": "thread",
+      "explode": [
+        -0.11,
+        0,
+        -0.27
+      ],
+      "center": [
+        -0.23248,
+        0.3585,
+        -0.04236
+      ],
+      "notes": "Visual seam path; edge correspondence requires pattern geometry.",
+      "notes_vi": "Đường ráp minh họa; cần rập để xác định cặp mép.",
+      "poms": [
+        "A19",
+        "T24"
+      ],
+      "vertex_count": 266,
+      "triangle_count": 518
+    },
+    {
+      "id": "vent_L",
+      "group": "seam",
+      "en": "Back vent line L",
+      "vi": "Đường xẻ lưng trái",
+      "material": "thread",
+      "explode": [
+        -0.11,
+        0,
+        -0.27
+      ],
+      "center": [
+        -0.21062,
+        0.097,
+        -0.06652
+      ],
+      "notes": "Twin back vent indicated by path only; not a cut-open vent.",
+      "notes_vi": "Hai đường xẻ lưng chỉ biểu diễn bằng đường; chưa tạo đường xẻ mở.",
+      "poms": [
+        "T41"
+      ],
+      "vertex_count": 126,
+      "triangle_count": 238
+    },
+    {
+      "id": "front_R",
+      "group": "front",
+      "en": "Front shell R",
+      "vi": "Thân trước phải",
+      "material": "wool",
+      "explode": [
+        0.12,
+        0.015,
+        0.23
+      ],
+      "center": [
+        0.13682,
+        0.39456,
+        0.09536
+      ],
+      "notes": "Shaped front with V opening and single-breasted lower closure.",
+      "notes_vi": "Thân trước tạo dáng, mở chữ V và cài một hàng nút.",
+      "poms": [
+        "T01",
+        "T03",
+        "T04",
+        "T38"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "side_R",
+      "group": "side",
+      "en": "Side body R",
+      "vi": "Thân sườn phải",
+      "material": "wool",
+      "explode": [
+        0.3,
+        0.015,
+        0
+      ],
+      "center": [
+        0.22727,
+        0.389,
+        0.0043
+      ],
+      "notes": "Separately named side panel; join to front and back in CAD.",
+      "notes_vi": "Mảnh sườn riêng; cần ráp thân trước và sau trong CAD.",
+      "poms": [
+        "T04",
+        "T24"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "back_R",
+      "group": "back",
+      "en": "Back shell R",
+      "vi": "Thân sau phải",
+      "material": "wool",
+      "explode": [
+        0.11,
+        0,
+        -0.27
+      ],
+      "center": [
+        0.12712,
+        0.389,
+        -0.09651
+      ],
+      "notes": "Center-back join and double-vent design intent.",
+      "notes_vi": "Ráp giữa lưng và ý đồ hai đường xẻ.",
+      "poms": [
+        "T02",
+        "T07",
+        "T41"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "upper_sleeve_R",
+      "group": "sleeve",
+      "en": "Upper sleeve R",
+      "vi": "Mảnh tay trên phải",
+      "material": "wool",
+      "explode": [
+        0.36,
+        0.06,
+        0.04
+      ],
+      "center": [
+        0.30964,
+        0.45374,
+        0.04922
+      ],
+      "notes": "Two-piece sleeve upper; sleeve pitch and cap still unverified.",
+      "notes_vi": "Mảnh tay trên; độ xoay và đầu tay chưa xác minh.",
+      "poms": [
+        "T16",
+        "T18",
+        "T19",
+        "T43"
+      ],
+      "vertex_count": 1147,
+      "triangle_count": 2160
+    },
+    {
+      "id": "under_sleeve_R",
+      "group": "sleeve",
+      "en": "Under sleeve R",
+      "vi": "Mảnh tay dưới phải",
+      "material": "wool",
+      "explode": [
+        0.42,
+        -0.035,
+        -0.11
+      ],
+      "center": [
+        0.30373,
+        0.45149,
+        -0.04048
+      ],
+      "notes": "Independent under-sleeve piece.",
+      "notes_vi": "Mảnh tay dưới riêng.",
+      "poms": [
+        "T16",
+        "T18",
+        "T20"
+      ],
+      "vertex_count": 1147,
+      "triangle_count": 2160
+    },
+    {
+      "id": "lapel_R",
+      "group": "lapel",
+      "en": "Notched lapel R",
+      "vi": "Ve chữ K phải",
+      "material": "lapel",
+      "explode": [
+        0.24,
+        0.055,
+        0.4
+      ],
+      "center": [
+        0.0965,
+        0.58438,
+        0.15211
+      ],
+      "notes": "Notch lapel roll; geometry is a sculpt, not verified turn of cloth.",
+      "notes_vi": "Ve chữ K cuộn; hình học minh họa, chưa kiểm tra độ lật vải.",
+      "poms": [
+        "T38",
+        "T39",
+        "T40"
+      ],
+      "vertex_count": 288,
+      "triangle_count": 392
+    },
+    {
+      "id": "collar_R",
+      "group": "collar",
+      "en": "Upper collar R",
+      "vi": "Cổ trên phải",
+      "material": "lapel",
+      "explode": [
+        0.08,
+        0.25,
+        -0.08
+      ],
+      "center": [
+        0.07323,
+        0.7634,
+        -0.03089
+      ],
+      "notes": "Collar roll and upper-collar surface, separate from lapel.",
+      "notes_vi": "Đường cuộn và bề mặt cổ trên, tách khỏi ve.",
+      "poms": [
+        "T25",
+        "T27",
+        "T28"
+      ],
+      "vertex_count": 324,
+      "triangle_count": 560
+    },
+    {
+      "id": "under_collar_R",
+      "group": "collar",
+      "en": "Under collar R",
+      "vi": "Cổ dưới phải",
+      "material": "edge",
+      "explode": [
+        0.14,
+        0.34,
+        -0.14
+      ],
+      "center": [
+        0.06993,
+        0.75886,
+        -0.02934
+      ],
+      "notes": "Undercollar shown independently for explanation.",
+      "notes_vi": "Cổ dưới hiển thị riêng để giải thích.",
+      "poms": [
+        "T25",
+        "T27"
+      ],
+      "vertex_count": 156,
+      "triangle_count": 250
+    },
+    {
+      "id": "facing_R",
+      "group": "facing",
+      "en": "Front facing R",
+      "vi": "Nẹp trong thân trước phải",
+      "material": "wool",
+      "explode": [
+        0.1,
+        -0.13,
+        0.48
+      ],
+      "center": [
+        0.08486,
+        0.41229,
+        0.10806
+      ],
+      "notes": "Inner facing; edge allowance and joining method pending.",
+      "notes_vi": "Nẹp trong; chừa đường may và phương pháp ráp chưa chốt.",
+      "poms": [
+        "A19",
+        "A23"
+      ],
+      "vertex_count": 252,
+      "triangle_count": 343
+    },
+    {
+      "id": "canvas_R",
+      "group": "canvas",
+      "en": "Chest canvas R",
+      "vi": "Dựng ngực phải",
+      "material": "canvas",
+      "explode": [
+        0.27,
+        0.16,
+        0.08
+      ],
+      "center": [
+        0.15114,
+        0.52729,
+        0.0864
+      ],
+      "notes": "Proposed floating chest canvas; supplier and tailoring method unconfirmed.",
+      "notes_vi": "Dựng ngực nổi đề xuất; chưa chốt nhà cung cấp và phương pháp may.",
+      "poms": [
+        "T45"
+      ],
+      "vertex_count": 252,
+      "triangle_count": 343
+    },
+    {
+      "id": "pad_R",
+      "group": "pad",
+      "en": "Shoulder pad R",
+      "vi": "Đệm vai phải",
+      "material": "felt",
+      "explode": [
+        0.27,
+        0.25,
+        0
+      ],
+      "center": [
+        0.1755,
+        0.672,
+        -0.008
+      ],
+      "notes": "Illustrative shoulder pad shape; thickness and compression pending.",
+      "notes_vi": "Hình đệm vai minh họa; chưa chốt độ dày và độ nén.",
+      "poms": [
+        "T07",
+        "T42"
+      ],
+      "vertex_count": 325,
+      "triangle_count": 576
+    },
+    {
+      "id": "front_lining_R",
+      "group": "lining",
+      "en": "Front lining R",
+      "vi": "Lót thân trước phải",
+      "material": "lining",
+      "explode": [
+        0.49,
+        -0.055,
+        0.14
+      ],
+      "center": [
+        0.13589,
+        0.39456,
+        0.07995
+      ],
+      "notes": "Independent front lining; ease and hem jump need CAD review.",
+      "notes_vi": "Lót thân trước riêng; cần kiểm tra độ dư và độ chùng gấu.",
+      "poms": [
+        "T01",
+        "T03"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "back_lining_R",
+      "group": "lining",
+      "en": "Back lining R",
+      "vi": "Lót thân sau phải",
+      "material": "lining",
+      "explode": [
+        0.47,
+        -0.06,
+        -0.19
+      ],
+      "center": [
+        0.14988,
+        0.39,
+        -0.05643
+      ],
+      "notes": "Lining drape and center-back pleat not simulated.",
+      "notes_vi": "Chưa mô phỏng độ rủ hoặc ly lưng lót.",
+      "poms": [
+        "T02",
+        "T03"
+      ],
+      "vertex_count": 1170,
+      "triangle_count": 2204
+    },
+    {
+      "id": "sleeve_lining_R",
+      "group": "lining",
+      "en": "Sleeve lining R",
+      "vi": "Lót tay phải",
+      "material": "lining",
+      "explode": [
+        0.62,
+        -0.05,
+        -0.12
+      ],
+      "center": [
+        0.30894,
+        0.45346,
+        0.01316
+      ],
+      "notes": "Independent sleeve lining; attachment and ease pending.",
+      "notes_vi": "Lót tay riêng; chưa chốt ráp và độ dư.",
+      "poms": [
+        "T16",
+        "T18"
+      ],
+      "vertex_count": 1147,
+      "triangle_count": 2160
+    },
+    {
+      "id": "flap_R",
+      "group": "pocket",
+      "en": "Hip pocket flap R",
+      "vi": "Nắp túi hông phải",
+      "material": "lapel",
+      "explode": [
+        0.35,
+        -0.1,
+        0.25
+      ],
+      "center": [
+        0.14025,
+        0.2635,
+        0.09947
+      ],
+      "notes": "Flap pocket cover; pocket width and location are provisional.",
+      "notes_vi": "Nắp túi; rộng và vị trí túi là đề xuất.",
+      "poms": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "vertex_count": 144,
+      "triangle_count": 196
+    },
+    {
+      "id": "welt_R",
+      "group": "pocket",
+      "en": "Hip pocket welt R",
+      "vi": "Viền túi hông phải",
+      "material": "edge",
+      "explode": [
+        0.37,
+        -0.06,
+        0.32
+      ],
+      "center": [
+        0.1415,
+        0.287,
+        0.10048
+      ],
+      "notes": "Welt / opening edge; cut dimensions pending.",
+      "notes_vi": "Viền / miệng túi; chưa chốt kích thước cắt.",
+      "poms": [
+        "A01",
+        "A04",
+        "A05"
+      ],
+      "vertex_count": 126,
+      "triangle_count": 200
+    },
+    {
+      "id": "bag_R",
+      "group": "bag",
+      "en": "Hip pocket bag R",
+      "vi": "Bao túi hông phải",
+      "material": "pocket",
+      "explode": [
+        0.37,
+        -0.26,
+        0.09
+      ],
+      "center": [
+        0.1314,
+        0.1834,
+        0.08003
+      ],
+      "notes": "Pocket bag behind visible opening; not a tested volume.",
+      "notes_vi": "Bao túi phía sau miệng; chưa kiểm tra sức chứa.",
+      "poms": [
+        "A01",
+        "A02",
+        "A03"
+      ],
+      "vertex_count": 180,
+      "triangle_count": 245
+    },
+    {
+      "id": "hem_R",
+      "group": "facing",
+      "en": "Hem facing R",
+      "vi": "Nẹp gấu phải",
+      "material": "wool",
+      "explode": [
+        0.22,
+        -0.23,
+        0
+      ],
+      "center": [
+        0.14983,
+        0.02144,
+        0.00659
+      ],
+      "notes": "Inner hem facing as concept; actual fold allowance pending.",
+      "notes_vi": "Nẹp gấu minh họa; chưa chốt lượng gập.",
+      "poms": [
+        "A23",
+        "T06"
+      ],
+      "vertex_count": 315,
+      "triangle_count": 528
+    },
+    {
+      "id": "cuff_button_R_1",
+      "group": "fastener",
+      "en": "Cuff button R 1",
+      "vi": "Nút tay phải 1",
+      "material": "button",
+      "explode": [
+        0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        0.36862,
+        0.21722,
+        0.10208
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "cuff_button_R_2",
+      "group": "fastener",
+      "en": "Cuff button R 2",
+      "vi": "Nút tay phải 2",
+      "material": "button",
+      "explode": [
+        0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        0.37293,
+        0.19229,
+        0.10215
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "cuff_button_R_3",
+      "group": "fastener",
+      "en": "Cuff button R 3",
+      "vi": "Nút tay phải 3",
+      "material": "button",
+      "explode": [
+        0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        0.37691,
+        0.16908,
+        0.10322
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "cuff_button_R_4",
+      "group": "fastener",
+      "en": "Cuff button R 4",
+      "vi": "Nút tay phải 4",
+      "material": "button",
+      "explode": [
+        0.51,
+        -0.2,
+        0.31
+      ],
+      "center": [
+        0.38074,
+        0.14669,
+        0.10451
+      ],
+      "notes": "Horn-look cuff button; supplier unconfirmed.",
+      "notes_vi": "Nút tay kiểu sừng; chưa chốt nhà cung cấp.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "front_seam_R",
+      "group": "seam",
+      "en": "Front edge path R",
+      "vi": "Đường mép trước phải",
+      "material": "thread",
+      "explode": [
+        0.12,
+        0.015,
+        0.23
+      ],
+      "center": [
+        0.03451,
+        0.383,
+        0.13004
+      ],
+      "notes": "Visual front-edge path, not a manufacturing seam drawing.",
+      "notes_vi": "Đường mép trước minh họa, không phải bản vẽ đường may sản xuất.",
+      "poms": [
+        "A19",
+        "A20"
+      ],
+      "vertex_count": 315,
+      "triangle_count": 616
+    },
+    {
+      "id": "side-front_R",
+      "group": "seam",
+      "en": "side-front seam R",
+      "vi": "Đường ráp sườn phải",
+      "material": "thread",
+      "explode": [
+        0.12,
+        0.015,
+        0.23
+      ],
+      "center": [
+        0.22615,
+        0.3585,
+        0.05194
+      ],
+      "notes": "Visual seam path; edge correspondence requires pattern geometry.",
+      "notes_vi": "Đường ráp minh họa; cần rập để xác định cặp mép.",
+      "poms": [
+        "A19",
+        "T24"
+      ],
+      "vertex_count": 266,
+      "triangle_count": 518
+    },
+    {
+      "id": "side-back_R",
+      "group": "seam",
+      "en": "side-back seam R",
+      "vi": "Đường ráp sườn phải",
+      "material": "thread",
+      "explode": [
+        0.11,
+        0,
+        -0.27
+      ],
+      "center": [
+        0.23132,
+        0.3585,
+        -0.04197
+      ],
+      "notes": "Visual seam path; edge correspondence requires pattern geometry.",
+      "notes_vi": "Đường ráp minh họa; cần rập để xác định cặp mép.",
+      "poms": [
+        "A19",
+        "T24"
+      ],
+      "vertex_count": 266,
+      "triangle_count": 518
+    },
+    {
+      "id": "vent_R",
+      "group": "seam",
+      "en": "Back vent line R",
+      "vi": "Đường xẻ lưng phải",
+      "material": "thread",
+      "explode": [
+        0.11,
+        0,
+        -0.27
+      ],
+      "center": [
+        0.21124,
+        0.097,
+        -0.0669
+      ],
+      "notes": "Twin back vent indicated by path only; not a cut-open vent.",
+      "notes_vi": "Hai đường xẻ lưng chỉ biểu diễn bằng đường; chưa tạo đường xẻ mở.",
+      "poms": [
+        "T41"
+      ],
+      "vertex_count": 126,
+      "triangle_count": 238
+    },
+    {
+      "id": "chest_welt",
+      "group": "pocket",
+      "en": "Breast welt pocket",
+      "vi": "Túi ngực viền",
+      "material": "edge",
+      "explode": [
+        0.24,
+        0.09,
+        0.27
+      ],
+      "center": [
+        0.13075,
+        0.53,
+        0.13391
+      ],
+      "notes": "Angled chest welt.",
+      "notes_vi": "Viền túi ngực xéo.",
+      "poms": [
+        "A01",
+        "A04",
+        "A05"
+      ],
+      "vertex_count": 144,
+      "triangle_count": 196
+    },
+    {
+      "id": "chest_bag",
+      "group": "bag",
+      "en": "Breast pocket bag",
+      "vi": "Bao túi ngực",
+      "material": "pocket",
+      "explode": [
+        0.28,
+        0.08,
+        0.04
+      ],
+      "center": [
+        0.1295,
+        0.45925,
+        0.09261
+      ],
+      "notes": "Pocket bag behind chest welt; no proven capacity.",
+      "notes_vi": "Bao túi sau viền ngực; chưa kiểm tra thể tích.",
+      "poms": [
+        "A02",
+        "A03"
+      ],
+      "vertex_count": 144,
+      "triangle_count": 196
+    },
+    {
+      "id": "front_button_1",
+      "group": "fastener",
+      "en": "Front button 1",
+      "vi": "Nút trước 1",
+      "material": "button",
+      "explode": [
+        -0.06,
+        -0.08,
+        0.48
+      ],
+      "center": [
+        -0.012,
+        0.385,
+        0.14152
+      ],
+      "notes": "Two-button stance; button count proposed.",
+      "notes_vi": "Một hàng hai nút; số nút đề xuất.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "buttonhole_1",
+      "group": "fastener",
+      "en": "Buttonhole 1",
+      "vi": "Khuyết nút 1",
+      "material": "thread",
+      "explode": [
+        0.06,
+        -0.08,
+        0.43
+      ],
+      "center": [
+        0.022,
+        0.385,
+        0.13405
+      ],
+      "notes": "Visual buttonhole marker; construction/length review required.",
+      "notes_vi": "Dấu khuyết nút minh họa; cần kiểm tra kích thước.",
+      "poms": [
+        "A10"
+      ],
+      "vertex_count": 36,
+      "triangle_count": 60
+    },
+    {
+      "id": "front_button_2",
+      "group": "fastener",
+      "en": "Front button 2",
+      "vi": "Nút trước 2",
+      "material": "button",
+      "explode": [
+        -0.06,
+        -0.08,
+        0.48
+      ],
+      "center": [
+        -0.012,
+        0.302,
+        0.12895
+      ],
+      "notes": "Two-button stance; button count proposed.",
+      "notes_vi": "Một hàng hai nút; số nút đề xuất.",
+      "poms": [
+        "A08",
+        "A09"
+      ],
+      "vertex_count": 58,
+      "triangle_count": 112
+    },
+    {
+      "id": "buttonhole_2",
+      "group": "fastener",
+      "en": "Buttonhole 2",
+      "vi": "Khuyết nút 2",
+      "material": "thread",
+      "explode": [
+        0.06,
+        -0.08,
+        0.43
+      ],
+      "center": [
+        0.022,
+        0.302,
+        0.1215
+      ],
+      "notes": "Visual buttonhole marker; construction/length review required.",
+      "notes_vi": "Dấu khuyết nút minh họa; cần kiểm tra kích thước.",
+      "poms": [
+        "A10"
+      ],
+      "vertex_count": 36,
+      "triangle_count": 60
+    },
+    {
+      "id": "neck_label",
+      "group": "label",
+      "en": "Interior neck label",
+      "vi": "Nhãn cổ trong",
+      "material": "label",
+      "explode": [
+        0,
+        0.21,
+        0.2
+      ],
+      "center": [
+        -0.0,
+        0.715,
+        -0.078
+      ],
+      "notes": "Placeholder woven label; no final logo or legal content.",
+      "notes_vi": "Nhãn dệt mẫu; chưa có logo hoặc nội dung pháp lý.",
+      "poms": [
+        "A15"
+      ],
+      "vertex_count": 78,
+      "triangle_count": 120
+    },
+    {
+      "id": "center_back_seam",
+      "group": "seam",
+      "en": "Center-back seam path",
+      "vi": "Đường ráp giữa lưng",
+      "material": "thread",
+      "explode": [
+        0,
+        0,
+        -0.29
+      ],
+      "center": [
+        0.0,
+        0.3835,
+        -0.13053
+      ],
+      "notes": "Visual indicator; verified edge pairing pending.",
+      "notes_vi": "Đường minh họa; chưa xác minh cặp mép.",
+      "poms": [
+        "A19",
+        "T02"
+      ],
+      "vertex_count": 350,
+      "triangle_count": 686
+    }
+  ],
+  "measurements": [
+    {
+      "id": "T01",
+      "en": "Body length (HPS)",
+      "vi": "Dài áo từ điểm vai cao",
+      "values": {
+        "S": 72,
+        "M": 74,
+        "L": 76
+      },
+      "unit": "cm",
+      "tol_plus": 1,
+      "tol_minus": 1,
+      "method": "High shoulder point to finished hem, straight.",
+      "method_vi": "Từ điểm vai cao đến gấu, đo thẳng.",
+      "path": [
+        [
+          0.085,
+          0.74,
+          0.153
+        ],
+        [
+          0.085,
+          0.005,
+          0.153
+        ]
+      ],
+      "group": "front",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T02",
+      "en": "Center back length",
+      "vi": "Dài giữa lưng",
+      "values": {
+        "S": 70.5,
+        "M": 72.5,
+        "L": 74.5
+      },
+      "unit": "cm",
+      "tol_plus": 1,
+      "tol_minus": 1,
+      "method": "Base of back collar to hem along center back.",
+      "method_vi": "Từ chân cổ sau đến gấu giữa lưng.",
+      "path": [
+        [
+          0,
+          0.754,
+          -0.16
+        ],
+        [
+          0,
+          0,
+          -0.16
+        ]
+      ],
+      "group": "back",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T03",
+      "en": "Half chest",
+      "vi": "Ngang ngực 1/2",
+      "values": {
+        "S": 51,
+        "M": 54,
+        "L": 57
+      },
+      "unit": "cm",
+      "tol_plus": 1,
+      "tol_minus": 1,
+      "method": "Laid flat, 2.5 cm below armhole.",
+      "method_vi": "Đặt phẳng, dưới vòng nách 2,5 cm.",
+      "path": [
+        [
+          -0.26,
+          0.52,
+          0.165
+        ],
+        [
+          0.26,
+          0.52,
+          0.165
+        ]
+      ],
+      "group": "front",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T04",
+      "en": "Half waist",
+      "vi": "Ngang eo 1/2",
+      "values": {
+        "S": 46,
+        "M": 49,
+        "L": 52
+      },
+      "unit": "cm",
+      "tol_plus": 1,
+      "tol_minus": 1,
+      "method": "Laid flat, at defined waist level.",
+      "method_vi": "Đặt phẳng, tại đường eo.",
+      "path": [
+        [
+          -0.225,
+          0.285,
+          0.158
+        ],
+        [
+          0.225,
+          0.285,
+          0.158
+        ]
+      ],
+      "group": "front",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T06",
+      "en": "Half hem sweep",
+      "vi": "Ngang gấu 1/2",
+      "values": {
+        "S": 51,
+        "M": 54,
+        "L": 57
+      },
+      "unit": "cm",
+      "tol_plus": 1,
+      "tol_minus": 1,
+      "method": "Laid flat, across finished lower edge.",
+      "method_vi": "Đặt phẳng, ngang mép gấu.",
+      "path": [
+        [
+          -0.244,
+          0.007,
+          0.166
+        ],
+        [
+          0.244,
+          0.007,
+          0.166
+        ]
+      ],
+      "group": "front",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T07",
+      "en": "Across shoulder",
+      "vi": "Ngang vai",
+      "values": {
+        "S": 44,
+        "M": 46,
+        "L": 48
+      },
+      "unit": "cm",
+      "tol_plus": 0.6,
+      "tol_minus": 0.6,
+      "method": "Shoulder seam to shoulder seam across back.",
+      "method_vi": "Từ đường vai này đến đường vai kia qua lưng.",
+      "path": [
+        [
+          -0.235,
+          0.706,
+          -0.12
+        ],
+        [
+          0.235,
+          0.706,
+          -0.12
+        ]
+      ],
+      "group": "pad",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T14",
+      "en": "Armhole depth",
+      "vi": "Sâu nách",
+      "values": {
+        "S": 24,
+        "M": 25,
+        "L": 26
+      },
+      "unit": "cm",
+      "tol_plus": 0.6,
+      "tol_minus": 0.6,
+      "method": "HPS to underarm level vertically.",
+      "method_vi": "Đo dọc từ vai cao đến dưới nách.",
+      "path": [
+        [
+          0.24,
+          0.72,
+          0.041
+        ],
+        [
+          0.24,
+          0.48,
+          0.041
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T15",
+      "en": "Armhole circumference",
+      "vi": "Chu vi vòng nách",
+      "values": {
+        "S": 48,
+        "M": 50,
+        "L": 52
+      },
+      "unit": "cm",
+      "tol_plus": 0.8,
+      "tol_minus": 0.8,
+      "method": "Follow sewn armhole seam on flat garment.",
+      "method_vi": "Theo đường ráp vòng nách trên áo đặt phẳng.",
+      "path": [
+        [
+          0.23,
+          0.72,
+          0.07
+        ],
+        [
+          0.3,
+          0.64,
+          0.09
+        ],
+        [
+          0.26,
+          0.49,
+          0.05
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T16",
+      "en": "Sleeve length",
+      "vi": "Dài tay",
+      "values": {
+        "S": 61.5,
+        "M": 63,
+        "L": 64.5
+      },
+      "unit": "cm",
+      "tol_plus": 0.8,
+      "tol_minus": 0.8,
+      "method": "From shoulder seam through elbow to cuff.",
+      "method_vi": "Từ đường vai qua khuỷu đến cửa tay.",
+      "path": [
+        [
+          0.265,
+          0.699,
+          0.077
+        ],
+        [
+          0.35,
+          0.38,
+          0.08
+        ],
+        [
+          0.4,
+          0.115,
+          0.08
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T18",
+      "en": "Half upper arm",
+      "vi": "Ngang bắp tay 1/2",
+      "values": {
+        "S": 17,
+        "M": 18,
+        "L": 19
+      },
+      "unit": "cm",
+      "tol_plus": 0.6,
+      "tol_minus": 0.6,
+      "method": "Flat sleeve, at defined bicep level.",
+      "method_vi": "Tay áo đặt phẳng, ngang bắp tay.",
+      "path": [
+        [
+          0.207,
+          0.57,
+          0.105
+        ],
+        [
+          0.393,
+          0.57,
+          0.105
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T19",
+      "en": "Half elbow",
+      "vi": "Ngang khuỷu tay 1/2",
+      "values": {
+        "S": 14.5,
+        "M": 15.5,
+        "L": 16.5
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "Flat sleeve, at elbow landmark.",
+      "method_vi": "Tay áo đặt phẳng, tại khuỷu.",
+      "path": [
+        [
+          0.275,
+          0.355,
+          0.115
+        ],
+        [
+          0.435,
+          0.355,
+          0.115
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T20",
+      "en": "Half cuff opening",
+      "vi": "Ngang cửa tay 1/2",
+      "values": {
+        "S": 12.5,
+        "M": 13,
+        "L": 13.5
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "Flat finished closed cuff.",
+      "method_vi": "Cửa tay thành phẩm đặt phẳng và cài.",
+      "path": [
+        [
+          0.326,
+          0.116,
+          0.092
+        ],
+        [
+          0.458,
+          0.116,
+          0.092
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T24",
+      "en": "Side seam length",
+      "vi": "Dài đường sườn",
+      "values": {
+        "S": 47,
+        "M": 48.5,
+        "L": 50
+      },
+      "unit": "cm",
+      "tol_plus": 0.8,
+      "tol_minus": 0.8,
+      "method": "From underarm junction to hem.",
+      "method_vi": "Từ giao điểm nách đến gấu.",
+      "path": [
+        [
+          0.255,
+          0.48,
+          0.013
+        ],
+        [
+          0.244,
+          0,
+          0.013
+        ]
+      ],
+      "group": "side",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T25",
+      "en": "Collar height",
+      "vi": "Cao cổ",
+      "values": {
+        "S": 3.7,
+        "M": 3.8,
+        "L": 3.9
+      },
+      "unit": "cm",
+      "tol_plus": 0.3,
+      "tol_minus": 0.3,
+      "method": "Center back collar height on garment.",
+      "method_vi": "Cao cổ tại giữa lưng.",
+      "path": [
+        [
+          0,
+          0.758,
+          -0.1
+        ],
+        [
+          0,
+          0.796,
+          -0.1
+        ]
+      ],
+      "group": "collar",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T27",
+      "en": "Collar stand height",
+      "vi": "Cao chân cổ",
+      "values": {
+        "S": 2.6,
+        "M": 2.7,
+        "L": 2.8
+      },
+      "unit": "cm",
+      "tol_plus": 0.3,
+      "tol_minus": 0.3,
+      "method": "At center-back stand, design intent.",
+      "method_vi": "Tại chân cổ giữa lưng.",
+      "path": [
+        [
+          0,
+          0.758,
+          -0.1
+        ],
+        [
+          0,
+          0.785,
+          -0.1
+        ]
+      ],
+      "group": "collar",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T28",
+      "en": "Neckline circumference",
+      "vi": "Chu vi vòng cổ",
+      "values": {
+        "S": 39,
+        "M": 40.5,
+        "L": 42
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "Measure along neckline seam, excluding lapels.",
+      "method_vi": "Theo đường ráp vòng cổ, không tính ve.",
+      "path": [
+        [
+          -0.085,
+          0.767,
+          0.003
+        ],
+        [
+          0,
+          0.767,
+          -0.09
+        ],
+        [
+          0.085,
+          0.767,
+          0.003
+        ]
+      ],
+      "group": "collar",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T38",
+      "en": "Lapel width",
+      "vi": "Rộng ve áo",
+      "values": {
+        "S": 8,
+        "M": 8.5,
+        "L": 9
+      },
+      "unit": "cm",
+      "tol_plus": 0.4,
+      "tol_minus": 0.4,
+      "method": "Perpendicular from roll line to edge at widest point.",
+      "method_vi": "Vuông góc từ đường cuộn đến mép rộng nhất.",
+      "path": [
+        [
+          0.075,
+          0.62,
+          0.18
+        ],
+        [
+          0.16,
+          0.62,
+          0.16
+        ]
+      ],
+      "group": "lapel",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T39",
+      "en": "Notch drop from HPS",
+      "vi": "Hạ khuyết ve",
+      "values": {
+        "S": 10,
+        "M": 10.5,
+        "L": 11
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "Vertical drop from HPS to notch landmark.",
+      "method_vi": "Đo dọc từ vai cao đến khuyết ve.",
+      "path": [
+        [
+          0.085,
+          0.74,
+          0.16
+        ],
+        [
+          0.136,
+          0.645,
+          0.17
+        ]
+      ],
+      "group": "lapel",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T40",
+      "en": "Lapel break point drop",
+      "vi": "Hạ điểm gập ve",
+      "values": {
+        "S": 35,
+        "M": 36.5,
+        "L": 38
+      },
+      "unit": "cm",
+      "tol_plus": 0.6,
+      "tol_minus": 0.6,
+      "method": "Vertical from HPS to top button stance.",
+      "method_vi": "Đo dọc từ vai cao đến nút trên.",
+      "path": [
+        [
+          0.085,
+          0.74,
+          0.17
+        ],
+        [
+          0.015,
+          0.385,
+          0.17
+        ]
+      ],
+      "group": "lapel",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T41",
+      "en": "Back vent length",
+      "vi": "Dài xẻ sau",
+      "values": {
+        "S": 18,
+        "M": 19,
+        "L": 20
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "From hem to vent top; twin vents, target only.",
+      "method_vi": "Từ gấu đến đầu xẻ; hai xẻ, chỉ là mục tiêu.",
+      "path": [
+        [
+          0.19,
+          0,
+          -0.145
+        ],
+        [
+          0.19,
+          0.19,
+          -0.145
+        ]
+      ],
+      "group": "back",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T42",
+      "en": "Shoulder slope drop",
+      "vi": "Độ hạ vai",
+      "values": {
+        "S": 3.8,
+        "M": 4,
+        "L": 4.2
+      },
+      "unit": "cm",
+      "tol_plus": 0.4,
+      "tol_minus": 0.4,
+      "method": "Pattern landmark target; not calculated from mesh.",
+      "method_vi": "Thông số mục tiêu của rập; không đo từ lưới.",
+      "path": [
+        [
+          0.085,
+          0.766,
+          0.01
+        ],
+        [
+          0.24,
+          0.7,
+          0.01
+        ]
+      ],
+      "group": "pad",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T43",
+      "en": "Sleeve cap height",
+      "vi": "Cao đầu tay",
+      "values": {
+        "S": 15.2,
+        "M": 15.8,
+        "L": 16.4
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "On flat sleeve pattern, cap crest to bicep line; draft.",
+      "method_vi": "Trên rập tay phẳng, từ đỉnh đến đường bắp tay; sơ bộ.",
+      "path": [
+        [
+          0.24,
+          0.72,
+          0.06
+        ],
+        [
+          0.29,
+          0.56,
+          0.08
+        ]
+      ],
+      "group": "sleeve",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "T45",
+      "en": "Front chest dart uptake",
+      "vi": "Lượng chiết ly ngực",
+      "values": {
+        "S": 1.5,
+        "M": 1.7,
+        "L": 1.9
+      },
+      "unit": "cm",
+      "tol_plus": 0.3,
+      "tol_minus": 0.3,
+      "method": "Draft pattern target; verify by tailoring and fit.",
+      "method_vi": "Mục tiêu rập sơ bộ; xác minh bằng thử áo.",
+      "path": [
+        [
+          0.11,
+          0.48,
+          0.151
+        ],
+        [
+          0.127,
+          0.49,
+          0.151
+        ]
+      ],
+      "group": "canvas",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A01",
+      "en": "Hip pocket opening",
+      "vi": "Dài miệng túi hông",
+      "values": {
+        "S": 13.5,
+        "M": 14,
+        "L": 14.5
+      },
+      "unit": "cm",
+      "tol_plus": 0.4,
+      "tol_minus": 0.4,
+      "method": "Finished welt opening, each side.",
+      "method_vi": "Miệng viền túi thành phẩm mỗi bên.",
+      "path": [
+        [
+          0.073,
+          0.29,
+          0.15
+        ],
+        [
+          0.21,
+          0.29,
+          0.12
+        ]
+      ],
+      "group": "pocket",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A02",
+      "en": "Hip pocket bag depth",
+      "vi": "Sâu bao túi hông",
+      "values": {
+        "S": 17,
+        "M": 18,
+        "L": 19
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "Pocket opening to bottom of bag.",
+      "method_vi": "Từ miệng túi đến đáy bao.",
+      "path": [
+        [
+          0.139,
+          0.28,
+          0.14
+        ],
+        [
+          0.139,
+          0.1,
+          0.14
+        ]
+      ],
+      "group": "bag",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A03",
+      "en": "Pocket bag width",
+      "vi": "Rộng bao túi",
+      "values": {
+        "S": 14.5,
+        "M": 15,
+        "L": 15.5
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "Width of pocket bag at widest point; proposed.",
+      "method_vi": "Rộng bao túi tại điểm rộng nhất; đề xuất.",
+      "path": [
+        [
+          0.065,
+          0.19,
+          0.14
+        ],
+        [
+          0.215,
+          0.19,
+          0.14
+        ]
+      ],
+      "group": "bag",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A04",
+      "en": "Hip pocket horizontal placement",
+      "vi": "Vị trí ngang túi hông",
+      "values": {
+        "S": 7,
+        "M": 7.5,
+        "L": 8
+      },
+      "unit": "cm",
+      "tol_plus": 0.5,
+      "tol_minus": 0.5,
+      "method": "From front center to inner pocket opening.",
+      "method_vi": "Từ giữa thân trước đến mép trong túi.",
+      "path": [
+        [
+          0,
+          0.29,
+          0.168
+        ],
+        [
+          0.075,
+          0.29,
+          0.168
+        ]
+      ],
+      "group": "pocket",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A05",
+      "en": "Hip pocket drop",
+      "vi": "Độ hạ túi hông",
+      "values": {
+        "S": 43,
+        "M": 45,
+        "L": 47
+      },
+      "unit": "cm",
+      "tol_plus": 0.6,
+      "tol_minus": 0.6,
+      "method": "HPS to top pocket opening vertically.",
+      "method_vi": "Đo dọc từ vai cao đến miệng túi.",
+      "path": [
+        [
+          0.14,
+          0.734,
+          0.16
+        ],
+        [
+          0.14,
+          0.285,
+          0.16
+        ]
+      ],
+      "group": "pocket",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A06",
+      "en": "Flap depth",
+      "vi": "Cao nắp túi",
+      "values": {
+        "S": 4.2,
+        "M": 4.5,
+        "L": 4.8
+      },
+      "unit": "cm",
+      "tol_plus": 0.3,
+      "tol_minus": 0.3,
+      "method": "From flap seam to finished lower edge.",
+      "method_vi": "Từ đường ráp nắp đến mép dưới.",
+      "path": [
+        [
+          0.14,
+          0.285,
+          0.17
+        ],
+        [
+          0.14,
+          0.242,
+          0.17
+        ]
+      ],
+      "group": "pocket",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A08",
+      "en": "Front button spacing",
+      "vi": "Khoảng cách nút trước",
+      "values": {
+        "S": 8,
+        "M": 8.3,
+        "L": 8.6
+      },
+      "unit": "cm",
+      "tol_plus": 0.3,
+      "tol_minus": 0.3,
+      "method": "Center to center, front closure.",
+      "method_vi": "Từ tâm nút trên đến tâm nút dưới.",
+      "path": [
+        [
+          -0.012,
+          0.385,
+          0.178
+        ],
+        [
+          -0.012,
+          0.302,
+          0.178
+        ]
+      ],
+      "group": "fastener",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A09",
+      "en": "Front button diameter",
+      "vi": "Đường kính nút trước",
+      "values": {
+        "S": 2.1,
+        "M": 2.1,
+        "L": 2.1
+      },
+      "unit": "cm",
+      "tol_plus": 0.1,
+      "tol_minus": 0.1,
+      "method": "Proposed trim diameter; no supplier selected.",
+      "method_vi": "Đường kính phụ liệu đề xuất; chưa chọn nhà cung cấp.",
+      "path": [
+        [
+          -0.0225,
+          0.385,
+          0.17
+        ],
+        [
+          -0.0015,
+          0.385,
+          0.17
+        ]
+      ],
+      "group": "fastener",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A10",
+      "en": "Buttonhole length",
+      "vi": "Dài khuyết nút",
+      "values": {
+        "S": 2.4,
+        "M": 2.4,
+        "L": 2.4
+      },
+      "unit": "cm",
+      "tol_plus": 0.15,
+      "tol_minus": 0.15,
+      "method": "Finished buttonhole allowance; test with actual trim.",
+      "method_vi": "Dài khuyết thành phẩm; thử với nút thực tế.",
+      "path": [
+        [
+          0.01,
+          0.385,
+          0.17
+        ],
+        [
+          0.034,
+          0.385,
+          0.17
+        ]
+      ],
+      "group": "fastener",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A19",
+      "en": "Body seam allowance",
+      "vi": "Chừa đường may thân",
+      "values": {
+        "S": 1,
+        "M": 1,
+        "L": 1
+      },
+      "unit": "cm",
+      "tol_plus": 0.2,
+      "tol_minus": 0.2,
+      "method": "Proposed pattern allowance, not model seam thickness.",
+      "method_vi": "Chừa đường may rập đề xuất, không phải độ dày lưới.",
+      "path": [
+        [
+          0.23,
+          0.42,
+          0.09
+        ],
+        [
+          0.24,
+          0.42,
+          0.09
+        ]
+      ],
+      "group": "seam",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A20",
+      "en": "Edge topstitch offset",
+      "vi": "Khoảng cách đường diễu",
+      "values": {
+        "S": 0.2,
+        "M": 0.2,
+        "L": 0.2
+      },
+      "unit": "cm",
+      "tol_plus": 0.1,
+      "tol_minus": 0.1,
+      "method": "Proposed offset from finished edge; not a stitch sample.",
+      "method_vi": "Khoảng cách đề xuất từ mép thành phẩm; không phải mẫu mũi may.",
+      "path": [
+        [
+          0.015,
+          0.36,
+          0.162
+        ],
+        [
+          0.017,
+          0.36,
+          0.162
+        ]
+      ],
+      "group": "seam",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A23",
+      "en": "Hem turnback",
+      "vi": "Độ gập gấu",
+      "values": {
+        "S": 3.5,
+        "M": 3.5,
+        "L": 3.5
+      },
+      "unit": "cm",
+      "tol_plus": 0.3,
+      "tol_minus": 0.3,
+      "method": "Proposed cut-to-fold distance, not approved.",
+      "method_vi": "Khoảng cách mép cắt đến nếp gập đề xuất.",
+      "path": [
+        [
+          0.18,
+          0,
+          0.17
+        ],
+        [
+          0.18,
+          0.035,
+          0.17
+        ]
+      ],
+      "group": "facing",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A15",
+      "en": "Label width",
+      "vi": "Rộng nhãn",
+      "values": {
+        "S": 7,
+        "M": 7,
+        "L": 7
+      },
+      "unit": "cm",
+      "tol_plus": 0.2,
+      "tol_minus": 0.2,
+      "method": "Placeholder woven label, dimensions pending final artwork.",
+      "method_vi": "Nhãn dệt mẫu; chờ thiết kế cuối.",
+      "path": [
+        [
+          -0.035,
+          0.718,
+          -0.06
+        ],
+        [
+          0.035,
+          0.718,
+          -0.06
+        ]
+      ],
+      "group": "label",
+      "status": "proposed",
+      "basis": "finished sample target unless stated; not measured from mesh"
+    },
+    {
+      "id": "A01-CH",
+      "en": "Chest welt opening",
+      "vi": "Dài miệng túi ngực",
+      "values": {
+        "S": 11,
+        "M": 11.5,
+        "L": 12
+      },
+      "unit": "cm",
+      "tol_plus": 0.4,
+      "tol_minus": 0.4,
+      "method": "Finished angled breast welt opening.",
+      "method_vi": "Miệng viền túi ngực xéo thành phẩm.",
+      "path": [
+        [
+          0.074,
+          0.531,
+          0.16
+        ],
+        [
+          0.184,
+          0.548,
+          0.12
+        ]
+      ],
+      "group": "pocket",
+      "status": "proposed",
+      "basis": "Proposed design target; not measured from mesh"
+    }
+  ],
+  "bom": [
+    {
+      "id": "MAT-SHELL",
+      "en": "Wool-blend twill shell",
+      "vi": "Vải ngoài twill len pha",
+      "material": "wool",
+      "spec": "55% wool / 45% polyester; 260 gsm; TBD supplier",
+      "spec_vi": "55% len / 45% polyester; 260 gsm; chưa chọn NCC",
+      "unit": "m",
+      "quantity": null,
+      "status": "proposed",
+      "notes": "Proposed composition and weight; no swatch"
+    },
+    {
+      "id": "MAT-LINING",
+      "en": "Cupro-like lining",
+      "vi": "Vải lót kiểu cupro",
+      "material": "lining",
+      "spec": "100% cupro proposal; 75 gsm; TBD",
+      "spec_vi": "Đề xuất 100% cupro; 75 gsm; chưa chốt",
+      "unit": "m",
+      "quantity": null,
+      "status": "proposed",
+      "notes": "Proposed only; actual fabric required"
+    },
+    {
+      "id": "MAT-CANVAS",
+      "en": "Chest canvas / undercollar",
+      "vi": "Dựng ngực / cổ dưới",
+      "material": "canvas",
+      "spec": "Woven hair canvas concept; 120 gsm target",
+      "spec_vi": "Dựng dệt đề xuất; mục tiêu 120 gsm",
+      "unit": "m",
+      "quantity": null,
+      "status": "proposed",
+      "notes": "Construction and supplier unapproved"
+    },
+    {
+      "id": "MAT-PAD",
+      "en": "Shoulder pad",
+      "vi": "Đệm vai",
+      "material": "felt",
+      "spec": "8 mm nominal design target; pair",
+      "spec_vi": "Mục tiêu dày 8 mm; một cặp",
+      "unit": "pair",
+      "quantity": 1,
+      "status": "proposed",
+      "notes": "Thickness not modeled/verified"
+    },
+    {
+      "id": "MAT-POCK",
+      "en": "Pocketing",
+      "vi": "Vải bao túi",
+      "material": "pocket",
+      "spec": "Cotton-blend woven 105 gsm concept",
+      "spec_vi": "Vải dệt cotton pha 105 gsm đề xuất",
+      "unit": "m",
+      "quantity": null,
+      "status": "proposed",
+      "notes": "Consumption pending CAD marker"
+    },
+    {
+      "id": "TRIM-FRONT",
+      "en": "Front buttons",
+      "vi": "Nút thân trước",
+      "material": "button",
+      "spec": "21 mm horn-look; dark brown",
+      "spec_vi": "21 mm kiểu sừng; nâu đậm",
+      "unit": "each",
+      "quantity": 2,
+      "status": "proposed",
+      "notes": "Unspecified SKU"
+    },
+    {
+      "id": "TRIM-CUFF",
+      "en": "Sleeve buttons",
+      "vi": "Nút tay",
+      "material": "button",
+      "spec": "14 mm horn-look; dark brown",
+      "spec_vi": "14 mm kiểu sừng; nâu đậm",
+      "unit": "each",
+      "quantity": 8,
+      "status": "proposed",
+      "notes": "Unspecified SKU"
+    },
+    {
+      "id": "TRIM-THREAD",
+      "en": "Thread",
+      "vi": "Chỉ may",
+      "material": "thread",
+      "spec": "Tonal thread; type/count TBD",
+      "spec_vi": "Chỉ đồng màu; loại/cỡ chưa chốt",
+      "unit": "m",
+      "quantity": null,
+      "status": "proposed",
+      "notes": "Actual thread/seam test required"
+    },
+    {
+      "id": "TRIM-LABEL",
+      "en": "Interior brand label",
+      "vi": "Nhãn trong",
+      "material": "label",
+      "spec": "70 × 26 mm placeholder; artwork TBD",
+      "spec_vi": "70 × 26 mm mẫu; thiết kế chưa chốt",
+      "unit": "each",
+      "quantity": 1,
+      "status": "proposed",
+      "notes": "No brand artwork or care label approved"
+    }
+  ],
+  "operations": [
+    {
+      "en": "Canvas preparation",
+      "vi": "Chuẩn bị dựng ngực",
+      "desc": "Prepare proposed canvas and shoulder support; approve methods first.",
+      "desc_vi": "Chuẩn bị dựng và đệm vai; xác nhận phương pháp trước.",
+      "groups": [
+        "canvas",
+        "pad"
+      ]
+    },
+    {
+      "en": "Shell shaping",
+      "vi": "Tạo dáng thân",
+      "desc": "Join and shape front, side and back panels; verify edge pairs and ease.",
+      "desc_vi": "Ráp và tạo dáng thân trước, sườn, sau; kiểm tra cặp mép và độ dư.",
+      "groups": [
+        "front",
+        "side",
+        "back"
+      ]
+    },
+    {
+      "en": "Pocket construction",
+      "vi": "May túi",
+      "desc": "Build welt and flap pocket assemblies with pocket bags.",
+      "desc_vi": "Ráp túi viền, nắp túi và bao túi.",
+      "groups": [
+        "bag",
+        "pocket"
+      ]
+    },
+    {
+      "en": "Collar and lapel",
+      "vi": "Ráp cổ và ve",
+      "desc": "Shape collar and front facings, establish roll and notch.",
+      "desc_vi": "Tạo dáng cổ và nẹp; xác định đường cuộn và khuyết ve.",
+      "groups": [
+        "collar",
+        "lapel",
+        "facing"
+      ]
+    },
+    {
+      "en": "Sleeve setting",
+      "vi": "Ráp tay",
+      "desc": "Join upper and under sleeve; set into armscye with verified cap ease.",
+      "desc_vi": "Ráp tay trên, tay dưới và tra tay; xác minh độ dư đầu tay.",
+      "groups": [
+        "sleeve"
+      ]
+    },
+    {
+      "en": "Lining and finishing",
+      "vi": "Lót và hoàn thiện",
+      "desc": "Attach lining, hems, vents and trims; press, fit and inspect.",
+      "desc_vi": "Ráp lót, gấu, xẻ và phụ liệu; là, thử và kiểm tra.",
+      "groups": [
+        "lining",
+        "fastener",
+        "label",
+        "seam"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS \u2014 structural checks only",
+  "named_meshes": 60,
+  "groups": 15,
+  "triangles": 48484,
+  "vertices": 26620,
+  "POM_rows": 37,
+  "BOM_rows": 9,
+  "GLB_bytes": 1521276,
+  "GLB_SHA256": "dbd426b3217a1a34e780431562d0b5c4106f7b86b2548a41982f9490744ef7d7",
+  "GLB_matches_HTML_download": true,
+  "live_browser_test": "not performed; environment blocked local browser/launch",
+  "CAD_simulation": "not performed",
+  "javascript_syntax": "PASS",
+  "mock_dom_state_tests": "PASS: selection, POM, size, EN/VI, BOM, assembly, trim visibility and explode target; not a browser test"
+}

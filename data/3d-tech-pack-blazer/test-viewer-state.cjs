@@ -1,0 +1,20 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const els=new Map();
+function element(id){if(!els.has(id)){els.set(id,{id,dataset:{},style:{},classList:{toggle(){},add(){},remove(){}},getContext(){return null},setAttribute(){},addEventListener(){},getBoundingClientRect(){return {left:0,top:0,right:0,bottom:0,width:0,height:0}},clientWidth:1000,clientHeight:700,textContent:'',innerHTML:'',scrollTop:0,focus(){}})}return els.get(id)}
+const context=vm.createContext({document:{getElementById:element,querySelectorAll(){return []},documentElement:{lang:'en'}},matchMedia(){return {matches:false}},performance:{now(){return 0}},requestAnimationFrame(){},console:{error(){},log(){}},window:{},setTimeout(){},clearTimeout(){},Math,JSON,Map,Set,Float32Array,Uint32Array});
+const html=fs.readFileSync(require('node:path').join(__dirname,'SEWNABROAD-Blazer-Tech-Pack.html'),'utf8');
+const code=html.split('<script>')[1].split('</script>')[0];
+vm.runInContext(code,context);
+const evalJs=s=>vm.runInContext(s,context);
+assert.match(element('panelinner').innerHTML,/60 components/);
+evalJs("selectGroup('lapel')");assert.match(element('panelinner').innerHTML,/Notch lapels/);
+evalJs("selectPiece('lapel_L')");assert.match(element('panelinner').innerHTML,/LAPEL_L/);
+evalJs("selectPom('T38')");assert.match(element('panelinner').innerHTML,/8.5 cm/);
+evalJs("size='L';renderPanel()");assert.match(element('panelinner').innerHTML,/9 cm/);
+evalJs("lang='vi';updateLanguage()");assert.match(element('panelinner').innerHTML,/Rộng ve áo/);
+evalJs("setTab('materials')");assert.match(element('panelinner').innerHTML,/Vải ngoài/);
+evalJs("setTab('assembly')");assert.match(element('panelinner').innerHTML,/Ráp cổ và ve/);
+evalJs("optionState.frontButtons=1");assert.equal(evalJs("isVisible(pm.get('front_button_2'))"),false);
+evalJs("optionState.pocketFlaps=false");assert.equal(evalJs("isVisible(pm.get('flap_L'))"),false);
+evalJs("setMode('exploded')");assert.equal(evalJs("targetExp"),1);
+console.log('PASS Node mock-DOM state tests: selection, POM, size, EN/VI, BOM, assembly, trim visibility and explode target. Not a browser/WebGL test.');
